@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1260" viewBox="0 0 1600 1260" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">{{TITLE}}</title>
+  <desc id="chart-desc">{{SUBTITLE}}</desc>
+  <style>
+    text { font-family: Inter, "Noto Sans", "Noto Sans CJK SC", Arial, sans-serif; }
+    .page-title { font-size: 30px; font-weight: 700; fill: #20242b; }
+    .page-subtitle { font-size: 14px; fill: #626b76; }
+    .card { fill: #ffffff; stroke: #d9dee5; stroke-width: 1.2; }
+    .series-title { font-size: 17px; font-weight: 700; fill: #252a31; }
+    .latest-price { font-size: 17px; font-weight: 700; }
+    .axis-label { font-size: 11px; fill: #68717d; }
+    .date-label { font-size: 10px; fill: #68717d; }
+    .grid-line { stroke: #e8ebef; stroke-width: 1; }
+    .axis-line { stroke: #aeb6c0; stroke-width: 1; }
+    .series-line { fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .actual-point { stroke: #ffffff; stroke-width: 1.5; }
+    .carried-point { fill: #ffffff; stroke-width: 2.2; }
+    .legend { font-size: 12px; fill: #59616c; }
+  </style>
+  <rect x="0" y="0" width="1600" height="1260" fill="#f5f7f9"/>
+  <text class="page-title" x="36" y="45">{{TITLE}}</text>
+  <text class="page-subtitle" x="36" y="72">{{SUBTITLE}}</text>
+  <g id="series-panels">
+    {{PANELS}}
+  </g>
+  <g transform="translate(36 1230)">
+    <circle cx="5" cy="0" r="5" fill="#59616c"/>
+    <text class="legend" x="17" y="4">Actual verified quote</text>
+    <circle cx="178" cy="0" r="5" fill="#ffffff" stroke="#59616c" stroke-width="2"/>
+    <text class="legend" x="190" y="4">Chart-only carry-forward</text>
+    <text class="legend" x="430" y="4">Null values are never converted to zero · each series has its own USD axis</text>
+  </g>
+</svg>
