@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
   "generated_date": "2026-12-17",
-  "market": "Multiple local markets; each quote must be purchasable within the seller's local market",
+  "market": "Global comparison target; verified observations in this refresh are from the United States only. Region and seller tags are retained for each observation.",
   "window": {
     "start": "2026-12-11",
     "end": "2026-12-17",
@@ -13,7 +13,7 @@
   },
   "base_currency": "USD",
   "source_currency": "Multiple",
-  "price_semantics": "Lowest verifiably purchasable in-stock price for a new retail item in the seller's local market. Listing-only, out-of-stock, preorder, bundle-locked, and unverified offers are excluded.",
+  "price_semantics": "Lowest verified in-stock new retail item price found across sources and markets checked for each series; item price excludes shipping and tax, with seller, region, and tax/shipping tags retained. This is an observed search minimum, not proof of exhaustive worldwide coverage.",
   "fx_method": "Convert each qualifying local-market price to USD using a documented FX rate available at or before the quote collection time; retain original currency, rate, rate date, and FX source per observation.",
   "fx_source": {
     "name": "Yahoo Finance USD/TWD historical prices",
@@ -121,15 +121,16 @@
     }
   ],
   "methodology": [
-    "Only new retail items that are verifiably purchasable and in stock in the seller's local market qualify for the active price history.",
-    "Do not require the seller to ship to Taiwan; local purchase or local pickup in the seller's own market is sufficient.",
-    "Record only the lowest qualifying purchasable price for each monitored category/capacity/model and market observation.",
-    "Exclude listing-only prices, out-of-stock products, preorders, bundle-locked prices, build-only prices, and any offer whose purchase availability cannot be verified.",
-    "DDR5 memory series are 16GB, 32GB, and 64GB per single desktop module; kits and 128GB are excluded.",
-    "The historical 2026-12-11 through 2026-12-17 source snapshots do not prove stock or purchase availability; their previous listing prices have therefore been cleared from active price fields.",
-    "Use current web/product plugins and browser extraction when available to collect fresh quotes; retain source URLs and the method/evidence used to verify local purchase availability.",
-    "Convert qualifying prices to USD while preserving original currency, exchange rate, rate date, and FX source.",
-    "Missing or unverified prices remain null; carry-forward is permitted only in chart rendering and never in the raw JSON."
+    "Record only new, in-stock retail products directly purchasable by ordinary consumers in the seller's own market.",
+    "Do not check or require delivery to Taiwan; local-market purchase is sufficient.",
+    "Record one lowest observed qualifying price globally per monitored series, retaining seller, region/country, original currency, product URL, and evidence source.",
+    "Record item price only; exclude shipping and tax from the numeric price and retain separate tax/shipping status labels where known.",
+    "Exclude used/refurbished, preorder, out-of-stock, listing-only, bundle-locked, build-only, and offers requiring purchase of another item or system.",
+    "DDR5 memory series are desktop DIMM only, one physical module each at 16GB, 32GB, and 64GB per module. Frequency is unrestricted; compare all in-stock frequencies. Kits and 128GB are excluded.",
+    "Historical 2026-12-11 through 2026-12-17 CoolPC snapshots do not prove stock or purchase availability; old listing prices remain excluded from active price history.",
+    "Only enter a price when a source shows a current new offer and in-stock/purchase evidence. Missing or uncertain prices remain null.",
+    "Convert qualifying prices to USD while preserving original currency and conversion metadata for non-USD offers.",
+    "Missing values remain null in raw JSON; carry-forward is chart-only and never written to observations."
   ],
   "series": [
     {
@@ -241,19 +242,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": null,
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv",
-          "note": "Historical source snapshot contains listings but does not establish current local purchasability; excluded from active price history."
+          "price_usd": 252.99,
+          "listing_name": "KLEVV DDR5 16GB (1x16GB) 5600MHz CL46 desktop UDIMM",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.amazon.com/dp/B0BSN4FPQC",
+          "note": "New single 16GB desktop UDIMM; 4 left in stock.",
+          "source_name": "Amazon product page; Buy New $252.99; 4 left in stock",
+          "seller": "Platinum Micro, Inc. (Amazon marketplace seller; fulfilled by Amazon)",
+          "region": "United States",
+          "country_code": "US",
+          "product_url": "https://www.amazon.com/dp/B0BSN4FPQC",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary."
         }
       ]
     },
@@ -607,18 +612,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": null,
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 379.99,
+          "listing_name": "AMD Ryzen 7 9800X3D boxed processor",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.microcenter.com/product/687907/amd-ryzen-7-9800x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included",
+          "source_name": "CPU.live tracker; Micro Center in store 30/30; $379.99",
+          "seller": "Micro Center",
+          "region": "United States (30/30 stores listed in stock)",
+          "country_code": "US",
+          "product_url": "https://www.microcenter.com/product/687907/amd-ryzen-7-9800x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
         }
       ]
     },
@@ -722,18 +732,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "AMD R9 9950X 代理盒裝",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 469.99,
+          "listing_name": "AMD Ryzen 9 9950X boxed processor",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "CPU.live tracker; Micro Center in store 30/30; $469.99",
+          "seller": "Micro Center",
+          "region": "United States (30/30 stores listed in stock)",
+          "country_code": "US",
+          "product_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
         }
       ]
     },
@@ -837,18 +852,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "AMD R9 9950X3D2 代理盒裝",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 749.99,
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition boxed processor",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "CPU.live tracker; Micro Center in store 30/30; $749.99",
+          "seller": "Micro Center",
+          "region": "United States (30/30 stores listed in stock)",
+          "country_code": "US",
+          "product_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
         }
       ]
     },
@@ -952,18 +972,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "Intel Core Ultra 7 270K Plus 代理盒裝",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 269.99,
+          "listing_name": "Intel Core Ultra 7 270K Plus boxed processor",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+          "source_name": "CPU.live tracker; Micro Center in store 30/30; $269.99",
+          "seller": "Micro Center",
+          "region": "United States (30/30 stores listed in stock)",
+          "country_code": "US",
+          "product_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
         }
       ]
     },
@@ -1527,18 +1552,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "Biwin M350 1TB M.2 PCIe 4.0",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 142.99,
+          "listing_name": "TEAMGROUP MP33 1TB M.2 NVMe SSD",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.amazon.com/dp/B07XHMBQK3",
+          "source_name": "Amazon product page; Buy New $142.99; In Stock",
+          "seller": "TEAMGROUP Inc. (Amazon)",
+          "region": "United States",
+          "country_code": "US",
+          "product_url": "https://www.amazon.com/dp/B07XHMBQK3",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New standalone 1TB M.2 NVMe SSD; sold by TEAMGROUP Inc. and fulfilled by Amazon."
         }
       ]
     },
@@ -1757,18 +1787,23 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 09:00:00",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "Biwin M350 4TB M.2 PCIe 4.0",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 649.99,
+          "listing_name": "Samsung 990 EVO Plus 4TB M.2 NVMe SSD",
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "source_url": "https://www.amazon.com/dp/B0DHLBDSP7",
+          "source_name": "Amazon product page; Buy New $649.99; In Stock",
+          "seller": "Amazon.com",
+          "region": "United States",
+          "country_code": "US",
+          "product_url": "https://www.amazon.com/dp/B0DHLBDSP7",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
+          "note": "New standalone 4TB M.2 NVMe SSD; sold and shipped by Amazon.com."
         }
       ]
     }
@@ -1778,24 +1813,9 @@
     "The previous memory series (32GB single, 32GB kit, 64GB kit, 128GB kit) were replaced by 16GB, 32GB, and 64GB single-module desktop DDR5 series. Kits and 128GB are excluded.",
     "The seven historical source snapshots do not expose reliable purchase/stock verification, so all 98 active observations are null pending new verified collection.",
     "A product qualifies only if local purchase availability is verified in the seller's own market; shipping to Taiwan is not required.",
-    "One daily observation per series is retained; carried-forward values are chart-only and never written to raw observations."
+    "One daily observation per series is retained; carried-forward values are chart-only and never written to raw observations.",
+    "2026-12-17 refresh: populated only observations with explicit current new/in-stock evidence. Verified offers found in this pass are from the United States; unverified categories and other markets remain null. Prices are lowest verified offers found in this search, not proof of exhaustive worldwide coverage."
   ],
-  "local_purchase_requirement": "The item must be currently purchasable in the seller's local market (for example, local stock with a working purchase/cart path or confirmed local pickup). Shipping to Taiwan is not required and must not be used as an eligibility condition.",
-  "memory_monitoring_scope": {
-    "technology": "DDR5",
-    "capacities_gb_per_module": [
-      16,
-      32,
-      64
-    ],
-    "module_count": 1,
-    "form_factor": "Desktop DIMM under the existing desktop-memory scope",
-    "excluded": [
-      "multi-module kits",
-      "128GB modules",
-      "laptop SODIMM",
-      "ECC/Registered memory"
-    ],
-    "note": "The 16GB, 32GB, and 64GB capacities refer to one physical module, not total kit capacity."
-  }
+  "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
+  "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits."
 }
