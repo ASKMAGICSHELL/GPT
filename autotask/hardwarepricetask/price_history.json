@@ -62,6 +62,13 @@
       "rate_date": "2026-12-16",
       "usd_twd_close": 33.1039,
       "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
+    },
+    {
+      "snapshot_date": "2026-12-17",
+      "currency": "JPY",
+      "usd_jpy_close": 162.13,
+      "rate_date": "2026-12-17",
+      "source_url": "https://www.investing.com/currencies/usd-jpy-historical-data"
     }
   ],
   "snapshots": [
@@ -1437,18 +1444,38 @@
         },
         {
           "date": "2026-12-17",
-          "scraped_at": "2026-12-17 06:33:54",
-          "status": "not_confirmed_in_stock",
+          "scraped_at": "2026-12-17 10:55:30",
+          "status": "verified_in_stock",
           "price_twd": null,
-          "price_usd": null,
-          "listing_name": "Acer NITRO RX9070XT 16G OC",
-          "currency": "TWD",
-          "fx_usd_twd_close_used": 33.1039,
-          "fx_rate_date": "2026-12-16",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
-          "source_snapshot_file": "coolpc_20261217_063354.csv",
-          "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+          "price_usd": 1108.92,
+          "price_jpy": 179790,
+          "currency": "JPY",
+          "fx_usd_jpy_close_used": 162.13,
+          "fx_rate_date": "2026-12-17",
+          "fx_source_name": "Investing.com USD/JPY historical data",
+          "fx_source_url": "https://www.investing.com/currencies/usd-jpy-historical-data",
+          "listing_name": "Crowxis CXA-RX9070XT-16G/TF/BK Radeon RX 9070 XT 16GB",
+          "sku": "CXA-RX9070XT-16G/TF/BK",
+          "seller": "XPRICE",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.xprice.co.jp/d.php?id=300000172899901&status=1",
+          "product_url": "https://www.xprice.co.jp/d.php?id=300000172899901&status=1",
+          "source_name": "XPRICE product page; new condition; ¥179,790 tax included; in stock; free shipping",
+          "stock_status": "in_stock",
+          "tax_status": "商品页面标价含消费税；price_jpy保留含税页面售价；未剔除或反推税额",
+          "shipping_status": "页面标注送料無料；运费不计入商品售价",
+          "shipping_included": false,
+          "tax_included": true,
+          "evidence": "商品页明确标注商品状态新品、价格¥179,790（税込）、库存あり。规格：Radeon RX 9070 XT、GDDR6 16GB、PCIe 5.0 x16、三风扇；页面可购买。",
+          "specs": {
+            "gpu": "AMD Radeon RX 9070 XT",
+            "vram": "16GB GDDR6",
+            "interface": "PCIe 5.0 x16",
+            "cooling": "triple fan",
+            "board_sku": "CXA-RX9070XT-16G/TF/BK"
+          },
+          "note": "USD换算：179790 JPY ÷ 162.13 JPY/USD = 1108.92 USD。"
         }
       ]
     },
@@ -1814,8 +1841,47 @@
     "The seven historical source snapshots do not expose reliable purchase/stock verification, so all 98 active observations are null pending new verified collection.",
     "A product qualifies only if local purchase availability is verified in the seller's own market; shipping to Taiwan is not required.",
     "One daily observation per series is retained; carried-forward values are chart-only and never written to raw observations.",
-    "2026-12-17 refresh: populated only observations with explicit current new/in-stock evidence. Verified offers found in this pass are from the United States; unverified categories and other markets remain null. Prices are lowest verified offers found in this search, not proof of exhaustive worldwide coverage."
+    "2026-12-17 refresh: populated only observations with explicit current new/in-stock evidence. Verified offers found in this pass are from the United States; unverified categories and other markets remain null. Prices are lowest verified offers found in this search, not proof of exhaustive worldwide coverage.",
+    "2026-12-17 10:55 JST refresh: searched United States, Japan and Taiwan using web search, Firecrawl search and Shop catalog discovery. Added Crowxis RX 9070 XT 16GB (CXA-RX9070XT-16G/TF/BK) at XPRICE Japan, ¥179,790 tax-included, in stock, USD 1,108.92 at USD/JPY 162.13. Other same-day qualifying offers from the earlier refresh were retained; unverified catalog matches and stock-uncertain listings were not promoted to prices.",
+    "2026-12-17 refresh limitations: Firecrawl live page retrieval failed for selected pages. No qualifying price was established in this pass for DDR5 32GB/64GB single DIMM, 2TB NVMe SSD, RTX 5070 Ti, RTX 5080 or RTX 5090. Missing values remain null. Taiwan listings were inspected, but stock/replenishment notices or non-specific category entries were excluded."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
-  "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits."
+  "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
+  "refresh_log": [
+    {
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-17 10:55:30",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "Web search",
+        "Firecrawl search",
+        "Shop catalog search"
+      ],
+      "tools_failed": [
+        "Firecrawl live scrape: all scraping engines failed on selected product pages"
+      ],
+      "results_summary": "Added one newly verified Japan retail offer for RX 9070 XT. Existing same-day verified offers retained where this pass did not identify a lower fully verifiable replacement. Six series remain without a qualifying current offer.",
+      "coverage_limitations": "This is the lowest qualifying offer identified in the markets and sources actually checked, not an exhaustive worldwide minimum. Shop catalog matches were treated as leads only unless product price and local purchase evidence were independently visible.",
+      "verified_new_observation_count": 1,
+      "verified_series_count": 8,
+      "missing_series_ids": [
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "ssd-nvme-m2-2tb",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti"
+      ],
+      "exchange_rate": {
+        "currency": "JPY",
+        "usd_jpy": 162.13,
+        "rate_date": "2026-12-17",
+        "source": "Investing.com"
+      }
+    }
+  ]
 }
