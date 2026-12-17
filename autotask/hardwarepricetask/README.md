@@ -80,3 +80,41 @@ The old memory series were replaced with 16GB, 32GB, and 64GB single-module seri
 - Carry-forward is allowed only in chart rendering, using a distinct hollow marker and identifying the original quote date.
 - Actual in-stock observations use solid markers.
 - Fixed HEX chart colors must remain stable across reports.
+
+
+## Report chart generation (ChatGPT SVG components)
+
+The report chart generator is `chart_generator.py`. It reads the canonical
+`price_history.json` and emits SVG-component markup (DIL) to stdout; it does
+not need to save standalone SVG files.
+
+Example:
+
+```bash
+python3 chart_generator.py price_history.json > charts_for_report.dil
+```
+
+Generate one series only:
+
+```bash
+python3 chart_generator.py price_history.json --series-id gpu-rtx-5080
+```
+
+The report-generation step must insert the emitted markup as actual SVG
+component structure in the assistant response. Do not place it in a code block,
+quote it as text, or treat it as a Markdown image URL. The Python script cannot
+itself invoke the ChatGPT response renderer.
+
+Rendering rules:
+- One independent SVG chart per series, using the series' fixed `chart_color`.
+- Seven most recent dates present in the input observations.
+- USD values only; null/unverified observations are not plotted as actual prices.
+- Chart-only carry-forward begins after the first verified in-stock observation.
+  Carried points are hollow; actual observations are solid.
+- Carry-forward is never written back to `price_history.json`.
+- Each chart has its own automatically selected readable Y-axis range and ticks.
+
+Compatibility note: this generator emits only the SVG elements and attributes
+used by the current report design. If the ChatGPT SVG/DIL component contract
+changes, the report must explicitly flag that `chart_generator.py` needs an
+update before relying on its chart output.
