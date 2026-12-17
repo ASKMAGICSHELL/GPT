@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "title": "PC Hardware Price Monitor",
+  "subtitle": "Seven calendar days · USD · verified new in-stock retail offers",
+  "currency": "USD",
+  "days": 7,
+  "layout": {
+    "columns": 2,
+    "card_width": 760,
+    "card_height": 148,
+    "gap_x": 24,
+    "gap_y": 18,
+    "padding": 36,
+    "header_height": 92
+  },
+  "series": [
+    {"id":"memory-ddr5-16gb-single","label":"DDR5 16GB","color":"#009E73"},
+    {"id":"memory-ddr5-32gb-single","label":"DDR5 32GB","color":"#0072B2"},
+    {"id":"memory-ddr5-64gb-single","label":"DDR5 64GB","color":"#E69F00"},
+    {"id":"ssd-nvme-1tb","label":"NVMe SSD 1TB","color":"#CC79A7"},
+    {"id":"ssd-nvme-2tb","label":"NVMe SSD 2TB","color":"#D55E00"},
+    {"id":"ssd-nvme-4tb","label":"NVMe SSD 4TB","color":"#56B4E9"},
+    {"id":"cpu-ryzen-7-9800x3d","label":"Ryzen 7 9800X3D","color":"#332288"},
+    {"id":"cpu-ryzen-9-9950x","label":"Ryzen 9 9950X","color":"#AA4499"},
+    {"id":"cpu-ryzen-9-9950x3d2","label":"Ryzen 9 9950X3D2","color":"#117733"},
+    {"id":"cpu-core-ultra-7-270k-plus","label":"Core Ultra 7 270K Plus","color":"#882255"},
+    {"id":"gpu-radeon-rx-9070-xt","label":"Radeon RX 9070 XT","color":"#44AA99"},
+    {"id":"gpu-geforce-rtx-5070-ti","label":"GeForce RTX 5070 Ti","color":"#999933"},
+    {"id":"gpu-geforce-rtx-5080","label":"GeForce RTX 5080","color":"#661100"},
+    {"id":"gpu-geforce-rtx-5090","label":"GeForce RTX 5090","color":"#6699CC"}
+  ],
+  "render_rules": {
+    "chart_type": "line_with_points",
+    "allow_area_fill": false,
+    "allow_triangle_markers": false,
+    "actual_marker": "solid_circle",
+    "carried_marker": "hollow_circle",
+    "missing_value": null,
+    "zero_fill_missing": false,
+    "independent_y_axis_per_series": true,
+    "line_connects_only_adjacent_renderable_observations": true,
+    "show_all_series_even_with_one_or_zero_actual_prices": true,
+    "require_latest_actual_price_match": true
+  }
+}
