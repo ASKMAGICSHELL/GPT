@@ -1,46 +1,82 @@
 # PC Hardware Price History
 
-This directory stores the rolling seven-day source-backed price history used by the hardware monitoring task.
+This directory stores the rolling seven-calendar-day, source-backed **in-stock purchasable price** history for the hardware monitoring task.
 
-## Files
+## Canonical file
 
-- `price_history.json` — canonical machine-readable history. It contains 7 dated Taiwan retail snapshots (2026-12-11 through 2026-12-17), 15 monitored series, raw TWD listing prices, USD conversions, FX metadata, source snapshot URLs, and bundle-only candidates.
-- This README documents the schema and update rules.
+- `price_history.json` — canonical machine-readable history. It contains 14 monitored series, one observation slot per series per date, original-currency and USD fields, FX metadata, source URLs, and purchase-availability status.
 
-## Sources
+## Monitoring scope
 
-1. [CoolPC Price Tracker](https://github.com/TroyWhiteTW/coolpc-crawler) — daily CSV snapshots scraped from CoolPC's online estimator. Each snapshot records product category, subcategory, product name, TWD price, remarks, and scrape timestamp.
-2. [Yahoo Finance USD/TWD historical prices](https://finance.yahoo.com/quote/USDTWD%3DX/history/) — USD/TWD daily closes used for conversion.
+### DDR5 memory
 
-The raw source CSV files are linked individually in `price_history.json`. The selected snapshots are:
-- 2026-12-11 — [coolpc_20261211_075914.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261211_075914.csv) (2026-12-11 07:59:14 Taiwan time)
-- 2026-12-12 — [coolpc_20261212_082354.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261212_082354.csv) (2026-12-12 08:23:54 Taiwan time)
-- 2026-12-13 — [coolpc_20261213_070106.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261213_070106.csv) (2026-12-13 07:01:06 Taiwan time)
-- 2026-12-14 — [coolpc_20261214_064535.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261214_064535.csv) (2026-12-14 06:45:35 Taiwan time)
-- 2026-12-15 — [coolpc_20261215_112918.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261215_112918.csv) (2026-12-15 11:29:18 Taiwan time)
-- 2026-12-16 — [coolpc_20261216_065506.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261216_065506.csv) (2026-12-16 06:55:06 Taiwan time)
-- 2026-12-17 — [coolpc_20261217_063354.csv](https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv) (2026-12-17 06:33:54 Taiwan time)
+Only one physical desktop DDR5 DIMM is monitored for each capacity:
 
-## Data rules
+| Series | Requirement | Fixed chart color |
+|---|---|---|
+| 16GB | Single module, not a kit | `#009E73` |
+| 32GB | Single module, not a kit | `#0072B2` |
+| 64GB | Single module, not a kit | `#E69F00` |
 
-- Keep raw source currency and raw price (`price_twd`) unchanged.
-- `price_usd` is derived as TWD divided by the latest USD/TWD close available at or before the snapshot timestamp. Weekend dates carry forward the prior available close. Do not use a later FX close for an earlier snapshot.
-- Bundle-only offers (for example, `限搭機` or `任搭價`) never count as standalone prices. Preserve them in `bundle_only_candidate_*` fields.
-- Split DDR5 32GB single modules from 32GB kits; 64GB and 128GB kit observations are separate series.
-- SSD capacity buckets include M.2 PCIe NVMe only; 2.5-inch SATA products are excluded.
-- Record the exact selected listing name and source CSV for every observation.
-- A listing is not proof of stock. Keep `stock_status: "not_verified"` unless a source explicitly confirms stock.
-- Use `null` for a missing standalone quote. Never fill missing raw prices with a carried-forward plotting value. Carry-forward, if needed, belongs only in chart rendering metadata.
+- 128GB modules are excluded.
+- Multi-module kits are excluded, even when their combined capacity equals a monitored capacity.
+- Existing desktop-memory scope is retained: laptop SODIMM and ECC/Registered memory are excluded unless the user changes the scope.
+
+### Other monitored series
+
+- CPUs: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, Intel Core Ultra 7 270K Plus.
+- GPUs: Radeon RX 9070 XT, GeForce RTX 5070 Ti, RTX 5080, RTX 5090.
+- SSDs: PCIe NVMe M.2 1TB, 2TB, and 4TB.
+
+## Strict price eligibility
+
+Only record the lowest price for a **new item that is currently verifiably purchasable and in stock in the seller's local market**.
+
+A qualifying offer must have evidence such as an in-stock status with an active purchase path, a working add-to-cart path, or confirmed local pickup availability. A listing page showing a price alone is insufficient.
+
+Exclude:
+- out-of-stock products, preorders, waitlists, and unavailable listings;
+- bundle-only, build-only, or system-purchase prices;
+- used, refurbished, open-box, or otherwise non-new goods;
+- prices whose purchase availability cannot be verified.
+
+The seller does not need to ship to Taiwan. Local purchase or pickup in the seller's own market is sufficient. Do not add unverified shipping, import duty, or tax to the item price.
+
+## Data fields and currency
+
+For every qualifying observation, retain:
+- date and collection timestamp;
+- exact product name, SKU, and relevant specification;
+- original currency and original purchasable price;
+- USD-converted price;
+- FX rate, FX date, and FX source;
+- seller/market, product URL, and source evidence;
+- stock and purchase-availability status.
+
+Use the latest documented FX rate available at or before collection time. Never use a future rate. Missing or unverified prices must be `null`.
+
+## Historical migration
+
+The original 2026-12-11 through 2026-12-17 CoolPC snapshots are listing archives, not proof of stock or purchase availability. Under the new strict rule, their former numeric prices have been removed from active price fields. The original values remain recoverable from the prior Git commit history, but are not treated as valid in-stock observations.
+
+The old memory series were replaced with 16GB, 32GB, and 64GB single-module series. The previous 32GB/64GB kits and 128GB kit are no longer monitored.
 
 ## Updating the rolling window
 
-1. Read the existing `price_history.json` from this directory before searching.
-2. Fetch only the new day's CoolPC ALL snapshot and the latest FX close available at that snapshot time.
-3. Recalculate only the new date's observations; preserve previous dated observations and source references unchanged.
-4. If the task is run more than once on the same date, replace that date's observation rather than duplicating it.
-5. Retain the latest seven calendar dates in the rolling window. Keep missing days explicit; do not invent prices.
-6. Validate JSON syntax and all source URLs before committing the updated file.
+1. Read this JSON before collecting data.
+2. Collect only the current day's quotes using available product-search, retailer, and browser-crawling plugins.
+3. Verify local purchase availability for each candidate; do not require shipping to Taiwan.
+4. Select only the lowest qualifying in-stock price for each series and market observation.
+5. Record original currency, USD conversion, FX metadata, exact SKU, source URL, collection time, and purchase evidence.
+6. If no qualifying offer can be verified, store `null` and an explicit missing/unverified status.
+7. Reruns on the same date must replace that date's record (idempotent update).
+8. Preserve earlier verified observations unchanged; retain only the latest seven calendar dates.
+9. Validate JSON syntax, dates, series count, duplicate records, and source evidence before committing.
 
-## Important limitations
+## Chart rules
 
-This archive contains one dated snapshot per day, not a continuous price feed. Prices are Taiwan retail listing prices, not confirmed transaction prices. The CoolPC source does not consistently expose stock status or direct product URLs, so the source CSV is retained as the audit trail.
+- Charts use the latest seven calendar dates.
+- Missing values remain null in the JSON.
+- Carry-forward is allowed only in chart rendering, using a distinct hollow marker and identifying the original quote date.
+- Actual in-stock observations use solid markers.
+- Fixed HEX chart colors must remain stable across reports.
