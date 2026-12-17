@@ -8,7 +8,7 @@ This directory contains the reusable SVG template, series styling configuration,
 - `chart_config.json` — all 14 series IDs, labels, fixed HEX colors, and rendering constraints.
 - `render_chart.py` — fills the template from the canonical price history and writes a complete SVG dashboard.
 
-## Render
+## Layout\n\nThe current layout is a single column. Change `layout.columns`, `card_width`, `card_height`, and spacing in `chart_config.json` to adjust the dashboard without rewriting the renderer. The renderer calculates the SVG canvas dimensions from these settings.\n\n## Render
 
 From this directory:
 
@@ -26,7 +26,7 @@ The renderer uses only the Python standard library.
 
 ## Layout and scale
 
-The report uses 14 small-multiple panels (two columns, seven rows). Each hardware series has its own USD vertical scale, so high-priced GPUs cannot flatten the CPU, memory, or SSD charts. All panels share the same seven calendar dates on the horizontal axis.
+The report uses 14 vertically stacked small-multiple panels (one column, fourteen rows) so each chart has enough horizontal room to read its date axis and USD scale. Each hardware series has its own USD vertical scale, so high-priced GPUs cannot flatten the CPU, memory, or SSD charts. All panels share the same seven calendar dates on the horizontal axis.
 
 ## Data behavior
 
