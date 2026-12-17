@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"
+     preserveAspectRatio="xMidYMid meet">
+  <title>loremfile.dev viewBox only</title>
+  <desc>No width and no height: the viewBox alone sets the aspect ratio.</desc>
+  <rect x="0" y="0" width="400" height="300" fill="#e2e8f0"/>
+  <rect x="20" y="20" width="360" height="260" fill="none" stroke="#475569" stroke-width="4"/>
+  <circle cx="200" cy="150" r="90" fill="#38bdf8" stroke="#0369a1" stroke-width="6"/>
+  <path d="M 110 150 L 290 150 M 200 60 L 200 240" stroke="#0c4a6e" stroke-width="4"/>
+</svg>
