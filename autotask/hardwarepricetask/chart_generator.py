@@ -19,8 +19,23 @@ from typing import Any
 WIDTH = 640
 HEIGHT = 340
 LEFT, RIGHT, TOP, BOTTOM = 68, 602, 66, 276
-SUPPORTED_TAGS = {"svg", "rect", "text", "g", "line", "polyline", "circle"}
 COLORS_FALLBACK = "#0072B2"
+FIXED_COLORS = {
+    "memory-ddr5-16gb-single": "#009E73",
+    "memory-ddr5-32gb-single": "#0072B2",
+    "memory-ddr5-64gb-single": "#E69F00",
+    "ssd-nvme-m2-1tb": "#CC79A7",
+    "ssd-nvme-m2-2tb": "#D55E00",
+    "ssd-nvme-m2-4tb": "#56B4E9",
+    "cpu-ryzen-7-9800x3d": "#332288",
+    "cpu-ryzen-9-9950x": "#AA4499",
+    "cpu-ryzen-9-9950x3d2": "#117733",
+    "cpu-core-ultra-7-270k-plus": "#882255",
+    "gpu-rx-9070-xt": "#44AA99",
+    "gpu-rtx-5070-ti": "#999933",
+    "gpu-rtx-5080": "#661100",
+    "gpu-rtx-5090": "#6699CC",
+}
 
 
 def fmt(value: float) -> str:
@@ -61,7 +76,7 @@ def valid_price(obs: dict[str, Any]) -> float | None:
 
 def svg_chart(series: dict[str, Any], dates: list[str]) -> str:
     name = escape(str(series.get("name", series.get("id", "Unnamed series"))))
-    color = str(series.get("chart_color") or COLORS_FALLBACK)
+    color = str(series.get("chart_color") or FIXED_COLORS.get(str(series.get("id")), COLORS_FALLBACK))
     if not (len(color) == 7 and color.startswith("#") and
             all(c in "0123456789abcdefABCDEF" for c in color[1:])):
         color = COLORS_FALLBACK
