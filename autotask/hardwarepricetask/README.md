@@ -108,7 +108,7 @@ owns filtering, date selection, scales, ticks, points, and SVG generation; the
 model only transfers the generated SVG XML into the container.
 
 Rendering rules:
-- One SVG root contains 14 subcharts arranged in two columns.
+- One SVG root contains 14 subcharts arranged in a single column, with one full-width card per row.
 - Each subchart retains its fixed series color and independent USD Y-axis.
 - Use the latest seven dates present in the input observations.
 - Only verified new in-stock prices are actual observations; null or
@@ -119,6 +119,8 @@ Rendering rules:
 - Carry-forward is never written back to `price_history.json`.
 - A series with no verified quote in the selected window displays an explicit
   no-data message rather than an invented or stale price.
+
+Portable regression fixture: tests/test_price_history.json contains synthetic observations for all 14 series, including missing data and carry-forward cases. Run python3 chart_generator.py tests/test_price_history.json --output tests/test_output.svg and parse the output as XML to verify the generated SVG. The fixture is synthetic and must never be used as market-price data.
 
 Compatibility note: the output is standard inline SVG XML. If the ChatGPT
 AppBlock/HTML rendering contract changes, the report must explicitly flag

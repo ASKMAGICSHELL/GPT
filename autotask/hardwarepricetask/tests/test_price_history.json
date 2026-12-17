@@ -1,0 +1,677 @@
+{
+  "generated_for": "chart_generator.py layout regression test",
+  "series": [
+    {
+      "id": "memory-ddr5-16gb-single",
+      "name": "DDR5 16GB Single DIMM",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 100,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 102,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 106,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 108,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 110,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 112,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "memory-ddr5-32gb-single",
+      "name": "DDR5 32GB Single DIMM",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 207,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 209,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 211,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 213,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 215,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 217,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 219,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "memory-ddr5-64gb-single",
+      "name": "DDR5 64GB Single DIMM",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 314,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 316,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 318,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 320,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 322,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 324,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 326,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "ssd-nvme-m2-1tb",
+      "name": "NVMe M.2 SSD 1TB",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 400,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 402,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 404,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 406,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 408,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 410,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 412,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "ssd-nvme-m2-2tb",
+      "name": "NVMe M.2 SSD 2TB",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": null,
+          "status": "missing",
+          "stock_status": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "ssd-nvme-m2-4tb",
+      "name": "NVMe M.2 SSD 4TB",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 614,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 616,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 618,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 620,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 622,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 624,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 626,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "cpu-ryzen-7-9800x3d",
+      "name": "Ryzen 7 9800X3D",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 700,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 702,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 704,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 706,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 708,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 710,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 712,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "cpu-ryzen-9-9950x",
+      "name": "Ryzen 9 9950X",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 807,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 809,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 811,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 813,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 815,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 817,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 819,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "cpu-ryzen-9-9950x3d2",
+      "name": "Ryzen 9 9950X3D2",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 914,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 916,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 918,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 920,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 922,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 924,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 926,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "cpu-core-ultra-7-270k-plus",
+      "name": "Core Ultra 7 270K Plus",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 1000,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 1002,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 1004,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 1006,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 1008,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 1010,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 1012,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rx-9070-xt",
+      "name": "Radeon RX 9070 XT",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 1107,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 1109,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 1111,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 1113,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 1115,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 1117,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 1119,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx-5070-ti",
+      "name": "GeForce RTX 5070 Ti",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 1214,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 1216,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 1218,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 1220,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 1222,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 1224,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 1226,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx-5080",
+      "name": "GeForce RTX 5080",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 1300,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 1302,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 1304,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 1306,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 1308,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 1310,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 1312,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    },
+    {
+      "id": "gpu-rtx-5090",
+      "name": "GeForce RTX 5090",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "price_usd": 1407,
+          "status": "unverified",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-12",
+          "price_usd": 1409,
+          "status": "unverified",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-13",
+          "price_usd": 1411,
+          "status": "unverified",
+          "stock_status": "unknown"
+        },
+        {
+          "date": "2026-12-14",
+          "price_usd": 1413,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-15",
+          "price_usd": 1415,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-16",
+          "price_usd": 1417,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        },
+        {
+          "date": "2026-12-17",
+          "price_usd": 1419,
+          "status": "verified_in_stock",
+          "stock_status": "in_stock"
+        }
+      ]
+    }
+  ]
+}
