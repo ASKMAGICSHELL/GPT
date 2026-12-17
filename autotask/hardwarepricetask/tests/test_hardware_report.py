@@ -46,7 +46,7 @@ class HardwareReportBuildTests(unittest.TestCase):
             self.assertEqual(manifest["chart_count"], 14)
 
             # Preserve the approved two-column card geometry while improving readability.
-            self.assertIn('height:900px;overflow-y:auto;overflow-x:hidden', html)
+            self.assertIn('height:720px;overflow-y:auto;overflow-x:hidden', html)
             svg_text = svg_bytes.decode("utf-8")
             self.assertIn('width="586" height="330"', svg_text)
             self.assertIn('font-size="20" font-weight="700" fill="#20242a"', svg_text)

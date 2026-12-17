@@ -245,7 +245,7 @@ def make_appblock_html(encoded: str, manifest: dict[str, Any]) -> str:
     expected_bytes = manifest["svg_bytes"]
     expected_hash = manifest["svg_sha256"]
     expected_charts = manifest["chart_count"]
-    return f'''<div id="hardware-price-chart-root" style="width:100%;height:900px;overflow-y:auto;overflow-x:hidden">
+    return f'''<div id="hardware-price-chart-root" style="width:100%;height:720px;overflow-y:auto;overflow-x:hidden">
   <div id="hardware-price-chart-status" role="status">正在验证图表数据…</div>
   <div id="hardware-price-chart-content"></div>
 </div>

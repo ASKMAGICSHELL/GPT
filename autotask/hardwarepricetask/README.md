@@ -55,7 +55,7 @@ For every qualifying observation, retain date/time, exact product/SKU, original 
 
 No Chart component or charting JavaScript library is used.
 
-- Python generates one standalone SVG XML document containing all 14 subcharts in two columns. Each card remains 586 × 330 px; card titles, axis labels, and date labels use enlarged type. The AppBlock viewport is fixed at 900 px high with vertical scrolling.
+- Python generates one standalone SVG XML document containing all 14 subcharts in two columns. Each card remains 586 × 330 px; card titles, axis labels, and date labels use enlarged type. The AppBlock viewport is fixed at 720 px high with vertical scrolling.
 - Python owns filtering, date selection, scales, ticks, labels, fixed colors, line coordinates, and marker geometry.
 - Each subchart has its own USD Y-axis.
 - Only verified new in-stock prices are actual observations. Actual markers are solid.
