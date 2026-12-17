@@ -82,39 +82,45 @@ The old memory series were replaced with 16GB, 32GB, and 64GB single-module seri
 - Fixed HEX chart colors must remain stable across reports.
 
 
-## Report chart generation (ChatGPT SVG components)
+## Report chart generation (single SVG in one AppBlock)
 
 The report chart generator is `chart_generator.py`. It reads the canonical
-`price_history.json` and emits SVG-component markup (DIL) to stdout; it does
-not need to save standalone SVG files.
+`price_history.json` and emits **one standalone SVG XML document** containing
+all 14 monitored series. It does not emit DIL markup or save external chart
+assets by default.
 
-Example:
-
-```bash
-python3 chart_generator.py price_history.json > charts_for_report.dil
-```
-
-Generate one series only:
+Run from this directory:
 
 ```bash
-python3 chart_generator.py price_history.json --series-id gpu-rtx-5080
+python3 chart_generator.py price_history.json > hardware_prices.svg
 ```
 
-The report-generation step must insert the emitted markup as actual SVG
-component structure in the assistant response. Do not place it in a code block,
-quote it as text, or treat it as a Markdown image URL. The Python script cannot
-itself invoke the ChatGPT response renderer.
+Or write to a selected output file:
+
+```bash
+python3 chart_generator.py price_history.json --output hardware_prices.svg
+```
+
+The report-generation step must pass the complete SVG XML output into **one**
+AppBlock HTML container as inline SVG. Do not create 14 AppBlocks, do not use a
+Markdown image URL, and do not manually recalculate chart coordinates. Python
+owns filtering, date selection, scales, ticks, points, and SVG generation; the
+model only transfers the generated SVG XML into the container.
 
 Rendering rules:
-- One independent SVG chart per series, using the series' fixed `chart_color`.
-- Seven most recent dates present in the input observations.
-- USD values only; null/unverified observations are not plotted as actual prices.
-- Chart-only carry-forward begins after the first verified in-stock observation.
-  Carried points are hollow; actual observations are solid.
+- One SVG root contains 14 subcharts arranged in two columns.
+- Each subchart retains its fixed series color and independent USD Y-axis.
+- Use the latest seven dates present in the input observations.
+- Only verified new in-stock prices are actual observations; null or
+  unverified values are never plotted as actual prices.
+- Chart-only carry-forward begins after the first verified in-stock quote.
+  Carried points are hollow and include the original quote date in their SVG
+  title; actual observations are solid.
 - Carry-forward is never written back to `price_history.json`.
-- Each chart has its own automatically selected readable Y-axis range and ticks.
+- A series with no verified quote in the selected window displays an explicit
+  no-data message rather than an invented or stale price.
 
-Compatibility note: this generator emits only the SVG elements and attributes
-used by the current report design. If the ChatGPT SVG/DIL component contract
-changes, the report must explicitly flag that `chart_generator.py` needs an
-update before relying on its chart output.
+Compatibility note: the output is standard inline SVG XML. If the ChatGPT
+AppBlock/HTML rendering contract changes, the report must explicitly flag
+that `chart_generator.py` or the HTML wrapper needs an update before relying
+on its chart output.
