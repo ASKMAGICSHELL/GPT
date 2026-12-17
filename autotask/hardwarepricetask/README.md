@@ -1,10 +1,13 @@
-# PC Hardware Price History
+# PC Hardware Price History and Report Builder
 
-This directory stores the rolling seven-calendar-day, source-backed **in-stock purchasable price** history for the hardware monitoring task.
+This directory stores the rolling seven-calendar-day, source-backed new, verifiably purchasable, in-stock price history and the single-script report builder.
 
-## Canonical file
+## Canonical files
 
-- `price_history.json` — canonical machine-readable history. It contains 14 monitored series, one observation slot per series per date, original-currency and USD fields, FX metadata, source URLs, and purchase-availability status.
+- price_history.json — canonical machine-readable price history for 14 monitored series.
+- hardware_report.py — the only required builder script; generates SVG, compresses it, creates AppBlock-compatible HTML, and writes the latest successful manifest.json.
+- manifest.json — diagnostic record for the latest successful build only; overwrite it after each successful build and commit it with the updated price history.
+- output/hardware_charts_appblock.html — generated transient AppBlock source; do not commit it.
 
 ## Monitoring scope
 
@@ -14,13 +17,11 @@ Only one physical desktop DDR5 DIMM is monitored for each capacity:
 
 | Series | Requirement | Fixed chart color |
 |---|---|---|
-| 16GB | Single module, not a kit | `#009E73` |
-| 32GB | Single module, not a kit | `#0072B2` |
-| 64GB | Single module, not a kit | `#E69F00` |
+| 16GB | Single module, not a kit | #009E73 |
+| 32GB | Single module, not a kit | #0072B2 |
+| 64GB | Single module, not a kit | #E69F00 |
 
-- 128GB modules are excluded.
-- Multi-module kits are excluded, even when their combined capacity equals a monitored capacity.
-- Existing desktop-memory scope is retained: laptop SODIMM and ECC/Registered memory are excluded unless the user changes the scope.
+128GB modules and multi-module kits are excluded. Laptop SODIMM and ECC/Registered memory are excluded unless the user changes the scope.
 
 ### Other monitored series
 
@@ -30,99 +31,76 @@ Only one physical desktop DDR5 DIMM is monitored for each capacity:
 
 ## Strict price eligibility
 
-Only record the lowest price for a **new item that is currently verifiably purchasable and in stock in the seller's local market**.
+Only record the lowest price for a new item that is currently verifiably purchasable and in stock in the seller's local market. A price-only listing is insufficient.
 
-A qualifying offer must have evidence such as an in-stock status with an active purchase path, a working add-to-cart path, or confirmed local pickup availability. A listing page showing a price alone is insufficient.
-
-Exclude:
-- out-of-stock products, preorders, waitlists, and unavailable listings;
-- bundle-only, build-only, or system-purchase prices;
-- used, refurbished, open-box, or otherwise non-new goods;
-- prices whose purchase availability cannot be verified.
+Exclude out-of-stock products, preorders, waitlists, unavailable listings, bundle-only/build-only/system-purchase prices, used/refurbished/open-box goods, and offers whose purchase availability cannot be verified.
 
 The seller does not need to ship to Taiwan. Local purchase or pickup in the seller's own market is sufficient. Do not add unverified shipping, import duty, or tax to the item price.
 
-## Data fields and currency
+For every qualifying observation, retain date/time, exact product/SKU, original currency and price, USD price, FX rate/date/source, seller/market, product URL, source evidence, and stock/purchase status. Missing or unverified prices must be null.
 
-For every qualifying observation, retain:
-- date and collection timestamp;
-- exact product name, SKU, and relevant specification;
-- original currency and original purchasable price;
-- USD-converted price;
-- FX rate, FX date, and FX source;
-- seller/market, product URL, and source evidence;
-- stock and purchase-availability status.
-
-Use the latest documented FX rate available at or before collection time. Never use a future rate. Missing or unverified prices must be `null`.
-
-## Historical migration
-
-The original 2026-12-11 through 2026-12-17 CoolPC snapshots are listing archives, not proof of stock or purchase availability. Under the new strict rule, their former numeric prices have been removed from active price fields. The original values remain recoverable from the prior Git commit history, but are not treated as valid in-stock observations.
-
-The old memory series were replaced with 16GB, 32GB, and 64GB single-module series. The previous 32GB/64GB kits and 128GB kit are no longer monitored.
-
-## Updating the rolling window
+## Updating price history
 
 1. Read this JSON before collecting data.
-2. Collect only the current day's quotes using available product-search, retailer, and browser-crawling plugins.
-3. Verify local purchase availability for each candidate; do not require shipping to Taiwan.
-4. Select only the lowest qualifying in-stock price for each series and market observation.
-5. Record original currency, USD conversion, FX metadata, exact SKU, source URL, collection time, and purchase evidence.
-6. If no qualifying offer can be verified, store `null` and an explicit missing/unverified status.
-7. Reruns on the same date must replace that date's record (idempotent update).
-8. Preserve earlier verified observations unchanged; retain only the latest seven calendar dates.
-9. Validate JSON syntax, dates, series count, duplicate records, and source evidence before committing.
+2. Collect current-day quotes using product-search, retailer, and browser-crawling sources.
+3. Verify local purchase availability for each candidate.
+4. Select the lowest qualifying in-stock price for each series and market observation.
+5. Record the original price, USD conversion, FX metadata, SKU, source URL, collection time, and purchase evidence.
+6. If no qualifying offer can be verified, store null and an explicit missing/unverified status.
+7. Reruns on the same date replace that date's record (idempotent update).
+8. Preserve earlier observations unchanged and retain the latest seven calendar dates.
+9. Validate JSON syntax, dates, series count, duplicates, and source evidence before committing.
 
-## Chart rules
+## Chart rules and rendering architecture
 
-- Charts use the latest seven calendar dates.
-- Missing values remain null in the JSON.
-- Carry-forward is allowed only in chart rendering, using a distinct hollow marker and identifying the original quote date.
-- Actual in-stock observations use solid markers.
-- Fixed HEX chart colors must remain stable across reports.
+No Chart component or charting JavaScript library is used.
 
+- Python generates one standalone SVG XML document containing all 14 subcharts in one column, one full-width card per row.
+- Python owns filtering, date selection, scales, ticks, labels, fixed colors, line coordinates, and marker geometry.
+- Each subchart has its own USD Y-axis.
+- Only verified new in-stock prices are actual observations. Actual markers are solid.
+- Chart-only carry-forward begins after the first verified quote. Carried markers are hollow and identify the original quote date in the SVG title.
+- Carry-forward is never written back to price_history.json.
+- A series with no verified quote in the selected window displays an explicit no-data message.
+- The SVG is GZIP-compressed and Base64-encoded by Python, then embedded in a self-contained HTML fragment.
+- AppBlock runs browser-native JavaScript using DecompressionStream("gzip"), validates Base64 length, decompressed byte length, SHA-256, XML/SVG root, and chart count, then inserts the SVG into the DOM.
+- The browser's native SVG engine renders the charts. The browser does not recalculate or redraw chart geometry.
 
-## Report chart generation (single SVG in one AppBlock)
-
-The report chart generator is `chart_generator.py`. It reads the canonical
-`price_history.json` and emits **one standalone SVG XML document** containing
-all 14 monitored series. It does not emit DIL markup or save external chart
-assets by default.
+## Build one complete AppBlock source
 
 Run from this directory:
 
-```bash
-python3 chart_generator.py price_history.json > hardware_prices.svg
-```
+    python3 hardware_report.py price_history.json
 
-Or write to a selected output file:
+Optional output directory:
 
-```bash
-python3 chart_generator.py price_history.json --output hardware_prices.svg
-```
+    python3 hardware_report.py price_history.json --output-dir output
 
-The report-generation step must pass the complete SVG XML output into **one**
-AppBlock HTML container as inline SVG. Do not create 14 AppBlocks, do not use a
-Markdown image URL, and do not manually recalculate chart coordinates. Python
-owns filtering, date selection, scales, ticks, points, and SVG generation; the
-model only transfers the generated SVG XML into the container.
+The script creates:
 
-Rendering rules:
-- One SVG root contains 14 subcharts arranged in a single column, with one full-width card per row.
-- Each subchart retains its fixed series color and independent USD Y-axis.
-- Use the latest seven dates present in the input observations.
-- Only verified new in-stock prices are actual observations; null or
-  unverified values are never plotted as actual prices.
-- Chart-only carry-forward begins after the first verified in-stock quote.
-  Carried points are hollow and include the original quote date in their SVG
-  title; actual observations are solid.
-- Carry-forward is never written back to `price_history.json`.
-- A series with no verified quote in the selected window displays an explicit
-  no-data message rather than an invented or stale price.
+- output/hardware_charts_appblock.html — complete HTML/JavaScript fragment to copy verbatim into one AppBlock.
+- manifest.json — metadata for the latest successful build.
 
-Portable regression fixture: tests/test_price_history.json contains synthetic observations for all 14 series, including missing data and carry-forward cases. Run python3 chart_generator.py tests/test_price_history.json --output tests/test_output.svg and parse the output as XML to verify the generated SVG. The fixture is synthetic and must never be used as market-price data.
+The build validates the exact embedded Base64 payload by decoding it and checking that the recovered SVG bytes and SHA-256 match the original SVG before publishing either output. Failed builds do not overwrite the last successful manifest or HTML.
 
-Compatibility note: the output is standard inline SVG XML. If the ChatGPT
-AppBlock/HTML rendering contract changes, the report must explicitly flag
-that `chart_generator.py` or the HTML wrapper needs an update before relying
-on its chart output.
+AppBlock integration: read the generated HTML file and place its complete contents inside one AppBlock body. AppBlock does not load a local Termux path directly; the source must be transferred into the response. Do not manually retype, shorten, or reconstruct the Base64 payload. The browser performs an independent validation after transfer.
+
+## Manifest and version control
+
+manifest.json is a rolling diagnostic file: keep only the latest successful build. It records input and builder SHA-256, build time, date window, chart count, SVG bytes/hash, GZIP bytes, and Base64 character count.
+
+Commit price_history.json and manifest.json together after a successful build. Commit hardware_report.py when the builder changes. Do not commit generated output/hardware_charts_appblock.html; it is a build artifact that is embedded in the report.
+
+## Regression tests
+
+The synthetic fixture tests/test_price_history.json contains all 14 series and includes missing-price and carry-forward cases. It is test-only and must never be used as market-price data.
+
+Run:
+
+    python3 -m unittest discover -s tests -v
+
+The test builds a complete AppBlock HTML fragment, extracts and decompresses its embedded payload, verifies byte length and SHA-256, parses the SVG as XML, checks all 14 chart groups, and confirms that browser-native decompression and validation code are present.
+
+## Compatibility rule
+
+If the ChatGPT AppBlock/HTML rendering contract changes, the report must explicitly flag that hardware_report.py or the AppBlock integration needs an update before relying on the chart output. This pipeline uses native inline SVG, not the ChatGPT Chart component.

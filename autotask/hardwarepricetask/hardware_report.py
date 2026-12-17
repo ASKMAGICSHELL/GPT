@@ -9,6 +9,13 @@ No third-party dependencies are required.
 from __future__ import annotations
 
 import argparse
+import base64
+import gzip
+import hashlib
+import re
+import tempfile
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 import json
 import math
 import sys
@@ -221,24 +228,84 @@ def build_svg(series_list: list[dict[str, Any]], dates: list[str]) -> str:
     parts.append("</svg>")
     return "\n".join(parts)
 
-def main() -> int:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("input", nargs="?", default="price_history.json",
-                        help="Input price history JSON (default: price_history.json)")
-    parser.add_argument("--series-id", help="Optional: include only one named series in the SVG")
-    parser.add_argument("--output", help="Write SVG XML to this file; default stdout")
-    args = parser.parse_args()
+def sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
-    try:
-        data = json.loads(Path(args.input).read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError) as exc:
-        print(f"ERROR: cannot read valid JSON from {args.input}: {exc}", file=sys.stderr)
-        return 2
 
+def atomic_write(path: Path, content: bytes) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as tmp:
+        tmp.write(content)
+        temp_name = tmp.name
+    Path(temp_name).replace(path)
+
+
+def make_appblock_html(encoded: str, manifest: dict[str, Any]) -> str:
+    expected_b64 = manifest["base64_characters"]
+    expected_bytes = manifest["svg_bytes"]
+    expected_hash = manifest["svg_sha256"]
+    expected_charts = manifest["chart_count"]
+    return f'''<div id="hardware-price-chart-root" style="width:100%;overflow:auto">
+  <div id="hardware-price-chart-status" role="status">正在验证图表数据…</div>
+  <div id="hardware-price-chart-content"></div>
+</div>
+<script>
+(async function () {{
+  const encoded = "{encoded}";
+  const expectedBase64Length = {expected_b64};
+  const expectedByteLength = {expected_bytes};
+  const expectedSha256 = "{expected_hash}";
+  const expectedChartCount = {expected_charts};
+  const status = document.getElementById("hardware-price-chart-status");
+  const content = document.getElementById("hardware-price-chart-content");
+  try {{
+    if (encoded.length !== expectedBase64Length) {{
+      throw new Error("Base64 长度不匹配：" + encoded.length + "/" + expectedBase64Length);
+    }}
+    const binary = atob(encoded);
+    const compressed = Uint8Array.from(binary, c => c.charCodeAt(0));
+    const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const buffer = await new Response(stream).arrayBuffer();
+    if (buffer.byteLength !== expectedByteLength) {{
+      throw new Error("SVG 字节数不匹配：" + buffer.byteLength + "/" + expectedByteLength);
+    }}
+    const digest = await crypto.subtle.digest("SHA-256", buffer);
+    const actualHash = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, "0")).join("");
+    if (actualHash !== expectedSha256) {{
+      throw new Error("SVG SHA-256 校验失败");
+    }}
+    const svgText = new TextDecoder("utf-8", {{fatal:true}}).decode(buffer);
+    const parsed = new DOMParser().parseFromString(svgText, "image/svg+xml");
+    if (parsed.querySelector("parsererror")) throw new Error("SVG XML 解析失败");
+    const svg = parsed.documentElement;
+    if (svg.localName !== "svg" || svg.namespaceURI !== "http://www.w3.org/2000/svg") {{
+      throw new Error("文档根节点不是有效 SVG");
+    }}
+    const chartCount = svg.querySelectorAll('g[transform^="translate("]').length;
+    if (chartCount !== expectedChartCount) {{
+      throw new Error("图表数量不匹配：" + chartCount + "/" + expectedChartCount);
+    }}
+    content.replaceChildren(document.importNode(svg, true));
+    status.textContent = "验证通过 · " + chartCount + " 张图表 · SHA-256 匹配";
+    status.style.color = "#16803c";
+  }} catch (error) {{
+    status.textContent = "图表加载失败：" + (error && error.message ? error.message : String(error));
+    status.style.color = "#b42318";
+    throw error;
+  }}
+}})();
+</script>
+'''
+
+
+def build(input_path: Path, output_dir: Path, expected_charts: int = 14) -> dict[str, Any]:
+    raw_json = input_path.read_bytes()
+    data = json.loads(raw_json.decode("utf-8"))
     series_list = data.get("series")
     if not isinstance(series_list, list) or not series_list:
-        print("ERROR: input JSON has no non-empty 'series' array", file=sys.stderr)
-        return 2
+        raise ValueError("input JSON has no non-empty 'series' array")
+    if len(series_list) != expected_charts:
+        raise ValueError(f"expected {expected_charts} series, got {len(series_list)}")
 
     all_dates = sorted({
         str(obs.get("date"))
@@ -248,23 +315,76 @@ def main() -> int:
     })
     dates = all_dates[-7:]
     if not dates:
-        print("ERROR: no observation dates found", file=sys.stderr)
-        return 2
+        raise ValueError("no observation dates found")
 
-    selected = [
-        series for series in series_list
-        if not args.series_id or series.get("id") == args.series_id
-    ]
-    if args.series_id and not selected:
-        print(f"ERROR: unknown series id: {args.series_id}", file=sys.stderr)
-        return 2
+    svg_text = build_svg(series_list, dates) + "\n"
+    svg_bytes = svg_text.encode("utf-8")
+    root = ET.fromstring(svg_bytes)
+    if root.tag != "{http://www.w3.org/2000/svg}svg":
+        raise ValueError("generated document root is not SVG")
+    chart_count = len(root.findall(".//{http://www.w3.org/2000/svg}g"))
+    if chart_count != expected_charts:
+        raise ValueError(f"generated SVG chart count mismatch: {chart_count}")
 
-    svg = build_svg(selected, dates) + "\n"
-    if args.output:
-        Path(args.output).write_text(svg, encoding="utf-8")
-    else:
-        sys.stdout.write(svg)
+    compressed = gzip.compress(svg_bytes, compresslevel=9, mtime=0)
+    encoded = base64.b64encode(compressed).decode("ascii")
+    script_bytes = Path(__file__).read_bytes()
+    manifest = {
+        "manifest_version": 1,
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "input_file": input_path.name,
+        "input_sha256": sha256(raw_json),
+        "builder_file": Path(__file__).name,
+        "builder_sha256": sha256(script_bytes),
+        "date_window": {"start": dates[0], "end": dates[-1], "count": len(dates)},
+        "chart_count": chart_count,
+        "svg_bytes": len(svg_bytes),
+        "svg_sha256": sha256(svg_bytes),
+        "gzip_bytes": len(compressed),
+        "base64_characters": len(encoded),
+        "rendering": "native-inline-svg",
+        "compression": "gzip",
+    }
+    html_text = make_appblock_html(encoded, manifest)
+    html_bytes = html_text.encode("utf-8")
+
+    match = re.search(r'const encoded = "([A-Za-z0-9+/=]+)";', html_text)
+    if not match or len(match.group(1)) != manifest["base64_characters"]:
+        raise ValueError("generated HTML Base64 payload failed length validation")
+    decoded = gzip.decompress(base64.b64decode(match.group(1), validate=True))
+    if decoded != svg_bytes or sha256(decoded) != manifest["svg_sha256"]:
+        raise ValueError("generated HTML payload failed round-trip SHA-256 validation")
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    atomic_write(output_dir / "hardware_charts_appblock.html", html_bytes)
+    manifest_bytes = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    atomic_write(output_dir.parent / "manifest.json", manifest_bytes)
+    return manifest
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Build hardware SVG charts and AppBlock HTML in one step.")
+    parser.add_argument("input", nargs="?", default="price_history.json",
+                        help="Input price history JSON (default: price_history.json)")
+    parser.add_argument("--output-dir", default="output",
+                        help="Directory for generated AppBlock HTML (default: output)")
+    parser.add_argument("--expected-charts", type=int, default=14,
+                        help="Expected number of monitored series (default: 14)")
+    args = parser.parse_args()
+    try:
+        manifest = build(Path(args.input), Path(args.output_dir), args.expected_charts)
+    except (OSError, ValueError, json.JSONDecodeError, ET.ParseError, gzip.BadGzipFile) as exc:
+        print(f"ERROR: build failed: {exc}", file=sys.stderr)
+        return 2
+    print("Build successful")
+    print(f"Charts: {manifest['chart_count']}")
+    print(f"SVG: {manifest['svg_bytes']} bytes · SHA-256 {manifest['svg_sha256']}")
+    print(f"GZIP: {manifest['gzip_bytes']} bytes")
+    print(f"Base64: {manifest['base64_characters']} characters")
+    print(f"HTML: {Path(args.output_dir) / 'hardware_charts_appblock.html'}")
+    print(f"Manifest: {Path(args.output_dir).parent / 'manifest.json'}")
     return 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
