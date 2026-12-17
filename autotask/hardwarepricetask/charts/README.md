@@ -1,55 +1,36 @@
-# Hardware Price Chart Templates
+# Hardware Price Chart Component Generator
 
-This directory contains the reusable SVG template, series styling configuration, and dependency-free Python renderer for the hardware price monitoring report.
+This directory targets ChatGPT's native `<Chart>` component instead of generating SVG/PNG artwork.
 
 ## Files
 
-- `chart_template.svg` — shared SVG document shell and visual styles.
-- `chart_config.json` — all 14 series IDs, labels, fixed HEX colors, and rendering constraints.
-- `render_chart.py` — fills the template from the canonical price history and writes a complete SVG dashboard.
+- `chart_config.json` — 14 monitored series and chart policy.
+- `chart_generator.py` — reads canonical `price_history.json` and emits DIL `<Chart>` component source.
+- `examples/chart_components.md` — generated example from canonical data.
 
-## Layout\n\nThe current layout is a single column. Change `layout.columns`, `card_width`, `card_height`, and spacing in `chart_config.json` to adjust the dashboard without rewriting the renderer. The renderer calculates the SVG canvas dimensions from these settings.\n\n## Render
+The previous `chart_template.svg` and `render_chart.py` are legacy artifacts and are not used by this workflow.
 
-From this directory:
-
-```bash
-python3 render_chart.py
-```
-
-Or provide explicit input and output paths:
+## Generate
 
 ```bash
-python3 render_chart.py ../price_history.json ./hardware_price_dashboard.svg
+python3 chart_generator.py
+python3 chart_generator.py --carry-forward
 ```
 
-The renderer uses only the Python standard library.
+Default behavior preserves missing dates as `null`. Carry-forward is opt-in and affects chart data only; it never modifies canonical JSON.
 
-## Layout and scale
+## Final response integration
 
-The report uses 14 vertically stacked small-multiple panels (one column, fourteen rows) so each chart has enough horizontal room to read its date axis and USD scale. Each hardware series has its own USD vertical scale, so high-priced GPUs cannot flatten the CPU, memory, or SSD charts. All panels share the same seven calendar dates on the horizontal axis.
+The script emits one `<Chart>` component per hardware series, preserving independent price scales and ensuring all 14 series have a component, including series without verified prices. The automation/model must insert these as actual DIL components in the final brief, not as a code block or external image URL.
 
-## Data behavior
+## Chart component compatibility
 
-- Only observations with `status = "verified_in_stock"` and a positive numeric `price_usd` are actual plotted prices.
-- Actual observations are solid circles in the series' fixed color.
-- Missing days after a prior actual observation may be shown as chart-only carry-forward values using hollow circles and dashed connecting segments.
-- A missing day before the first actual observation remains blank.
-- Carry-forward values are never written back to `price_history.json`.
-- Every configured series gets a panel, even when it has only one or zero actual prices.
-- The latest actual price label is checked against the last date's source observation.
+- `CHART_COMPONENT_CONTRACT_VERSION` is a manually maintained marker, not an automatic live API detector.
+- The generator targets the documented Chart contract: `chartType`, `xKey`, `series`, and `data`.
+- If Chart schema, supported props, or rendering behavior changes, update and retest `chart_generator.py` before relying on it.
+- The daily brief must explicitly report any detected compatibility change, unconfirmed compatibility, or required generator update. Never silently omit charts or fall back to SVG/image hosting.
+- Native Chart controls its own palette; configured HEX colors are metadata only unless the component exposes a supported color prop.
 
-## Visual constraints
+## Validation
 
-- Line + circle chart only; no area chart or area fill.
-- No triangles, polygons, or decorative point shapes.
-- No implicit SVG fill colors on data markers.
-- Missing values are never replaced by zero.
-- Lines connect only adjacent renderable dates; there is no fabricated drop to zero.
-- Every series uses its fixed HEX color.
-- Y-axis bounds are calculated independently per series from the values being displayed.
-
-## Important integration note
-
-The daily automation should read this directory as the single source of chart rendering rules, pass the canonical JSON to `render_chart.py`, and embed or display the generated SVG in its report. It should not hand-author a second chart implementation in the task prompt.
-
-The current canonical JSON is the input contract. The renderer intentionally fails if the configured 14 series are missing or if the latest displayed actual price does not match the source JSON.
+The generator fails if config/data do not both contain exactly 14 series, a configured ID is missing, or no date window can be determined. It emits a manifest with date window, contract version, and verified observation count.
