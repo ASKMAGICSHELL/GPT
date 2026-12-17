@@ -1,106 +1,163 @@
-# PC Hardware Price History and Report Builder
+# PC 硬件新品最低价监测：数据规范与图表构建器
 
-This directory stores the rolling seven-calendar-day, source-backed new, verifiably purchasable, in-stock price history and the single-script report builder.
+本目录是《PC硬件新品最低价监测》的技术规范与构建器。自动化任务指令只定义每日执行流程；本 README 是监测范围、数据口径、价格资格、JSON 结构、图表和发布规则的完整说明。
 
-## Canonical files
+## 1. 文件职责
 
-- price_history.json — canonical machine-readable price history for 14 monitored series.
-- hardware_report.py — the only required builder script; generates SVG, compresses it, creates AppBlock-compatible HTML, and writes the latest successful manifest.json.
-- manifest.json — diagnostic record for the latest successful build only; overwrite it after each successful build and commit it with the updated price history.
-- output/hardware_charts_appblock.html — generated transient AppBlock source; do not commit it.
+- `README.md`：规范手册，记录所有监测规则和技术契约。
+- `hardware_report.py`：唯一正式构建脚本，从规范 JSON 生成 14 张原生 SVG 子图、GZIP/Base64 数据、完整 AppBlock HTML 和构建 manifest。
+- `price_history.json`：唯一规范价格历史数据源。只保存实际核验的观测，不保存图表沿用值。
+- `manifest.json`：最近一次成功构建的诊断记录；每次成功构建后覆盖，并与本次数据或构建器变更一起提交。
+- `tests/test_hardware_report.py`：构建器回归测试。
+- `tests/test_price_history.json`：仅用于测试的合成数据，严禁作为市场报价或正式日报输入。
+- `output/`、HTML、SVG 和临时文件：不属于仓库交付物；正式执行应在临时工作目录生成。
 
-## Monitoring scope
+## 2. 监测项目：14 个固定系列
 
-### DDR5 memory
+系列 ID 必须沿用 JSON 中的现有值，不得随意重命名。颜色在所有报告和日期中固定：
 
-Only one physical desktop DDR5 DIMM is monitored for each capacity:
+| 类别 | Series ID | 监测规格 | 固定颜色 |
+|---|---|---|---|
+| 内存 | memory-ddr5-16gb-single | DDR5 桌面 DIMM 16GB 单模块 | #009E73 |
+| 内存 | memory-ddr5-32gb-single | DDR5 桌面 DIMM 32GB 单模块 | #0072B2 |
+| 内存 | memory-ddr5-64gb-single | DDR5 桌面 DIMM 64GB 单模块 | #E69F00 |
+| SSD | ssd-nvme-m2-1tb | PCIe NVMe M.2 1TB | #CC79A7 |
+| SSD | ssd-nvme-m2-2tb | PCIe NVMe M.2 2TB | #D55E00 |
+| SSD | ssd-nvme-m2-4tb | PCIe NVMe M.2 4TB | #56B4E9 |
+| CPU | cpu-ryzen-7-9800x3d | AMD Ryzen 7 9800X3D | #332288 |
+| CPU | cpu-ryzen-9-9950x | AMD Ryzen 9 9950X | #AA4499 |
+| CPU | cpu-ryzen-9-9950x3d2 | AMD Ryzen 9 9950X3D2 Dual Edition | #117733 |
+| CPU | cpu-core-ultra-7-270k-plus | Intel Core Ultra 7 270K Plus | #882255 |
+| GPU | gpu-rx-9070-xt | AMD Radeon RX 9070 XT | #44AA99 |
+| GPU | gpu-rtx-5070-ti | NVIDIA GeForce RTX 5070 Ti | #999933 |
+| GPU | gpu-rtx-5080 | NVIDIA GeForce RTX 5080 | #661100 |
+| GPU | gpu-rtx-5090 | NVIDIA GeForce RTX 5090 | #6699CC |
 
-| Series | Requirement | Fixed chart color |
-|---|---|---|
-| 16GB | Single module, not a kit | #009E73 |
-| 32GB | Single module, not a kit | #0072B2 |
-| 64GB | Single module, not a kit | #E69F00 |
+### 2.1 DDR5 内存
 
-128GB modules and multi-module kits are excluded. Laptop SODIMM and ECC/Registered memory are excluded unless the user changes the scope.
+- 只纳入桌面 DDR5 DIMM，不纳入笔记本 SO-DIMM。
+- 系列按单根模块容量划分：16GB、32GB、64GB。频率和时序不设限制，记录品牌、型号、速度及时序。
+- 普通非 ECC UDIMM 可纳入。
+- ECC UDIMM 只有在确认具体模块至少兼容一款面向普通消费者的桌面主板，且在卖家当地市场可由普通消费者直接购买时才可纳入；记录兼容主板和依据。仅服务器平台支持或兼容性无法核实的 ECC 排除。
+- RDIMM、LRDIMM、Registered DIMM、服务器专用内存均排除。
+- 独立单条报价优先。只有该容量没有合格独立单条报价时，才允许将纯内存同规格套条折算为单根等效价格。
+- 可折算套条必须全新、现货、当地消费者可直接购买；套内模块容量、型号和规格一致；不得混合容量/型号，不得捆绑其他硬件。
+- 折算公式：套装页面实际商品售价 ÷ 模块数量。不得计入优惠券、返现、会员专属价、以旧换新或其他特殊条件。
+- 如果存在合格独立单条，套条仅作为补充参考，不得取代独立单条主报价。
+- JSON 必须保留 `is_split_kit`、套装商品名称/SKU、总容量、模块数量、单模块容量、套装原价/币种、换算后套装 USD 总价、单根等效 USD 价格、商品 URL、卖家/地区、库存状态、采集时间及折算过程。主报价 `price_usd` 对套条表示单根等效价。
+- 不得把套条折算规则扩展到 SSD、CPU 或 GPU。
 
-### Other monitored series
+### 2.2 SSD
 
-- CPUs: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, Intel Core Ultra 7 270K Plus.
-- GPUs: Radeon RX 9070 XT, GeForce RTX 5070 Ti, RTX 5080, RTX 5090.
-- SSDs: PCIe NVMe M.2 1TB, 2TB, and 4TB.
+只纳入全新、独立零售、PCIe NVMe M.2 1TB/2TB/4TB 商品。PCIe 代际可不同，尽量记录型号、尺寸、主控、NAND、DRAM 和散热片信息。排除 SATA M.2、外置 SSD、非 NVMe、容量不符、套装或整机限定商品。
 
-## Strict price eligibility
+### 2.3 CPU
 
-Only record the lowest price for a new item that is currently verifiably purchasable and in stock in the seller's local market. A price-only listing is insufficient.
+监测 Ryzen 7 9800X3D、Ryzen 9 9950X、Ryzen 9 9950X3D2 Dual Edition、Core Ultra 7 270K Plus。盒装和散片/托盘均可参与，但必须标注包装形态、保修和销售条件。仅限普通消费者当地可直接购买；排除企业/系统集成商限定、整机采购限定商品。
 
-Exclude out-of-stock products, preorders, waitlists, unavailable listings, bundle-only/build-only/system-purchase prices, used/refurbished/open-box goods, and offers whose purchase availability cannot be verified.
+### 2.4 GPU
 
-The seller does not need to ship to Taiwan. Local purchase or pickup in the seller's own market is sufficient. Do not add unverified shipping, import duty, or tax to the item price.
+监测 RX 9070 XT、RTX 5070 Ti、RTX 5080、RTX 5090。只纳入全新独立零售显卡；记录品牌、完整板卡 SKU、显存容量、散热/水冷形态。排除型号混淆、配件、整机或组合套餐限定商品。
 
-For every qualifying observation, retain date/time, exact product/SKU, original currency and price, USD price, FX rate/date/source, seller/market, product URL, source evidence, and stock/purchase status. Missing or unverified prices must be null.
+## 3. 有效报价与全球比较口径
 
-## Updating price history
+1. 每个系列每天只记录一个最低有效报价：本轮实际搜索并核实的市场/来源中，USD 换算后最低的合格商品售价。
+2. 至少主动尝试美国、日本、台湾及其他可用的可靠零售市场；报告披露实际搜索国家/地区、零售商、工具和覆盖限制。不得声称穷尽全球市场。
+3. 只要求商品能在卖家所在市场由普通消费者直接购买，不检查是否配送到台湾或其他跨境目的地。
+4. 必须核实商品身份/规格、全新状态、现货/可购买证据、消费者购买资格、商品售价/币种、卖家和地区。优先打开具体商品页核验；搜索摘要和目录价格不能单独作为有效证据。
+5. 排除缺货、预售、等待补货、通知登记、库存不明、二手、翻新、拆机、租赁、配件、明显错误价、无法识别商品、整机/搭售/企业专属/会员专属/以旧换新/返现后价格。
+6. 数值只记录商品本身售价，不加运费、税费或支付手续费。页面标价含税时保留原标价并注明含税；结账另计或未知时如实标注。
+7. 没有合格报价时，价格字段保持 null，并记录缺失原因；不得用旧价回填、不得将搜索摘要当作库存证明。
+8. 报告必须使用“本轮检索市场中的最低有效报价”等准确措辞，不得宣称已穷尽全世界。
 
-1. Read this JSON before collecting data.
-2. Collect current-day quotes using product-search, retailer, and browser-crawling sources.
-3. Verify local purchase availability for each candidate.
-4. Select the lowest qualifying in-stock price for each series and market observation.
-5. Record the original price, USD conversion, FX metadata, SKU, source URL, collection time, and purchase evidence.
-6. If no qualifying offer can be verified, store null and an explicit missing/unverified status.
-7. Reruns on the same date replace that date's record (idempotent update).
-8. Preserve earlier observations unchanged and retain the latest seven calendar dates.
-9. Validate JSON syntax, dates, series count, duplicates, and source evidence before committing.
+## 4. 搜索、汇率与数据证据
 
-## Chart rules and rendering architecture
+- 使用当前实际可用且已连接的商品搜索、零售商、浏览器或网页抓取工具；工具不可用时继续其他项目并披露限制。不得声称使用未实际调用的工具。
+- 尽量交叉搜索多个市场/零售商，并对最终最低价再次核验。保留候选未入选原因。
+- USD 为统一比较货币。原始金额和币种必须保留；非 USD 报价记录汇率数值、日期/时间、来源名称及 URL。尽量使用采集时间附近且各市场可比的汇率窗口。
+- 套条折算先保留套装原币总价，换算成 USD 后再除以模块数量。
+- 运费、税费和支付手续费不得加入比较价；单独记录页面税费/运费状态。
+- `price_twd` 仅在原币为 TWD 时填写，否则为 null。
 
-No Chart component or charting JavaScript library is used.
+## 5. JSON 数据维护
 
-- Python generates one standalone SVG XML document containing all 14 subcharts in two columns. Each card remains 586 × 330 px; card titles, axis labels, and date labels use enlarged type. The AppBlock viewport is fixed at 720 px high with vertical scrolling.
-- Python owns filtering, date selection, scales, ticks, labels, fixed colors, line coordinates, and marker geometry.
-- Each subchart has its own USD Y-axis.
-- Only verified new in-stock prices are actual observations. Actual markers are solid.
-- Chart-only carry-forward begins after the first verified quote. Carried markers are hollow and identify the original quote date in the SVG title.
-- Carry-forward is never written back to price_history.json.
-- A series with no verified quote in the selected window displays an explicit no-data message.
-- The SVG is GZIP-compressed and Base64-encoded by Python, then embedded in a self-contained HTML fragment.
-- AppBlock runs browser-native JavaScript using DecompressionStream("gzip"), validates Base64 length, decompressed byte length, SHA-256, XML/SVG root, and chart count, then inserts the SVG into the DOM.
-- The browser's native SVG engine renders the charts. The browser does not recalculate or redraw chart geometry.
+- 文件：`price_history.json`；结构以当前文件为准，兼容既有历史，不得凭记忆重建 schema。
+- 保留全部既有历史观测；每日每系列最多一个日期观测。同日重跑采用幂等更新，不产生重复日期。
+- 仅写入当日真实核验的观测。缺失价格保持 null；图表沿用值不得写回 JSON。
+- 有效价格应具备商品名称/SKU、原币金额/币种、USD 价、卖家/地区、商品 URL、库存证据、采集时间、税费/运费状态和汇率信息（适用时）。
+- 套条折算必须具备完整套装元数据和计算依据。
+- 向后兼容地添加字段，不删除或重命名既有字段，不破坏历史记录。旧数据若不符合当前核验口径，保留但在质量说明中标记为旧口径/未核实。
+- 写入前验证 JSON 可解析、14 个系列齐全、日期无重复、有效价有来源和库存证据、币种/汇率字段合理、套条计算正确。
 
-## Build one complete AppBlock source
+## 6. 图表规范
 
-Run from this directory:
+- 最近连续 7 个日历日，横轴日期，纵轴 USD，并显示可读刻度。
+- 每个系列固定使用上表 HEX 颜色。实心圆表示该日真实有效报价；同色空心圆表示仅用于视觉连续性的历史沿用值。
+- 沿用只能从窗口内或窗口开始前最近一次有效报价向未来延续；不得在首次有效报价之前回填。沿用值标注原始报价日期。
+- 原始 null、缺货、未核实或解析失败不得变为 0，不得画成价格点。
+- 只允许散点/折线和圆形标记；禁止面积图、堆叠面积、渐变填充、三角形/梯形、多边形闭合到零轴、虚假插值。折线必须显式 `fill="none"`。
+- SVG 的图形元素必须显式设置 fill/stroke；背景透明或白色，网格浅灰。不得出现黑色价格序列。
+- 14 张子图、双列卡片布局。SVG 宽 1240px；卡片 586×330px；卡片标题 20px；Y 轴价格标签 14px；日期标签 14px；卡片注释/图例 15px；主标题 28px；副标题 15px；主图例标签 13px。
+- AppBlock 外层容器固定 720px 高，纵向滚动、隐藏横向溢出。
+- 不使用 ChatGPT Chart 组件或第三方 JS 图表库；Python 负责坐标和 SVG，浏览器原生 SVG 负责显示。
 
-    python3 hardware_report.py price_history.json
+## 7. 构建脚本与临时输出
 
-Optional output directory:
+唯一正式构建脚本是 `hardware_report.py`；旧 `chart_generator.py` 已不属于本工作流。
 
-    python3 hardware_report.py price_history.json --output-dir output
+推荐命令：
 
-The script creates:
+    RUN_DIR="$(mktemp -d "${TMPDIR:-/tmp}/hardware_report.XXXXXX")"
+    python3 hardware_report.py price_history.json --output-dir "$RUN_DIR"
 
-- output/hardware_charts_appblock.html — complete HTML/JavaScript fragment to copy verbatim into one AppBlock.
-- manifest.json — metadata for the latest successful build.
+脚本输出目录中生成：
+- `hardware_charts_appblock.html`：完整 HTML/JavaScript，必须原样嵌入一个 AppBlock。
+- `manifest.json`：本次成功构建的诊断信息。
 
-The build validates the exact embedded Base64 payload by decoding it and checking that the recovered SVG bytes and SHA-256 match the original SVG before publishing either output. Failed builds do not overwrite the last successful manifest or HTML.
+不指定 `--output-dir` 时，脚本应通过 Python 系统临时目录创建唯一临时目录；不得默认在仓库中创建/写入 `output/`。Termux 等环境的 `/tmp` 可能不可写，应优先使用 `TMPDIR` 或系统提供的临时目录。临时 HTML、SVG、测试输出不得提交到 Git。
 
-AppBlock integration: read the generated HTML file and place its complete contents inside one AppBlock body. AppBlock does not load a local Termux path directly; the source must be transferred into the response. Do not manually retype, shorten, or reconstruct the Base64 payload. The browser performs an independent validation after transfer.
+构建器应：
+1. 读取正式 JSON，检查 14 个系列并选择最近连续 7 个日历日。
+2. 生成 SVG，检查 XML 根节点和图表数量。
+3. GZIP 压缩并 Base64 编码。
+4. 生成独立 AppBlock HTML，记录 Base64 长度、SVG 字节数和 SHA-256。
+5. 在发布文件前完成 Base64 解码、GZIP 解压、字节长度和 SHA-256 往返验证。
+6. 仅在所有构建校验成功后写出 HTML 和 manifest；失败不得覆盖上一次成功的输出。
+7. manifest 记录输入 JSON SHA-256、构建脚本 SHA-256、构建时间、七日窗口、图表数、SVG 字节数/SHA-256、GZIP 字节数、Base64 字符数、渲染方式和压缩方式。manifest 只保留最近一次成功构建。
 
-## Manifest and version control
+## 8. 单 AppBlock 契约
 
-manifest.json is a rolling diagnostic file: keep only the latest successful build. It records input and builder SHA-256, build time, date window, chart count, SVG bytes/hash, GZIP bytes, and Base64 character count.
+- 每日报告只嵌入一个 AppBlock，内容是生成的 HTML 文件完整源码；不截断、不手工重写 Base64。
+- AppBlock 无法直接读取 Termux 本地文件；必须把完整源码传入 AppBlock。
+- 浏览器端用 `DecompressionStream("gzip")` 解压，校验 Base64 长度、解压字节长度、SHA-256、SVG XML 根元素和 14 张图表数量；校验通过才插入 DOM。
+- 必须确认状态文字为“验证通过”且图表数量为 14。失败时报告具体环节，不得声称图表渲染成功。
+- 若 AppBlock/HTML 运行时、浏览器 GZIP 解压能力、SVG 元素/属性支持或安全策略发生变化，日报必须显式提示“图表构建器/集成需要更新”，说明影响环节；修复并验证前不得声称可靠可用。
+- ChatGPT Chart 组件版本变化本身不影响本工作流，因为本流程不使用该组件；如将来改用该组件，必须重新评估构建器与集成并更新本 README、脚本和测试。
 
-Commit price_history.json and manifest.json together after a successful build. Commit hardware_report.py when the builder changes. Do not commit generated output/hardware_charts_appblock.html; it is a build artifact that is embedded in the report.
+## 9. 回归测试
 
-## Regression tests
-
-The synthetic fixture tests/test_price_history.json contains all 14 series and includes missing-price and carry-forward cases. It is test-only and must never be used as market-price data.
-
-Run:
+修改 `hardware_report.py` 或 AppBlock/SVG 构建逻辑后必须运行：
 
     python3 -m unittest discover -s tests -v
+    python3 -m py_compile hardware_report.py
 
-The test builds a complete AppBlock HTML fragment, extracts and decompresses its embedded payload, verifies byte length and SHA-256, parses the SVG as XML, checks all 14 chart groups, and confirms that browser-native decompression and validation code are present.
+测试覆盖完整 AppBlock 构建、GZIP/Base64 往返、字节长度、SHA-256、SVG XML、14 张图表、720px 容器和 586×330px 卡片。合成 fixture 只用于测试，不能作为正式数据。
 
-## Compatibility rule
+## 10. 每日自动化执行顺序
 
-If the ChatGPT AppBlock/HTML rendering contract changes, the report must explicitly flag that hardware_report.py or the AppBlock integration needs an update before relying on the chart output. This pipeline uses native inline SVG, not the ChatGPT Chart component.
+1. 从 GitHub 获取最新 README.md、hardware_report.py、price_history.json；读取 README 并遵循其规范。例行执行不必下载 manifest.json。
+2. 解析 JSON，确认 schema、14 个 series ID、历史日期和固定颜色。
+3. 搜索 14 个系列，核验并记录当日最低有效报价；无有效报价保持 null。
+4. 更新当日 JSON，保留历史并验证 schema、日期唯一性和证据。
+5. 在临时目录运行构建脚本，生成 HTML 和 manifest。
+6. 验证 manifest 的输入 JSON 哈希和脚本哈希与本次实际输入一致；验证 14 张图表及完整 AppBlock HTML。
+7. 将更新后的 `price_history.json` 与 `manifest.json` 作为同一个 Git commit 提交；不得拆成两个 commit。成功后重新读取远端文件验证。
+8. 如果构建器有经用户授权的修改，将 `hardware_report.py`、相关测试、README 和成功构建的 manifest 一并纳入同一个 commit。
+9. HTML 和临时输出不提交。不得提交无关实验文件。
+10. 报告实际市场、来源、覆盖限制、14 项结果、七日图表、汇率、数据质量和提交/验证状态。
+
+GitHub 更新应基于刚读取的最新分支头，采用一次 tree + commit + 带 expected SHA 的 ref 更新完成多文件原子提交。若分支头已变化，重新读取并合并；不得强制覆盖并发提交。提交后重新 fetch 验证。区分本地构建成功、本地 commit 成功和 GitHub 远端提交成功。
+
+## 11. 自动化任务边界
+
+例行任务不得因价格不变、缺失数据、搜索失败、插件不可用、报告不完整或模型判断而暂停、关闭、删除、改期或修改任务。保持任务标题、启用状态、每日计划、时区、运行模式不变，除非用户明确要求。不得购买、下单、付款或执行其他交易。

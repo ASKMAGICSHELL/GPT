@@ -15,7 +15,7 @@ import hashlib
 import re
 import tempfile
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import json
 import math
 import sys
@@ -313,9 +313,15 @@ def build(input_path: Path, output_dir: Path, expected_charts: int = 14) -> dict
         for obs in series.get("observations", [])
         if isinstance(obs, dict) and obs.get("date")
     })
-    dates = all_dates[-7:]
-    if not dates:
+    if not all_dates:
         raise ValueError("no observation dates found")
+    try:
+        latest_date = date.fromisoformat(all_dates[-1])
+    except ValueError as exc:
+        raise ValueError(f"invalid observation date: {all_dates[-1]}") from exc
+    # Always render seven consecutive calendar days, even if some dates have no observation.
+    dates = [(latest_date - timedelta(days=offset)).isoformat()
+             for offset in range(6, -1, -1)]
 
     svg_text = build_svg(series_list, dates) + "\n"
     svg_bytes = svg_text.encode("utf-8")
@@ -358,7 +364,7 @@ def build(input_path: Path, output_dir: Path, expected_charts: int = 14) -> dict
     output_dir.mkdir(parents=True, exist_ok=True)
     atomic_write(output_dir / "hardware_charts_appblock.html", html_bytes)
     manifest_bytes = (json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
-    atomic_write(output_dir.parent / "manifest.json", manifest_bytes)
+    atomic_write(output_dir / "manifest.json", manifest_bytes)
     return manifest
 
 
@@ -366,13 +372,14 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Build hardware SVG charts and AppBlock HTML in one step.")
     parser.add_argument("input", nargs="?", default="price_history.json",
                         help="Input price history JSON (default: price_history.json)")
-    parser.add_argument("--output-dir", default="output",
-                        help="Directory for generated AppBlock HTML (default: output)")
+    parser.add_argument("--output-dir", default=None,
+                        help="Temporary directory for generated HTML and manifest (default: a new system temp directory)")
     parser.add_argument("--expected-charts", type=int, default=14,
                         help="Expected number of monitored series (default: 14)")
     args = parser.parse_args()
     try:
-        manifest = build(Path(args.input), Path(args.output_dir), args.expected_charts)
+        output_dir = Path(args.output_dir) if args.output_dir else Path(tempfile.mkdtemp(prefix="hardware_report_"))
+        manifest = build(Path(args.input), output_dir, args.expected_charts)
     except (OSError, ValueError, json.JSONDecodeError, ET.ParseError, gzip.BadGzipFile) as exc:
         print(f"ERROR: build failed: {exc}", file=sys.stderr)
         return 2
@@ -381,8 +388,9 @@ def main() -> int:
     print(f"SVG: {manifest['svg_bytes']} bytes · SHA-256 {manifest['svg_sha256']}")
     print(f"GZIP: {manifest['gzip_bytes']} bytes")
     print(f"Base64: {manifest['base64_characters']} characters")
-    print(f"HTML: {Path(args.output_dir) / 'hardware_charts_appblock.html'}")
-    print(f"Manifest: {Path(args.output_dir).parent / 'manifest.json'}")
+    print(f"HTML: {output_dir / 'hardware_charts_appblock.html'}")
+    print(f"Manifest: {output_dir / 'manifest.json'}")
+    print(f"Output directory: {output_dir}")
     return 0
 
 

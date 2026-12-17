@@ -3,6 +3,7 @@ import gzip
 import hashlib
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -26,7 +27,7 @@ class HardwareReportBuildTests(unittest.TestCase):
             self.assertIn("Build successful", result.stdout)
 
             html_path = output_dir / "hardware_charts_appblock.html"
-            manifest_path = Path(tmp) / "manifest.json"
+            manifest_path = output_dir / "manifest.json"
             html = html_path.read_text(encoding="utf-8")
             manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
 
@@ -57,12 +58,35 @@ class HardwareReportBuildTests(unittest.TestCase):
             self.assertIn('<circle cx="158" cy="84"', svg_text)
             self.assertIn('<text x="171" y="89" font-size="13"', svg_text)
             self.assertEqual(root.attrib["width"], "1240")
+            self.assertEqual(manifest["date_window"]["count"], 7)
+            self.assertEqual(manifest["date_window"]["start"], "2026-12-11")
+            self.assertEqual(manifest["date_window"]["end"], "2026-12-17")
 
             self.assertIn('new DecompressionStream("gzip")', html)
             self.assertIn('crypto.subtle.digest("SHA-256"', html)
             self.assertIn("new DOMParser()", html)
             self.assertNotIn("Chart.js", html)
             self.assertNotIn("recharts", html.lower())
+
+
+    def test_default_output_uses_unique_temp_directory(self):
+        with tempfile.TemporaryDirectory() as cwd:
+            result = subprocess.run(
+                [sys.executable, str(BUILDER), str(FIXTURE)],
+                cwd=cwd, check=True, capture_output=True, text=True,
+            )
+            self.assertIn("Build successful", result.stdout)
+            match = re.search(r"Output directory: (.+)", result.stdout)
+            self.assertIsNotNone(match)
+            output_dir = Path(match.group(1).strip())
+            try:
+                self.assertTrue(output_dir.is_absolute())
+                self.assertNotEqual(output_dir, Path(cwd))
+                self.assertTrue((output_dir / "hardware_charts_appblock.html").is_file())
+                self.assertTrue((output_dir / "manifest.json").is_file())
+                self.assertFalse((Path(cwd) / "output").exists())
+            finally:
+                shutil.rmtree(output_dir, ignore_errors=True)
 
 
 if __name__ == "__main__":
