@@ -150,16 +150,18 @@ def render(data, config, template):
             source_latest = obs.get("price_usd") if obs and obs.get("status") == "verified_in_stock" else None
             if source_latest != latest_actual:
                 issues.append(f'latest-price mismatch: {cfg["id"]}')
+    canvas_width = pad * 2 + cols * cw + max(0, cols - 1) * gx
     expected_height = header + rows * ch + max(0, rows - 1) * gy + 54
     svg = template.replace('width="1600" height="1260" viewBox="0 0 1600 1260"',
-                           f'width="1600" height="{expected_height}" viewBox="0 0 1600 {expected_height}"')
+                           f'width="{canvas_width}" height="{expected_height}" viewBox="0 0 {canvas_width} {expected_height}"')
     svg = svg.replace('y="1230"', f'y="{expected_height-28}"')
     svg = svg.replace("{{TITLE}}", esc(config["title"]))
     subtitle = f'{config["subtitle"]} · {dates[0]} to {dates[-1]}' if dates else config["subtitle"]
     svg = svg.replace("{{SUBTITLE}}", esc(subtitle))
     svg = svg.replace("{{PANELS}}", "".join(panels))
+    svg = svg.replace('width="1600"', f'width="{canvas_width}"')
     # The fixed legend is positioned near the bottom of the dynamically sized SVG.
-    svg = svg.replace('height="1260"', f'height="{expected_height}"').replace('viewBox="0 0 1600 1260"', f'viewBox="0 0 1600 {expected_height}"')
+    svg = svg.replace('height="1260"', f'height="{expected_height}"').replace('viewBox="0 0 1600 1260"', f'viewBox="0 0 {canvas_width} {expected_height}"')
     if issues:
         raise ValueError("Chart validation failed: " + "; ".join(issues))
     if "{{" in svg:
