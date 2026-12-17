@@ -45,6 +45,19 @@ class HardwareReportBuildTests(unittest.TestCase):
             self.assertEqual(len(charts), 14)
             self.assertEqual(manifest["chart_count"], 14)
 
+            # Preserve the approved two-column card geometry while improving readability.
+            self.assertIn('height:900px;overflow-y:auto;overflow-x:hidden', html)
+            svg_text = svg_bytes.decode("utf-8")
+            self.assertIn('width="586" height="330"', svg_text)
+            self.assertIn('font-size="20" font-weight="700" fill="#20242a"', svg_text)
+            self.assertIn('font-size="14" text-anchor="end"', svg_text)
+            self.assertIn('font-size="14" text-anchor="middle"', svg_text)
+            self.assertIn('font-size="28" font-weight="700" fill="#171a1f"', svg_text)
+            self.assertIn('font-size="15" fill="#5d6672"', svg_text)
+            self.assertIn('<circle cx="158" cy="84"', svg_text)
+            self.assertIn('<text x="171" y="89" font-size="13"', svg_text)
+            self.assertEqual(root.attrib["width"], "1240")
+
             self.assertIn('new DecompressionStream("gzip")', html)
             self.assertIn('crypto.subtle.digest("SHA-256"', html)
             self.assertIn("new DOMParser()", html)

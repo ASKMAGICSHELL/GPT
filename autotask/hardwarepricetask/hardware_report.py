@@ -29,9 +29,9 @@ PAGE_BOTTOM = 24
 OUTER_X = 24
 OUTER_GAP_X = 20
 OUTER_GAP_Y = 14
-CARD_WIDTH = SVG_WIDTH - OUTER_X * 2
-CARD_HEIGHT = 218
-COLUMNS = 1
+CARD_WIDTH = (SVG_WIDTH - OUTER_X * 2 - OUTER_GAP_X) / 2
+CARD_HEIGHT = 330
+COLUMNS = 2
 COLORS_FALLBACK = "#0072B2"
 
 FIXED_COLORS = {
@@ -123,9 +123,9 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
         elif last_price is not None and last_actual_date is not None:
             carried[day] = (last_price, False, last_actual_date)
 
-    plot_left, plot_right = 66.0, CARD_WIDTH - 20.0
-    plot_top, plot_bottom = 58.0, 158.0
-    x_label_y = 183.0
+    plot_left, plot_right = 66.0, CARD_WIDTH - 18.0
+    plot_top, plot_bottom = 82.0, 258.0
+    x_label_y = 292.0
 
     if carried:
         vals = [entry[0] for entry in carried.values()]
@@ -153,7 +153,7 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
     parts = [
         f'<g transform="translate({fmt(x)},{fmt(y)})">',
         f'<rect x="0" y="0" width="{fmt(CARD_WIDTH)}" height="{CARD_HEIGHT}" rx="10" fill="#ffffff" stroke="#d9dee5" stroke-width="1"/>',
-        f'<text x="18" y="27" font-size="15" font-weight="700" fill="#20242a">{name}</text>',
+        f'<text x="18" y="27" font-size="20" font-weight="700" fill="#20242a">{name}</text>',
     ]
 
     for tick in ticks:
@@ -162,7 +162,7 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
             f'<line x1="{fmt(plot_left)}" y1="{fmt(gy)}" x2="{fmt(plot_right)}" y2="{fmt(gy)}" stroke="#e5e7eb" stroke-width="1"/>'
         )
         parts.append(
-            f'<text x="{fmt(plot_left - 9)}" y="{fmt(gy + 3.5)}" font-size="10" text-anchor="end" fill="#59616b">${tick:,.0f}</text>'
+            f'<text x="{fmt(plot_left - 9)}" y="{fmt(gy + 3.5)}" font-size="14" text-anchor="end" fill="#59616b">${tick:,.0f}</text>'
         )
 
     parts.extend([
@@ -173,7 +173,7 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
     for index, day in enumerate(dates):
         label = escape(day[5:].replace("-", "/"))
         parts.append(
-            f'<text x="{fmt(px(index))}" y="{fmt(x_label_y)}" font-size="10" text-anchor="middle" fill="#59616b">{label}</text>'
+            f'<text x="{fmt(px(index))}" y="{fmt(x_label_y)}" font-size="14" text-anchor="middle" fill="#59616b">{label}</text>'
         )
 
     if carried:
@@ -200,7 +200,7 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
             )
     else:
         parts.append(
-            f'<text x="{fmt((plot_left + plot_right) / 2)}" y="111" font-size="12" text-anchor="middle" fill="#7b8490">No verified in-stock price in this window</text>'
+            f'<text x="{fmt((plot_left + plot_right) / 2)}" y="174" font-size="15" text-anchor="middle" fill="#7b8490">No verified in-stock price in this window</text>'
         )
 
     parts.append("</g>")
@@ -212,12 +212,12 @@ def build_svg(series_list: list[dict[str, Any]], dates: list[str]) -> str:
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{SVG_WIDTH}" height="{svg_height}" viewBox="0 0 {SVG_WIDTH} {svg_height}" role="img" aria-label="Seven-day USD price history for {len(series_list)} hardware products">',
         '<rect width="100%" height="100%" fill="#f7f8fa"/>',
-        '<text x="24" y="34" font-size="23" font-weight="700" fill="#171a1f">PC Hardware Price Monitor</text>',
-        f'<text x="24" y="58" font-size="12" fill="#5d6672">USD · latest {len(dates)} available dates · verified new in-stock offers only</text>',
-        '<circle cx="32" cy="77" r="4.5" fill="#374151" stroke="#ffffff" stroke-width="1.2"/>',
-        '<text x="43" y="81" font-size="11" fill="#4b5563">Actual quote</text>',
-        '<circle cx="142" cy="77" r="4.5" fill="#ffffff" stroke="#374151" stroke-width="2"/>',
-        '<text x="153" y="81" font-size="11" fill="#4b5563">Chart-only carry-forward</text>',
+        '<text x="24" y="34" font-size="28" font-weight="700" fill="#171a1f">PC Hardware Price Monitor</text>',
+        f'<text x="24" y="62" font-size="15" fill="#5d6672">USD · latest {len(dates)} available dates · verified new in-stock offers only</text>',
+        '<circle cx="32" cy="84" r="5.5" fill="#374151" stroke="#ffffff" stroke-width="1.2"/>',
+        '<text x="43" y="89" font-size="13" fill="#4b5563">Actual quote</text>',
+        '<circle cx="158" cy="84" r="5.5" fill="#ffffff" stroke="#374151" stroke-width="2"/>',
+        '<text x="171" y="89" font-size="13" fill="#4b5563">Chart-only carry-forward</text>',
     ]
     for index, series in enumerate(series_list):
         col = index % COLUMNS
@@ -245,7 +245,7 @@ def make_appblock_html(encoded: str, manifest: dict[str, Any]) -> str:
     expected_bytes = manifest["svg_bytes"]
     expected_hash = manifest["svg_sha256"]
     expected_charts = manifest["chart_count"]
-    return f'''<div id="hardware-price-chart-root" style="width:100%;overflow:auto">
+    return f'''<div id="hardware-price-chart-root" style="width:100%;height:900px;overflow-y:auto;overflow-x:hidden">
   <div id="hardware-price-chart-status" role="status">正在验证图表数据…</div>
   <div id="hardware-price-chart-content"></div>
 </div>
