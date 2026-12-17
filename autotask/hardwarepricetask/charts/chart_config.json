@@ -5,11 +5,11 @@
   "currency": "USD",
   "days": 7,
   "layout": {
-    "columns": 2,
-    "card_width": 760,
-    "card_height": 148,
-    "gap_x": 24,
-    "gap_y": 18,
+    "columns": 1,
+    "card_width": 1528,
+    "card_height": 190,
+    "gap_x": 0,
+    "gap_y": 16,
     "padding": 36,
     "header_height": 92
   },
