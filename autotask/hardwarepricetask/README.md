@@ -96,7 +96,7 @@
 - 沿用只能从窗口内或窗口开始前最近一次有效报价向未来延续；不得在首次有效报价之前回填。沿用值标注原始报价日期。
 - 原始 null、缺货、未核实或解析失败不得变为 0，不得画成价格点。
 - 只允许散点/折线和圆形标记；禁止面积图、堆叠面积、渐变填充、三角形/梯形、多边形闭合到零轴、虚假插值。折线必须显式 `fill="none"`。
-- SVG 的图形元素必须显式设置 fill/stroke；背景透明或白色，网格浅灰。不得出现黑色价格序列。
+- 所有 SVG 几何图形元素（`rect`、`line`、`polyline`、`circle`）必须显式声明 `fill` 与 `stroke`；其中 `line`/`polyline` 使用 `fill="none"`，纯背景矩形使用 `stroke="none"`。文本元素必须显式声明 `fill`。背景透明或白色，网格浅灰。不得出现黑色价格序列。
 - 14 张子图、双列卡片布局。SVG 宽 1240px；卡片 586×330px；卡片标题 20px；Y 轴价格标签 14px；日期标签 14px；卡片注释/图例 15px；主标题 28px；副标题 15px；主图例标签 13px。
 - AppBlock 外层容器固定 720px 高，纵向滚动、隐藏横向溢出。
 - 不使用 ChatGPT Chart 组件或第三方 JS 图表库；Python 负责坐标和 SVG，浏览器原生 SVG 负责显示。
@@ -141,7 +141,7 @@
     python3 -m unittest discover -s tests -v
     python3 -m py_compile hardware_report.py
 
-测试覆盖完整 AppBlock 构建、GZIP/Base64 往返、字节长度、SHA-256、SVG XML、14 张图表、720px 容器和 586×330px 卡片。合成 fixture 只用于测试，不能作为正式数据。
+测试覆盖完整 AppBlock 构建、GZIP/Base64 往返、字节长度、SHA-256、SVG XML、14 张图表、所有几何图形元素的显式 fill/stroke、720px 容器和 586×330px 卡片。合成 fixture 只用于测试，不能作为正式数据。
 
 ## 10. 每日自动化执行顺序
 

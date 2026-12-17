@@ -159,15 +159,15 @@ def chart_group(series: dict[str, Any], dates: list[str], x: float, y: float) ->
     for tick in ticks:
         gy = py(tick)
         parts.append(
-            f'<line x1="{fmt(plot_left)}" y1="{fmt(gy)}" x2="{fmt(plot_right)}" y2="{fmt(gy)}" stroke="#e5e7eb" stroke-width="1"/>'
+            f'<line x1="{fmt(plot_left)}" y1="{fmt(gy)}" x2="{fmt(plot_right)}" y2="{fmt(gy)}" fill="none" stroke="#e5e7eb" stroke-width="1"/>'
         )
         parts.append(
             f'<text x="{fmt(plot_left - 9)}" y="{fmt(gy + 3.5)}" font-size="14" text-anchor="end" fill="#59616b">${tick:,.0f}</text>'
         )
 
     parts.extend([
-        f'<line x1="{fmt(plot_left)}" y1="{fmt(plot_top)}" x2="{fmt(plot_left)}" y2="{fmt(plot_bottom)}" stroke="#6b7280" stroke-width="1"/>',
-        f'<line x1="{fmt(plot_left)}" y1="{fmt(plot_bottom)}" x2="{fmt(plot_right)}" y2="{fmt(plot_bottom)}" stroke="#6b7280" stroke-width="1"/>',
+        f'<line x1="{fmt(plot_left)}" y1="{fmt(plot_top)}" x2="{fmt(plot_left)}" y2="{fmt(plot_bottom)}" fill="none" stroke="#6b7280" stroke-width="1"/>',
+        f'<line x1="{fmt(plot_left)}" y1="{fmt(plot_bottom)}" x2="{fmt(plot_right)}" y2="{fmt(plot_bottom)}" fill="none" stroke="#6b7280" stroke-width="1"/>',
     ])
 
     for index, day in enumerate(dates):
@@ -211,7 +211,7 @@ def build_svg(series_list: list[dict[str, Any]], dates: list[str]) -> str:
     svg_height = PAGE_TOP + rows * CARD_HEIGHT + max(rows - 1, 0) * OUTER_GAP_Y + PAGE_BOTTOM
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{SVG_WIDTH}" height="{svg_height}" viewBox="0 0 {SVG_WIDTH} {svg_height}" role="img" aria-label="Seven-day USD price history for {len(series_list)} hardware products">',
-        '<rect width="100%" height="100%" fill="#f7f8fa"/>',
+        '<rect width="100%" height="100%" fill="#f7f8fa" stroke="none"/>',
         '<text x="24" y="34" font-size="28" font-weight="700" fill="#171a1f">PC Hardware Price Monitor</text>',
         f'<text x="24" y="62" font-size="15" fill="#5d6672">USD · latest {len(dates)} available dates · verified new in-stock offers only</text>',
         '<circle cx="32" cy="84" r="5.5" fill="#374151" stroke="#ffffff" stroke-width="1.2"/>',

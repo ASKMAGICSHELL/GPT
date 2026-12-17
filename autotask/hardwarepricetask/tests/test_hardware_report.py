@@ -46,6 +46,20 @@ class HardwareReportBuildTests(unittest.TestCase):
             self.assertEqual(len(charts), 14)
             self.assertEqual(manifest["chart_count"], 14)
 
+            # Every SVG geometry primitive must declare both paint attributes.
+            svg_ns = "{http://www.w3.org/2000/svg}"
+            for tag in ("rect", "line", "polyline", "circle"):
+                for element in root.iter(svg_ns + tag):
+                    self.assertIn("fill", element.attrib, f"{tag} is missing explicit fill")
+                    self.assertIn("stroke", element.attrib, f"{tag} is missing explicit stroke")
+            for element in root.iter(svg_ns + "text"):
+                self.assertIn("fill", element.attrib, "text is missing explicit fill")
+            background = root.find(svg_ns + "rect")
+            self.assertIsNotNone(background)
+            self.assertEqual(background.attrib.get("stroke"), "none")
+            for element in root.iter(svg_ns + "line"):
+                self.assertEqual(element.attrib.get("fill"), "none")
+
             # Preserve the approved two-column card geometry while improving readability.
             self.assertIn('height:720px;overflow-y:auto;overflow-x:hidden', html)
             svg_text = svg_bytes.decode("utf-8")
