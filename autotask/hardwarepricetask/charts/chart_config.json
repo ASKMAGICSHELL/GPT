@@ -14,20 +14,76 @@
     "header_height": 92
   },
   "series": [
-    {"id":"memory-ddr5-16gb-single","label":"DDR5 16GB","color":"#009E73"},
-    {"id":"memory-ddr5-32gb-single","label":"DDR5 32GB","color":"#0072B2"},
-    {"id":"memory-ddr5-64gb-single","label":"DDR5 64GB","color":"#E69F00"},
-    {"id":"ssd-nvme-1tb","label":"NVMe SSD 1TB","color":"#CC79A7"},
-    {"id":"ssd-nvme-2tb","label":"NVMe SSD 2TB","color":"#D55E00"},
-    {"id":"ssd-nvme-4tb","label":"NVMe SSD 4TB","color":"#56B4E9"},
-    {"id":"cpu-ryzen-7-9800x3d","label":"Ryzen 7 9800X3D","color":"#332288"},
-    {"id":"cpu-ryzen-9-9950x","label":"Ryzen 9 9950X","color":"#AA4499"},
-    {"id":"cpu-ryzen-9-9950x3d2","label":"Ryzen 9 9950X3D2","color":"#117733"},
-    {"id":"cpu-core-ultra-7-270k-plus","label":"Core Ultra 7 270K Plus","color":"#882255"},
-    {"id":"gpu-radeon-rx-9070-xt","label":"Radeon RX 9070 XT","color":"#44AA99"},
-    {"id":"gpu-geforce-rtx-5070-ti","label":"GeForce RTX 5070 Ti","color":"#999933"},
-    {"id":"gpu-geforce-rtx-5080","label":"GeForce RTX 5080","color":"#661100"},
-    {"id":"gpu-geforce-rtx-5090","label":"GeForce RTX 5090","color":"#6699CC"}
+    {
+      "id": "memory-ddr5-16gb-single",
+      "label": "DDR5 16GB",
+      "color": "#009E73"
+    },
+    {
+      "id": "memory-ddr5-32gb-single",
+      "label": "DDR5 32GB",
+      "color": "#0072B2"
+    },
+    {
+      "id": "memory-ddr5-64gb-single",
+      "label": "DDR5 64GB",
+      "color": "#E69F00"
+    },
+    {
+      "id": "ssd-nvme-m2-1tb",
+      "label": "NVMe SSD 1TB",
+      "color": "#CC79A7"
+    },
+    {
+      "id": "ssd-nvme-m2-2tb",
+      "label": "NVMe SSD 2TB",
+      "color": "#D55E00"
+    },
+    {
+      "id": "ssd-nvme-m2-4tb",
+      "label": "NVMe SSD 4TB",
+      "color": "#56B4E9"
+    },
+    {
+      "id": "cpu-ryzen-7-9800x3d",
+      "label": "Ryzen 7 9800X3D",
+      "color": "#332288"
+    },
+    {
+      "id": "cpu-ryzen-9-9950x",
+      "label": "Ryzen 9 9950X",
+      "color": "#AA4499"
+    },
+    {
+      "id": "cpu-ryzen-9-9950x3d2",
+      "label": "Ryzen 9 9950X3D2",
+      "color": "#117733"
+    },
+    {
+      "id": "cpu-core-ultra-7-270k-plus",
+      "label": "Core Ultra 7 270K Plus",
+      "color": "#882255"
+    },
+    {
+      "id": "gpu-rx-9070-xt",
+      "label": "Radeon RX 9070 XT",
+      "color": "#44AA99"
+    },
+    {
+      "id": "gpu-rtx-5070-ti",
+      "label": "GeForce RTX 5070 Ti",
+      "color": "#999933"
+    },
+    {
+      "id": "gpu-rtx-5080",
+      "label": "GeForce RTX 5080",
+      "color": "#661100"
+    },
+    {
+      "id": "gpu-rtx-5090",
+      "label": "GeForce RTX 5090",
+      "color": "#6699CC"
+    }
   ],
   "render_rules": {
     "chart_type": "line_with_points",
