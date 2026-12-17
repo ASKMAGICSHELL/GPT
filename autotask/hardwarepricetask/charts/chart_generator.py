@@ -63,7 +63,7 @@ def generate(data, config, carry_forward=False):
         count = sum(p["kind"] == "actual" for p in points)
         actual_count += count
         latest = next((p["price"] for p in reversed(points) if p["kind"] == "actual"), None)
-        latest_text = f"\${latest:,.2f}" if latest is not None else "none"
+        latest_text = f"${latest:,.2f}" if latest is not None else "none"
         payload = {
             "chartType": "line",
             "xKey": "date",
