@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
   "generated_date": "2026-12-17",
-  "market": "Global comparison target; verified observations in this refresh are from the United States only. Region and seller tags are retained for each observation.",
+  "market": "Global comparison target; this refresh actively attempted the United States, Japan, and Taiwan. Previously verified same-day observations are from the United States and Japan; search coverage is not exhaustive.",
   "window": {
     "start": "2026-12-11",
     "end": "2026-12-17",
@@ -1844,7 +1844,8 @@
     "2026-12-17 refresh: populated only observations with explicit current new/in-stock evidence. Verified offers found in this pass are from the United States; unverified categories and other markets remain null. Prices are lowest verified offers found in this search, not proof of exhaustive worldwide coverage.",
     "2026-12-17 10:55 JST refresh: searched United States, Japan and Taiwan using web search, Firecrawl search and Shop catalog discovery. Added Crowxis RX 9070 XT 16GB (CXA-RX9070XT-16G/TF/BK) at XPRICE Japan, ¥179,790 tax-included, in stock, USD 1,108.92 at USD/JPY 162.13. Other same-day qualifying offers from the earlier refresh were retained; unverified catalog matches and stock-uncertain listings were not promoted to prices.",
     "2026-12-17 refresh limitations: Firecrawl live page retrieval failed for selected pages. No qualifying price was established in this pass for DDR5 32GB/64GB single DIMM, 2TB NVMe SSD, RTX 5070 Ti, RTX 5080 or RTX 5090. Missing values remain null. Taiwan listings were inspected, but stock/replenishment notices or non-specific category entries were excluded.",
-    "2026-12-17 11:16 JST refresh: rechecked all 14 series across US, Japan and Taiwan using web search and Shop product search; Firecrawl web search returned no web results. No lower newly verified offer was added. Japan Ark 16GB single-DIMM listing (JPY 41,580, in stock) was above the existing US KLEVV offer after conversion; 32GB CU-DIMM listing (JPY 99,800) was excluded because consumer motherboard compatibility was not verifiable. Other catalog/offer matches without live stock and direct-purchase evidence remained excluded. Existing eight same-day verified observations were retained; six series remain null."
+    "2026-12-17 11:16 JST refresh: rechecked all 14 series across US, Japan and Taiwan using web search and Shop product search; Firecrawl web search returned no web results. No lower newly verified offer was added. Japan Ark 16GB single-DIMM listing (JPY 41,580, in stock) was above the existing US KLEVV offer after conversion; 32GB CU-DIMM listing (JPY 99,800) was excluded because consumer motherboard compatibility was not verifiable. Other catalog/offer matches without live stock and direct-purchase evidence remained excluded. Existing eight same-day verified observations were retained; six series remain null.",
+    "2026-12-17 17:47 JST refresh: new-condition shopping searches were run for US and Japan and Taiwan CoolPC pages were searched. No newly verified lower offer was found. Existing eight same-day observations remain their earlier recorded snapshots; six series remain without a verified quote. Search-result prices without direct stock/purchase evidence were excluded."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -1912,6 +1913,40 @@
         "gpu-rtx-5070-ti"
       ],
       "coverage_limitations": "This remains the lowest qualifying offer identified in the markets and sources actually checked, not an exhaustive worldwide minimum. US retailer search pages showed some add-to-cart/availability cues but inconsistent or stale fulfillment dates and third-party offer prices; these were not treated as verified lower prices. Taiwan current local stock evidence was not established in this pass."
+    },
+    {
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-17 17:47:06 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "Firecrawl Shopping search (US and Japan; new-condition filter)",
+        "TinyFish product-page fetch (8 existing same-day offers)",
+        "Web search (Taiwan CoolPC; FX sources)"
+      ],
+      "tools_failed": [
+        "Amazon product pages returned anti-bot interstitials for KLEVV DDR5 16GB and TEAMGROUP MP33 1TB; XPRICE Japan product page returned HTTP 403; Ryzen 7 9800X3D page timed out."
+      ],
+      "results_summary": "Rechecked current same-day observations and searched new-condition listings in US and Japan; searched Taiwan retailer listings. No newly verified lower offer was established. Existing same-day eight verified observations were retained unchanged as their recorded 09:00-10:55 snapshots; no new observations were fabricated.",
+      "coverage_limitations": "Shopping results were leads only. US memory candidates included server/ECC/industrial or costly single-DIMM items; Japanese results were largely AliExpress listings with insufficient local stock/direct-purchase evidence. Taiwan CoolPC memory catalog showed item listings and Buy links but did not expose current stock/purchasability for every item; older dated quote pages were not used. Micro Center pages for Ryzen 9 9950X, Ryzen 9 9950X3D2 and Core Ultra 7 270K Plus showed item prices but pickup unavailable at the selected store; prior 09:00 tracker-based observations were retained as historical same-day snapshots, not re-certified by this pass. RTX 50-series matching results were incomplete or wrong GPU variants. This is not an exhaustive worldwide search.",
+      "verified_new_observation_count": 0,
+      "verified_series_count": 8,
+      "missing_series_ids": [
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "ssd-nvme-m2-2tb",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti"
+      ],
+      "coverage_markets_detail": {
+        "United States": "Firecrawl Shopping searches across DDR5, SSD, CPU and GPU; selected product pages rechecked where available.",
+        "Japan": "Firecrawl Shopping searches across DDR5, SSD, CPU and GPU; many marketplace leads lacked verifiable stock evidence.",
+        "Taiwan": "CoolPC DDR5 category pages searched; current stock evidence for candidate entries not established; other categories not reliably confirmed in this pass."
+      }
     }
   ]
 }
