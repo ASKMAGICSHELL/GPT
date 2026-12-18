@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-17",
-  "market": "Global comparison target; this refresh actively attempted the United States, Japan, and Taiwan. Previously verified same-day observations are from the United States and Japan; search coverage is not exhaustive.",
+  "generated_date": "2026-12-18",
+  "market": "Global comparison target; 2026-12-18 actively searched United States, Japan and Taiwan. Verified offers this refresh are US Micro Center; Japan/Taiwan searches did not establish lower qualifying item offers. Not exhaustive.",
   "window": {
-    "start": "2026-12-11",
-    "end": "2026-12-17",
+    "start": "2026-12-12",
+    "end": "2026-12-18",
     "calendar_days": 7,
     "snapshot_count": 7,
     "series_count": 14,
@@ -73,12 +73,6 @@
   ],
   "snapshots": [
     {
-      "date": "2026-12-11",
-      "scraped_at": "2026-12-11 07:59:14",
-      "file": "coolpc_20261211_075914.csv",
-      "url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261211_075914.csv"
-    },
-    {
       "date": "2026-12-12",
       "scraped_at": "2026-12-12 08:23:54",
       "file": "coolpc_20261212_082354.csv",
@@ -113,6 +107,12 @@
       "scraped_at": "2026-12-17 06:33:54",
       "file": "coolpc_20261217_063354.csv",
       "url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+    },
+    {
+      "date": "2026-12-18",
+      "scraped_at": "2026-12-18 12:58:00 +0900",
+      "file": null,
+      "url": null
     }
   ],
   "sources": [
@@ -125,6 +125,11 @@
       "name": "Yahoo Finance USD/TWD historical prices",
       "url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
       "description": "Daily USD/TWD close used for point-in-time currency conversion."
+    },
+    {
+      "name": "Micro Center",
+      "url": "https://www.microcenter.com/",
+      "description": "US retailer product pages and store-specific inventory status for CPU/GPU quotes."
     }
   ],
   "methodology": [
@@ -266,6 +271,17 @@
           "shipping_included": false,
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -391,6 +407,17 @@
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv",
           "note": "Historical source snapshot contains listings but does not establish current local purchasability; excluded from active price history."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -516,6 +543,17 @@
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv",
           "note": "Historical source snapshot contains listings but does not establish current local purchasability; excluded from active price history."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -636,6 +674,30 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 379.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "AMD Ryzen 7 9800X3D Granite Ridge AM5 4.70GHz 8-Core Boxed Processor",
+          "sku": "774919",
+          "source_url": "https://www.microcenter.com/product/687907/ryzen-7-9800x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/687907/ryzen-7-9800x3d-granite-ridge-am5-470ghz-8-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product page/search listing, SKU 774919",
+          "seller": "Micro Center",
+          "region": "Chicago Store, Illinois, United States",
+          "country_code": "US",
+          "evidence": "25+ NEW IN STOCK at Chicago Store; Available for In-Store Pickup Only; price $379.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -756,6 +818,30 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 469.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "AMD Ryzen 9 9950X Granite Ridge AM5 4.30GHz 16-Core Boxed Processor",
+          "sku": "721191",
+          "source_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product/search listing, SKU 721191",
+          "seller": "Micro Center",
+          "region": "Santa Clara Store, California, United States",
+          "country_code": "US",
+          "evidence": "25+ IN STOCK at Santa Clara Store; price $469.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -876,6 +962,30 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 749.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition Granite Ridge AM5 4.30GHz 16-Core Boxed Processor",
+          "sku": "017368",
+          "source_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product/search listing, SKU 017368",
+          "seller": "Micro Center",
+          "region": "Chicago Store, Illinois, United States",
+          "country_code": "US",
+          "evidence": "23 IN STOCK at Chicago Store; price $749.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -996,6 +1106,30 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New boxed retail processor; Micro Center reported in stock at 30 of 30 stores."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 269.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "Intel Core Ultra 7 270K Plus Arrow Lake 3.7GHz 24-Core Boxed Processor",
+          "sku": "994327",
+          "source_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-3-7ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-3-7ghz-twenty-four-core-lga-1851-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product/search listing, SKU 994327",
+          "seller": "Micro Center",
+          "region": "North Jersey Store, New Jersey, United States",
+          "country_code": "US",
+          "evidence": "25+ NEW IN STOCK at North Jersey Store; price $269.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -1111,6 +1245,17 @@
           "stock_status": "not_verified",
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -1226,6 +1371,30 @@
           "stock_status": "not_verified",
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 1879.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "Gigabyte NVIDIA GeForce RTX 5080 WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "GV-N5080WF3OC-16GD / Micro Center 805440",
+          "source_url": "https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+          "product_url": "https://www.microcenter.com/product/690477/gigabyte-nvidia-geforce-rtx-5080-windforce-sff-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+          "source_name": "Micro Center product page, SKU 805440",
+          "seller": "Micro Center",
+          "region": "Multiple US stores including North Jersey, Tustin, Denver, Chicago",
+          "country_code": "US",
+          "evidence": "Available for In-Store Pickup Only; PICK UP IN 18 MINUTES; selected-store inventory lists multiple locations in stock; price $1,879.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -1341,6 +1510,30 @@
           "stock_status": "not_verified",
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 1329.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
+          "listing_name": "PNY NVIDIA GeForce RTX 5070 Ti Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "VCG5070T16TFXPB1-O / Micro Center 805200",
+          "source_url": "https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+          "product_url": "https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+          "source_name": "Micro Center product page, SKU 805200",
+          "seller": "Micro Center",
+          "region": "North Jersey Store, New Jersey, United States",
+          "country_code": "US",
+          "evidence": "10 IN STOCK at North Jersey Store; Available for In-Store Pickup Only; PICK UP IN 18 MINUTES; price $1,329.99",
+          "shipping_included": false,
+          "tax_included": null,
+          "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
+          "shipping_status": "店内取货；运费不适用/未计入。"
         }
       ]
     },
@@ -1476,6 +1669,17 @@
             "board_sku": "CXA-RX9070XT-16G/TF/BK"
           },
           "note": "USD换算：179790 JPY ÷ 162.13 JPY/USD = 1108.92 USD。"
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -1596,6 +1800,17 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New standalone 1TB M.2 NVMe SSD; sold by TEAMGROUP Inc. and fulfilled by Amazon."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -1711,6 +1926,17 @@
           "stock_status": "not_verified",
           "source_snapshot_file": "coolpc_20261217_063354.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261217_063354.csv"
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     },
@@ -1831,6 +2057,17 @@
           "tax_included": null,
           "tax_status": "Item price only; shipping and tax excluded from numeric price. Tax treatment at checkout may vary.",
           "note": "New standalone 4TB M.2 NVMe SSD; sold and shipped by Amazon.com."
+        },
+        {
+          "date": "2026-12-18",
+          "scraped_at": "2026-12-18 12:58:00 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格现货报价",
+          "note": "本轮未发现符合该系列规格且有明确现货证据的独立零售报价；未将库存未知误判为缺货，也未沿用旧价。"
         }
       ]
     }
@@ -1845,7 +2082,8 @@
     "2026-12-17 10:55 JST refresh: searched United States, Japan and Taiwan using web search, Firecrawl search and Shop catalog discovery. Added Crowxis RX 9070 XT 16GB (CXA-RX9070XT-16G/TF/BK) at XPRICE Japan, ¥179,790 tax-included, in stock, USD 1,108.92 at USD/JPY 162.13. Other same-day qualifying offers from the earlier refresh were retained; unverified catalog matches and stock-uncertain listings were not promoted to prices.",
     "2026-12-17 refresh limitations: Firecrawl live page retrieval failed for selected pages. No qualifying price was established in this pass for DDR5 32GB/64GB single DIMM, 2TB NVMe SSD, RTX 5070 Ti, RTX 5080 or RTX 5090. Missing values remain null. Taiwan listings were inspected, but stock/replenishment notices or non-specific category entries were excluded.",
     "2026-12-17 11:16 JST refresh: rechecked all 14 series across US, Japan and Taiwan using web search and Shop product search; Firecrawl web search returned no web results. No lower newly verified offer was added. Japan Ark 16GB single-DIMM listing (JPY 41,580, in stock) was above the existing US KLEVV offer after conversion; 32GB CU-DIMM listing (JPY 99,800) was excluded because consumer motherboard compatibility was not verifiable. Other catalog/offer matches without live stock and direct-purchase evidence remained excluded. Existing eight same-day verified observations were retained; six series remain null.",
-    "2026-12-17 17:47 JST refresh: new-condition shopping searches were run for US and Japan and Taiwan CoolPC pages were searched. No newly verified lower offer was found. Existing eight same-day observations remain their earlier recorded snapshots; six series remain without a verified quote. Search-result prices without direct stock/purchase evidence were excluded."
+    "2026-12-17 17:47 JST refresh: new-condition shopping searches were run for US and Japan and Taiwan CoolPC pages were searched. No newly verified lower offer was found. Existing eight same-day observations remain their earlier recorded snapshots; six series remain without a verified quote. Search-result prices without direct stock/purchase evidence were excluded.",
+    "2026-12-18 12:58 JST refresh: searched US, Japan and Taiwan. Added six current confirmed-in-stock US Micro Center quotes: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, Core Ultra 7 270K Plus, RTX 5070 Ti and RTX 5080. All other series remain null because no exact new standalone item with explicit current in-stock evidence was established. Shop catalog search returned many system bundles and generic availability leads, excluded. Search coverage is not exhaustive."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -1947,6 +2185,40 @@
         "Japan": "Firecrawl Shopping searches across DDR5, SSD, CPU and GPU; many marketplace leads lacked verifiable stock evidence.",
         "Taiwan": "CoolPC DDR5 category pages searched; current stock evidence for candidate entries not established; other categories not reliably confirmed in this pass."
       }
+    },
+    {
+      "date": "2026-12-18",
+      "scraped_at": "2026-12-18 12:58:00 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub repository plugin read",
+        "Termux git fetch/status",
+        "web search",
+        "Shop catalog search",
+        "Micro Center product-page and inventory retrieval"
+      ],
+      "tools_failed": [
+        "Amazon search domain blocked by robots.txt; Shop catalog broad query results were noisy and did not establish current store stock for the matched offers."
+      ],
+      "results_summary": "Six confirmed-in-stock standalone CPU/GPU offers from Micro Center were recorded; other eight series remain null.",
+      "coverage_limitations": "Japan search found a few stock-listed CPU/SSD listings but not a lower qualifying offer for the recorded US quotes; Taiwan results were dominated by bundled systems or generic category listings. DDR5, SSD and RX 9070 XT/RTX 5090 did not yield exact eligible item plus explicit in-stock evidence in the checked sources.",
+      "verified_new_observation_count": 6,
+      "verified_series_count": 6,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "gpu-rtx-5090",
+        "gpu-rx-9070-xt",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "tools_and_evidence": "See each observation source_url, evidence, stock_label and source_name."
     }
   ]
 }
