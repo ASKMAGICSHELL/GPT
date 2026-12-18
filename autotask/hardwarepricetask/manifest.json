@@ -1,5 +1,3 @@
-[Reading 20 lines from start (total: 20 lines, 0 remaining)]
-
 {
   "manifest_version": 1,
   "generated_at_utc": "2026-12-18T21:20:58.921137+00:00",
@@ -20,5 +18,3 @@
   "rendering": "native-inline-svg",
   "compression": "gzip"
 }
-
-[executed on device: localhost (00d39f7c-2148-44c1-b9cd-dd41d80b5360)]
