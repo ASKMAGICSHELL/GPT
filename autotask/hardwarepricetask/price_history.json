@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
   "generated_date": "2026-12-21",
-  "market": "Global comparison target; 2026-12-18 actively searched United States, Japan and Taiwan. Verified offers this refresh are US Micro Center; Japan/Taiwan searches did not establish lower qualifying item offers. Not exhaustive.",
+  "market": "2026-12-21 actively searched United States (Micro Center), Japan (Ark and Japanese marketplace/product-index results), and Taiwan (CoolPC-focused and broad product search); four current US offers with explicit in-stock evidence. Not exhaustive.",
   "window": {
     "start": "2026-12-12",
     "end": "2026-12-18",
@@ -311,6 +311,17 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮没有取得满足规格且可用证据确认有货的报价；不把库存未知视为缺货，也不沿用旧价格。"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "未取得同一卖家页面明确有货的全新独立 16GB 桌面 DIMM；商品索引候选不满足本地库存/卖家条件。"
         }
       ]
     },
@@ -469,6 +480,17 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮没有取得满足规格且可用证据确认有货的报价；不把库存未知视为缺货，也不沿用旧价格。"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "搜索候选包括 16GB×2 套条和服务器 RDIMM；未发现合格独立 32GB DIMM 的明确有货证据。"
         }
       ]
     },
@@ -627,6 +649,17 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮没有取得满足规格且可用证据确认有货的报价；不把库存未知视为缺货，也不沿用旧价格。"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "搜索候选主要为 ECC RDIMM/服务器模块；未确认普通消费者桌面主板兼容性及合格现货。"
         }
       ]
     },
@@ -806,6 +839,17 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "Micro Center 页面候选价格 $379.99，但本轮检索命中页面为上周缓存结果，未取得当日可确认的库存状态；不沿用旧快照。"
         }
       ]
     },
@@ -1589,6 +1633,17 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮没有取得满足规格且可用证据确认有货的报价；不把库存未知视为缺货，也不沿用旧价格。"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "搜索命中商品索引报价，但未取得同一卖家当前明确有货的独立零售商品页证据。"
         }
       ]
     },
@@ -1776,6 +1831,17 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "Micro Center 候选页面显示 $1,979.99，但本轮命中库存结果为较早抓取；未作为当日重新核验报价。"
         }
       ]
     },
@@ -1963,6 +2029,17 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "Micro Center 候选价格可见，但未取得本轮当日明确库存状态；其他商品索引匹配缺少现货证据。"
         }
       ]
     },
@@ -2157,6 +2234,17 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "Micro Center 候选页有较早的库存快照，另有当日搜索结果但未取得更低且同页现货证据；不把旧快照当作当日核验。"
         }
       ]
     },
@@ -2342,6 +2430,17 @@
           "fx_source_name": "ExchangeRate.guru USD/JPY reference rate",
           "fx_source_url": "https://api.exchangerate.guru/usd/jpy/",
           "fx_calculation": "39800 JPY ÷ 161.66 JPY/USD = 246.2 USD"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "日本商品索引有价格候选，但未取得当日同一卖家明确有货的商品页证据；其他候选未核实库存。"
         }
       ]
     },
@@ -2522,6 +2621,17 @@
           "fx_source_name": "ExchangeRate.guru USD/JPY reference rate",
           "fx_source_url": "https://api.exchangerate.guru/usd/jpy/",
           "fx_calculation": "72810 JPY ÷ 161.66 JPY/USD = 450.39 USD"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "可购买｜库存未确认",
+          "note": "日本商品索引有价格候选，但未取得当日同一卖家明确有货的商品页证据；其他候选未核实库存。"
         }
       ]
     },
@@ -2736,7 +2846,8 @@
     "2026-12-18 12:58 JST refresh: searched US, Japan and Taiwan. Added six current confirmed-in-stock US Micro Center quotes: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, Core Ultra 7 270K Plus, RTX 5070 Ti and RTX 5080. All other series remain null because no exact new standalone item with explicit current in-stock evidence was established. Shop catalog search returned many system bundles and generic availability leads, excluded. Search coverage is not exhaustive.",
     "2026-12-19 06:18 JST refresh: added seven current US Micro Center offers with same-SKU price and explicit store stock evidence. Japan and Taiwan were searched; no lower qualifying standalone offer was established. The remaining seven series stay null; prior observations are preserved.",
     "2026-12-20 06:24 JST refresh: added seven directly verified current US Micro Center quotes (9800X3D, 9950X, 9950X3D2, Core Ultra 7 270K Plus, RX 9070 XT, RTX 5070 Ti, RTX 5080). Added three Japan Joshin NVMe SSD listing-level quotes marked 有货｜未独立核实; not independently checked on dedicated item pages. No qualifying DDR5 single DIMM or RTX 5090 offer found. USD/JPY 161.66 from ExchangeRate.guru dated 2026-12-20. Markets searched: US, Japan, Taiwan; coverage is not exhaustive.",
-    "2026-12-21 refresh: added four US Micro Center offers with exact SKU, current product price and explicit NEW IN STOCK evidence: Ryzen 9 9950X ($469.99), Ryzen 9 9950X3D2 Dual Edition ($749.99), Core Ultra 7 270K Plus ($269.99), Samsung 990 EVO Plus 4TB ($699.99). No current explicit stock evidence was established for the other ten series. US, Japan and Taiwan were searched; search coverage is not exhaustive."
+    "2026-12-21 refresh: added four US Micro Center offers with exact SKU, current product price and explicit NEW IN STOCK evidence: Ryzen 9 9950X ($469.99), Ryzen 9 9950X3D2 Dual Edition ($749.99), Core Ultra 7 270K Plus ($269.99), Samsung 990 EVO Plus 4TB ($699.99). No current explicit stock evidence was established for the other ten series. US, Japan and Taiwan were searched; search coverage is not exhaustive.",
+    "2026-12-21: ten series have null prices because current explicit stock evidence was not established. Some candidate listings showed price or older cached stock only; these are not treated as current confirmed availability. Candidate funnel counts were not consistently exposed by search interfaces and are not fabricated."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
