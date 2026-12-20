@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "market": "Global comparison target; 2026-12-18 actively searched United States, Japan and Taiwan. Verified offers this refresh are US Micro Center; Japan/Taiwan searches did not establish lower qualifying item offers. Not exhaustive.",
   "window": {
     "start": "2026-12-12",
@@ -998,6 +998,30 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 469.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新商品独立零售；商品页面/门店库存结果对应该商品与价格。",
+          "listing_name": "AMD Ryzen 9 9950X Granite Ridge AM5 4.30GHz 16-Core Boxed Processor - Heatsink Not Included",
+          "sku": "721191",
+          "seller": "Micro Center",
+          "region": "Miami Store, United States",
+          "country_code": "US",
+          "source_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/682197/amd-ryzen-9-9950x-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product page and store inventory result",
+          "evidence": "Micro Center product result crawled 2026-12-21: “25+ NEW IN STOCK at Miami Store”; price $469.99; “In Store Only”. Exact SKU 721191.",
+          "shipping_included": false,
+          "shipping_status": "未计入商品售价；仅门店自取",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
         }
       ]
     },
@@ -1190,6 +1214,30 @@
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 749.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新商品独立零售；商品页面/门店库存结果对应该商品与价格。",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition Granite Ridge AM5 4.30GHz 16-Core Boxed Processor - Heatsink Not Included",
+          "sku": "017368",
+          "seller": "Micro Center",
+          "region": "Rockville Store, United States",
+          "country_code": "US",
+          "source_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/709455/amd-ryzen-9-9950x3d2-dual-edition-granite-ridge-am5-430ghz-16-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product page and store inventory result",
+          "evidence": "Micro Center product result crawled 2026-12-21: “25+ NEW IN STOCK at Rockville Store”; price $749.99; “In Store Only”. Exact SKU 17368.",
+          "shipping_included": false,
+          "shipping_status": "未计入商品售价；仅门店自取",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
         }
       ]
     },
@@ -1367,6 +1415,30 @@
           "evidence": "Product page price $269.99; PICK UP IN 18 MINUTES; store selector lists multiple stores in stock; in-store only.",
           "shipping_included": false,
           "shipping_status": "未计入商品售价；按卖家页面取货/配送条件",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 269.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新商品独立零售；商品页面/门店库存结果对应该商品与价格。",
+          "listing_name": "Intel Core Ultra 7 270K Plus Arrow Lake 3.7GHz Twenty Four-Core LGA 1851 Boxed Processor - Heatsink Not Included",
+          "sku": "994327",
+          "seller": "Micro Center",
+          "region": "Rockville Store, United States",
+          "country_code": "US",
+          "source_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-boxed-processor-heatsink-not-included",
+          "product_url": "https://www.microcenter.com/product/707437/intel-core-ultra-7-270k-plus-arrow-lake-37ghz-twenty-four-core-boxed-processor-heatsink-not-included",
+          "source_name": "Micro Center product page and store inventory result",
+          "evidence": "Micro Center product result crawled 2026-12-21: “25+ NEW IN STOCK at Rockville Store”; price $269.99; “In Store Only”. Exact SKU 994327.",
+          "shipping_included": false,
+          "shipping_status": "未计入商品售价；仅门店自取",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
         }
@@ -2622,6 +2694,30 @@
           "fx_source_name": "ExchangeRate.guru USD/JPY reference rate",
           "fx_source_url": "https://api.exchangerate.guru/usd/jpy/",
           "fx_calculation": "159800 JPY ÷ 161.66 JPY/USD = 988.49 USD"
+        },
+        {
+          "date": "2026-12-21",
+          "scraped_at": "2026-12-21 06:20:53 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 699.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "新商品独立零售；商品页面/门店库存结果对应该商品与价格。",
+          "listing_name": "Samsung 990 EVO Plus 4TB Samsung V NAND TLC NAND PCIe Gen 4 x4 and PCIe Gen 5 x2 NVMe M.2 Internal SSD",
+          "sku": "762948",
+          "seller": "Micro Center",
+          "region": "Houston Store, United States",
+          "country_code": "US",
+          "source_url": "https://www.microcenter.com/product/686634/samsung-990-evo-plus-4tb-samsung-v-nand-tlc-nand-pcie-gen-4-x4-and-pcie-gen-5-x2-nvme-m2-internal-ssd",
+          "product_url": "https://www.microcenter.com/product/686634/samsung-990-evo-plus-4tb-samsung-v-nand-tlc-nand-pcie-gen-4-x4-and-pcie-gen-5-x2-nvme-m2-internal-ssd",
+          "source_name": "Micro Center product page and store inventory result",
+          "evidence": "Micro Center product result crawled 2026-12-21: “1 NEW IN STOCK at Houston Store”; price $699.99; item page lists 4TB, PCIe Gen4 x4 / Gen5 x2, M.2 2280.",
+          "shipping_included": false,
+          "shipping_status": "未计入商品售价；仅门店自取",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
         }
       ]
     }
@@ -2639,7 +2735,8 @@
     "2026-12-17 17:47 JST refresh: new-condition shopping searches were run for US and Japan and Taiwan CoolPC pages were searched. No newly verified lower offer was found. Existing eight same-day observations remain their earlier recorded snapshots; six series remain without a verified quote. Search-result prices without direct stock/purchase evidence were excluded.",
     "2026-12-18 12:58 JST refresh: searched US, Japan and Taiwan. Added six current confirmed-in-stock US Micro Center quotes: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, Core Ultra 7 270K Plus, RTX 5070 Ti and RTX 5080. All other series remain null because no exact new standalone item with explicit current in-stock evidence was established. Shop catalog search returned many system bundles and generic availability leads, excluded. Search coverage is not exhaustive.",
     "2026-12-19 06:18 JST refresh: added seven current US Micro Center offers with same-SKU price and explicit store stock evidence. Japan and Taiwan were searched; no lower qualifying standalone offer was established. The remaining seven series stay null; prior observations are preserved.",
-    "2026-12-20 06:24 JST refresh: added seven directly verified current US Micro Center quotes (9800X3D, 9950X, 9950X3D2, Core Ultra 7 270K Plus, RX 9070 XT, RTX 5070 Ti, RTX 5080). Added three Japan Joshin NVMe SSD listing-level quotes marked 有货｜未独立核实; not independently checked on dedicated item pages. No qualifying DDR5 single DIMM or RTX 5090 offer found. USD/JPY 161.66 from ExchangeRate.guru dated 2026-12-20. Markets searched: US, Japan, Taiwan; coverage is not exhaustive."
+    "2026-12-20 06:24 JST refresh: added seven directly verified current US Micro Center quotes (9800X3D, 9950X, 9950X3D2, Core Ultra 7 270K Plus, RX 9070 XT, RTX 5070 Ti, RTX 5080). Added three Japan Joshin NVMe SSD listing-level quotes marked 有货｜未独立核实; not independently checked on dedicated item pages. No qualifying DDR5 single DIMM or RTX 5090 offer found. USD/JPY 161.66 from ExchangeRate.guru dated 2026-12-20. Markets searched: US, Japan, Taiwan; coverage is not exhaustive.",
+    "2026-12-21 refresh: added four US Micro Center offers with exact SKU, current product price and explicit NEW IN STOCK evidence: Ryzen 9 9950X ($469.99), Ryzen 9 9950X3D2 Dual Edition ($749.99), Core Ultra 7 270K Plus ($269.99), Samsung 990 EVO Plus 4TB ($699.99). No current explicit stock evidence was established for the other ten series. US, Japan and Taiwan were searched; search coverage is not exhaustive."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -2839,6 +2936,46 @@
         "rate_date": "2026-12-20",
         "source": "ExchangeRate.guru",
         "source_url": "https://api.exchangerate.guru/usd/jpy/"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "scraped_at": "2026-12-21 06:20:53 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan",
+        "Other international product-index results"
+      ],
+      "tools_used": [
+        "GitHub repository plugin fetch",
+        "Termux git fetch/status",
+        "web search",
+        "product search"
+      ],
+      "results_summary": "Four current US Micro Center offers with exact product identity, item price and explicit NEW IN STOCK evidence recorded. Other ten series remain null or retain only prior historical observations; no old value was copied into today.",
+      "coverage_limitations": "US Micro Center product/store results; Japan Ark and Japanese marketplace/product-index results; Taiwan CoolPC-focused search and broad product search. Taiwan results did not establish an eligible current item-level in-stock offer. Some international product-index matches were wrong specification, server DIMM, marketplace or lacked stock evidence. Coverage is not exhaustive.",
+      "verified_new_observation_count": 4,
+      "verified_series_count": 4,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "cpu-ryzen-7-9800x3d",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti",
+        "gpu-rx-9070-xt",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb"
+      ],
+      "candidate_funnel_note": "Per-series candidate counts and full funnel were not consistently exposed by search result interfaces; do not infer zero candidates for series without a qualifying offer.",
+      "exchange_rate": {
+        "currency": "USD",
+        "usd_rate": 1.0,
+        "rate_date": "2026-12-21",
+        "source": "No conversion required for the four selected USD offers",
+        "source_url": null
       }
     }
   ]
