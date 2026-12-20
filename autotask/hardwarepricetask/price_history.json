@@ -2238,13 +2238,26 @@
         {
           "date": "2026-12-21",
           "scraped_at": "2026-12-21 06:20:53 +0900",
-          "status": "not_confirmed_in_stock",
-          "price_usd": null,
+          "status": "verified_in_stock",
+          "price_usd": 1199.99,
           "price_twd": null,
-          "currency": null,
-          "stock_status": "not_verified",
-          "stock_label": "可购买｜库存未确认",
-          "note": "Micro Center 候选页有较早的库存快照，另有当日搜索结果但未取得更低且同页现货证据；不把旧快照当作当日核验。"
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "note": "商品页搜索结果当日抓取，明确显示 NEW IN STOCK 与价格；本轮未另行打开卖家详情页/门店库存页独立复核，按未独立核实标签纳入比较。",
+          "listing_name": "Gigabyte AMD Radeon RX 9070 XT Gaming Overclocked Triple Fan 16GB GDDR6 PCIe 5.0 Graphics Card",
+          "sku": "799841",
+          "seller": "Micro Center",
+          "region": "Flushing Store, New York, United States",
+          "country_code": "US",
+          "source_url": "https://www.microcenter.com/product/690004/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6-pcie-50-graphics-card",
+          "product_url": "https://www.microcenter.com/product/690004/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gdd6-pcie-50-graphics-card",
+          "source_name": "Micro Center indexed product page result",
+          "evidence": "Micro Center result crawled 2026-12-21: “12 NEW IN STOCK at Flushing Store”; price $1,199.99; “In Store Only”; exact RX 9070 XT, 16GB GDDR6, SKU 799841.",
+          "shipping_included": false,
+          "shipping_status": "未计入商品售价；仅门店自取",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
         }
       ]
     },
@@ -2848,7 +2861,8 @@
     "2026-12-20 06:24 JST refresh: added seven directly verified current US Micro Center quotes (9800X3D, 9950X, 9950X3D2, Core Ultra 7 270K Plus, RX 9070 XT, RTX 5070 Ti, RTX 5080). Added three Japan Joshin NVMe SSD listing-level quotes marked 有货｜未独立核实; not independently checked on dedicated item pages. No qualifying DDR5 single DIMM or RTX 5090 offer found. USD/JPY 161.66 from ExchangeRate.guru dated 2026-12-20. Markets searched: US, Japan, Taiwan; coverage is not exhaustive.",
     "2026-12-21 refresh: added four US Micro Center offers with exact SKU, current product price and explicit NEW IN STOCK evidence: Ryzen 9 9950X ($469.99), Ryzen 9 9950X3D2 Dual Edition ($749.99), Core Ultra 7 270K Plus ($269.99), Samsung 990 EVO Plus 4TB ($699.99). No current explicit stock evidence was established for the other ten series. US, Japan and Taiwan were searched; search coverage is not exhaustive.",
     "2026-12-21: ten series have null prices because current explicit stock evidence was not established. Some candidate listings showed price or older cached stock only; these are not treated as current confirmed availability. Candidate funnel counts were not consistently exposed by search interfaces and are not fabricated.",
-    "2026-12-21 stock evidence correction: the four new offers were supported by current Micro Center indexed product-page results showing NEW IN STOCK and the matching price/SKU, but the pages were not separately opened in this run. They are therefore labeled 有货｜未独立核实, not 有货｜已核实. They remain eligible under the current task's relaxed stock-evidence rule."
+    "2026-12-21 stock evidence correction: the four new offers were supported by current Micro Center indexed product-page results showing NEW IN STOCK and the matching price/SKU, but the pages were not separately opened in this run. They are therefore labeled 有货｜未独立核实, not 有货｜已核实. They remain eligible under the current task's relaxed stock-evidence rule.",
+    "2026-12-21 additional offer: added Gigabyte RX 9070 XT Gaming 16GB at Micro Center Flushing for $1,199.99 after same-day indexed product result showed “12 NEW IN STOCK”; labeled 有货｜未独立核实 because the detail page was not separately opened."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
