@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
   "window": {
-    "start": "2026-12-12",
-    "end": "2026-12-18",
+    "start": "2026-12-17",
+    "end": "2026-12-23",
     "calendar_days": 7,
     "snapshot_count": 7,
     "series_count": 14,
@@ -348,6 +348,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得合格全新独立 16GB 桌面 DIMM 的有货报价；台湾 DATO 候选页面显示“售完补货中”，不计入。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -528,6 +546,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得合格全新独立 32GB 桌面 DIMM 的有货报价；检索到的日本内存候选主要为 16GB×2 套条，不符合独立单条优先条件。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -708,6 +744,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得合格全新独立 64GB 桌面 DIMM 的有货报价；检索候选包含 32GB×2 套条或服务器 RDIMM，不能替代单根 64GB。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -922,6 +976,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -1162,6 +1234,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -1402,6 +1492,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -1616,6 +1724,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮未找到可核实的该精确型号商品条目及有货状态；不沿用 12/21 价格。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -1786,6 +1912,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "本轮未取得准确型号、全新独立零售及明确有货状态三者同时成立的报价。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -2008,6 +2152,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -2217,6 +2379,42 @@
           "stock_status": "not_verified",
           "stock_label": "可购买｜库存未确认",
           "note": "检索到 RTX 5070 Ti 商品索引/价格候选，但本轮未取得同一卖家当前明确有货证据；价格不进入最低有货报价。"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "verified",
+          "price_usd": 1449.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "note": "Newegg GPU listing page had the In Stock filter selected and listed this exact product at $1,449.99, Sold by Newegg; opened product page showed $1,449.99 and Sold by Newegg, but no item-specific explicit stock text. Classified 有货｜未独立核实 based on the active in-stock search filter; not independently confirmed at SKU-level.",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          },
+          "original_price": 1449.99,
+          "listing_name": "GIGABYTE Gaming GeForce RTX 5070 Ti 16GB GDDR7 PCI Express 5.0 ATX Graphics Card GV-N507TGAMING OC-16GD",
+          "sku": "GV-N507TGAMING OC-16GD",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/gigabyte-gv-n507tgaming-oc-16gd-geforce-rtx-5070-ti-16gb-graphics-card-triple-fans/p/N82E16814932768?Item=N82E16814932768",
+          "product_url": "https://www.newegg.com/gigabyte-gv-n507tgaming-oc-16gd-geforce-rtx-5070-ti-16gb-graphics-card-triple-fans/p/N82E16814932768?Item=N82E16814932768",
+          "source_name": "Newegg product listing and in-stock-filtered category results",
+          "evidence": "Newegg GPU listing page had the In Stock filter selected and listed this exact product at $1,449.99, Sold by Newegg; opened product page showed $1,449.99 and Sold by Newegg, but no item-specific explicit stock text. Classified 有货｜未独立核实 based on the active in-stock search filter; not independently confirmed at SKU-level.",
+          "shipping_included": false,
+          "shipping_status": "商品售价不含运费；页面显示 Free Shipping，未计入价格",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格",
+          "fx_usd_rate_used": 1.0,
+          "fx_rate_date": "2026-12-23",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null
         }
       ]
     },
@@ -2459,6 +2657,42 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "verified",
+          "price_usd": 999.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "note": "Newegg GPU listing page had the In Stock filter selected and listed this exact product at $999.99, Sold by Newegg; opened product page showed $999.99 and Sold by Newegg, but no item-specific explicit stock text. Classified 有货｜未独立核实 based on the active in-stock search filter; not independently confirmed at SKU-level.",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          },
+          "original_price": 999.99,
+          "listing_name": "ASRock Steel Legend Radeon RX 9070 XT 16GB GDDR6 PCIe 5.0 Graphics Card RX9070XT SL 16G",
+          "sku": "RX9070XT SL 16G",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/asrock-steel-legend-rx9070xt-sl-16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814930136?Item=N82E16814930136",
+          "product_url": "https://www.newegg.com/asrock-steel-legend-rx9070xt-sl-16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814930136?Item=N82E16814930136",
+          "source_name": "Newegg product listing and in-stock-filtered category results",
+          "evidence": "Newegg GPU listing page had the In Stock filter selected and listed this exact product at $999.99, Sold by Newegg; opened product page showed $999.99 and Sold by Newegg, but no item-specific explicit stock text. Classified 有货｜未独立核实 based on the active in-stock search filter; not independently confirmed at SKU-level.",
+          "shipping_included": false,
+          "shipping_status": "商品售价不含运费；页面显示 Free Shipping，未计入价格",
+          "tax_included": false,
+          "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格",
+          "fx_usd_rate_used": 1.0,
+          "fx_rate_date": "2026-12-23",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null
         }
       ]
     },
@@ -2679,6 +2913,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -2894,6 +3146,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     },
@@ -3114,6 +3384,24 @@
           "shipping_status": "仅门店自取；运费不适用/未计入",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格"
+        },
+        {
+          "date": "2026-12-23",
+          "scraped_at": "2026-12-23 06:24:30 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未取得同一商品/卖家页面同时明确满足规格、新品状态、价格与可接受有货证据的报价；未把库存未知当作缺货，也未沿用旧价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "检索结果只显示价格或 Add to Cart，缺少商品级明确库存文字；台湾/日本部分结果为列表/分类页，未核实单品库存。",
+            "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
+            "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
+          }
         }
       ]
     }
@@ -3137,7 +3425,8 @@
     "2026-12-21 stock evidence correction: the four new offers were supported by current Micro Center indexed product-page results showing NEW IN STOCK and the matching price/SKU, but the pages were not separately opened in this run. They are therefore labeled 有货｜未独立核实, not 有货｜已核实. They remain eligible under the current task's relaxed stock-evidence rule.",
     "2026-12-21 additional offer: added Gigabyte RX 9070 XT Gaming 16GB at Micro Center Flushing for $1,199.99 after same-day indexed product result showed “12 NEW IN STOCK”; labeled 有货｜未独立核实 because the detail page was not separately opened.",
     "Final 2026-12-21 build validation: manifest.json was regenerated from this exact price_history.json; native SVG output contains 14 charts for 2026-12-15 through 2026-12-21. Browser/AppBlock DOM execution remains unobserved in this run; the HTML includes its own runtime checks.",
-    "2026-12-22 refresh: eight US Micro Center store listings showed exact SKU, item price and current IN STOCK text on the same page. Japan and Taiwan were searched; non-US candidate listings either did not provide a lower qualifying item-level in-stock offer or showed replenishment/kit/stock-uncertain conditions. Search coverage is not exhaustive. Candidate funnel totals are not consistently exposed by interfaces and were not fabricated."
+    "2026-12-22 refresh: eight US Micro Center store listings showed exact SKU, item price and current IN STOCK text on the same page. Japan and Taiwan were searched; non-US candidate listings either did not provide a lower qualifying item-level in-stock offer or showed replenishment/kit/stock-uncertain conditions. Search coverage is not exhaustive. Candidate funnel totals are not consistently exposed by interfaces and were not fabricated.",
+    "2026-12-23 refresh: US Newegg GPU listing searches showed an active In Stock filter and exact SKU/price listings for ASRock RX 9070 XT Steel Legend ($999.99) and GIGABYTE RTX 5070 Ti ($1,449.99). Product pages showed matching price and seller but did not expose item-specific explicit stock text, so both are labeled 有货｜未独立核实. Taiwan CoolPC and Japan Joshin/Ark results were reviewed; no lower qualifying offer with direct item-level stock evidence was established. Candidate counts are not consistently exposed and remain 未统计. Browser-side AppBlock execution is not verified."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -3411,6 +3700,47 @@
         "usd_rate": 1.0,
         "rate_date": "2026-12-22",
         "source": "No conversion required; all selected offers are USD",
+        "source_url": null
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "scraped_at": "2026-12-23 06:24:30 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub repository fetch",
+        "Termux git fetch/pull",
+        "Web search/open/find",
+        "product search"
+      ],
+      "results_summary": "Two US Newegg GPU observations added as 有货｜未独立核实; remaining 12 series recorded null because no qualifying current offer with sufficient evidence was established.",
+      "coverage_limitations": "US Newegg listing and product pages; Taiwan CoolPC current catalog/listings; Japan Joshin graphics listing and Ark search-index results. Japan/Taiwan results did not establish a lower exact standalone offer with current item-level stock evidence. Not an exhaustive worldwide search.",
+      "verified_new_observation_count": 2,
+      "verified_series_count": 2,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "cpu-ryzen-7-9800x3d",
+        "cpu-ryzen-9-9950x",
+        "cpu-ryzen-9-9950x3d2",
+        "cpu-core-ultra-7-270k-plus",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "Per-series candidate counts not exposed consistently by search interfaces; recorded as 未统计, not zero.",
+      "exchange_rate": {
+        "currency": "USD",
+        "usd_rate": 1.0,
+        "rate_date": "2026-12-23",
+        "source": "No conversion required for selected USD offers",
         "source_url": null
       }
     }
