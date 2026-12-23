@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
   "window": {
     "start": "2026-12-17",
@@ -76,6 +76,13 @@
       "usd_jpy_close_used": 161.66,
       "source_url": "https://api.exchangerate.guru/usd/jpy/",
       "source_name": "ExchangeRate.guru USD/JPY reference rate"
+    },
+    {
+      "currency": "JPY",
+      "usd_jpy": 161.8429,
+      "rate_date": "2026-12-24",
+      "source": "Twelve Data",
+      "source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data"
     }
   ],
   "snapshots": [
@@ -994,6 +1001,35 @@
             "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
             "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "scraped_at": "2026-12-24 06:50:34 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 462.18,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "日本 Ark 商品详情页当前显示该商品、含税价格与在库状态；全新 RetailBox 正规零售。库存和价格在同一商品页核验。",
+          "listing_name": "AMD Ryzen 7 9800X3D BOX",
+          "sku": "100-100001084WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 7 9800X3D BOX; 8C/16T; RetailBox; 74,800円(税込); 在庫あり; 即日出荷対応; 正規代理店保証付き。",
+          "original_price": 74800,
+          "fx_usd_rate_used": 161.8429,
+          "fx_rate_date": "2026-12-24",
+          "fx_source": "Twelve Data USD/JPY daily close (2026-12-24)",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1252,6 +1288,35 @@
             "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
             "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "scraped_at": "2026-12-24 06:50:34 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 639.4,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "日本 Ark 商品详情页当前显示该商品、含税价格与在库状态；全新 RetailBox 正规零售。库存和价格在同一商品页核验。",
+          "listing_name": "AMD Ryzen 9 9950X BOX",
+          "sku": "100-100001277WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240255/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240255/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 9 9950X BOX; 16C/32T; RetailBox; 103,482円(税込); 在庫あり; 15:00前注文当日出荷対応; 正規代理店保証付き。",
+          "original_price": 103482,
+          "fx_usd_rate_used": 161.8429,
+          "fx_rate_date": "2026-12-24",
+          "fx_source": "Twelve Data USD/JPY daily close (2026-12-24)",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1510,6 +1575,35 @@
             "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
             "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "scraped_at": "2026-12-24 06:50:34 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 1073.88,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "日本 Ark 商品详情页当前显示该商品、含税价格与在库状态；全新 RetailBox 正规零售。库存和价格在同一商品页核验。",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition BOX",
+          "sku": "100-100001978WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 9 9950X3D2 Dual Edition BOX; 16C/32T; RetailBox; 173,800円(税込); 在庫あり; 当日出荷対応; 正規代理店保証付き。",
+          "original_price": 173800,
+          "fx_usd_rate_used": 161.8429,
+          "fx_rate_date": "2026-12-24",
+          "fx_source": "Twelve Data USD/JPY daily close (2026-12-24)",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1742,6 +1836,35 @@
             "规格不符": "套装、笔记本内存、服务器内存、容量或型号不符。",
             "二手/翻新/搭售": "如页面明确标注 Open Box、Refurbished、Used 或组合搭售则排除。"
           }
+        },
+        {
+          "date": "2026-12-24",
+          "scraped_at": "2026-12-24 06:50:34 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 332.3,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "日本 Ark 商品详情页当前显示该商品、含税价格与在库状态；全新 RetailBox 正规零售。库存和价格在同一商品页核验。",
+          "listing_name": "Intel Core Ultra 7 270K Plus BOX",
+          "sku": "BX80768270K",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "product_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "source_name": "Ark product detail page",
+          "evidence": "Core Ultra 7 270K Plus BOX; 24 cores (8P+16E)/24 threads; RetailBox; 53,780円(税込); 在庫あり; 当日出荷対応; メーカー保証付き。",
+          "original_price": 53780,
+          "fx_usd_rate_used": 161.8429,
+          "fx_rate_date": "2026-12-24",
+          "fx_source": "Twelve Data USD/JPY daily close (2026-12-24)",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -2411,7 +2534,7 @@
           "shipping_status": "商品售价不含运费；页面显示 Free Shipping，未计入价格",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格",
-          "fx_usd_rate_used": 1.0,
+          "fx_usd_rate_used": 1,
           "fx_rate_date": "2026-12-23",
           "fx_source": "USD base currency; no conversion required",
           "fx_source_url": null
@@ -2689,7 +2812,7 @@
           "shipping_status": "商品售价不含运费；页面显示 Free Shipping，未计入价格",
           "tax_included": false,
           "tax_status": "仅商品标价；当地销售税按结账地区另计，未计入价格",
-          "fx_usd_rate_used": 1.0,
+          "fx_usd_rate_used": 1,
           "fx_rate_date": "2026-12-23",
           "fx_source": "USD base currency; no conversion required",
           "fx_source_url": null
@@ -3662,7 +3785,7 @@
       "candidate_funnel_note": "Per-series candidate counts and full funnel were not consistently exposed by search result interfaces; do not infer zero candidates for series without a qualifying offer.",
       "exchange_rate": {
         "currency": "USD",
-        "usd_rate": 1.0,
+        "usd_rate": 1,
         "rate_date": "2026-12-21",
         "source": "No conversion required for the four selected USD offers",
         "source_url": null
@@ -3697,7 +3820,7 @@
       "candidate_funnel_note": "Search interfaces did not expose consistent per-series candidate totals or full funnel; candidate counts not inferred.",
       "exchange_rate": {
         "currency": "USD",
-        "usd_rate": 1.0,
+        "usd_rate": 1,
         "rate_date": "2026-12-22",
         "source": "No conversion required; all selected offers are USD",
         "source_url": null
@@ -3738,10 +3861,48 @@
       "candidate_funnel_note": "Per-series candidate counts not exposed consistently by search interfaces; recorded as 未统计, not zero.",
       "exchange_rate": {
         "currency": "USD",
-        "usd_rate": 1.0,
+        "usd_rate": 1,
         "rate_date": "2026-12-23",
         "source": "No conversion required for selected USD offers",
         "source_url": null
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "scraped_at": "2026-12-24 06:50:34 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub repository fetch_file",
+        "Web search/open",
+        "Termux local build"
+      ],
+      "results_summary": "Four Japan Ark CPU product pages yielded exact new RetailBox items with matching current price and explicit 在庫あり status; four CPU observations added. Remaining ten series retain null for today's observation because no qualifying current offer was established in the evidence reviewed.",
+      "coverage_limitations": "US Micro Center/Newegg searches and Japan Ark/Joshin plus Taiwan CoolPC searches were attempted. Taiwan pages surfaced bundles or quote snapshots rather than current single-item stock. GPU/SSD/memory candidates lacked same-item current price and stock evidence. Coverage is not exhaustive.",
+      "verified_new_observation_count": 4,
+      "verified_series_count": 4,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti",
+        "gpu-rx-9070-xt",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "Candidate counts not consistently exposed by search interfaces; recorded as 未统计 rather than zero.",
+      "exchange_rate": {
+        "currency": "JPY",
+        "usd_jpy": 161.8429,
+        "rate_date": "2026-12-24",
+        "source": "Twelve Data",
+        "source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data"
       }
     }
   ]
