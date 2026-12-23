@@ -4,8 +4,8 @@
   "generated_date": "2026-12-24",
   "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
   "window": {
-    "start": "2026-12-17",
-    "end": "2026-12-23",
+    "start": "2026-12-18",
+    "end": "2026-12-24",
     "calendar_days": 7,
     "snapshot_count": 7,
     "series_count": 14,
@@ -159,6 +159,16 @@
       "name": "Bank of Japan",
       "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fx261221.pdf",
       "description": "Latest available 2026-12-21 FX reference; no non-USD item selected in this run."
+    },
+    {
+      "name": "Ark Online Store",
+      "url": "https://www.ark-pc.co.jp/",
+      "description": "Japan retail product pages; exact CPU model, RetailBox status, item price and 在庫あり evidence."
+    },
+    {
+      "name": "Twelve Data USD/JPY",
+      "url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+      "description": "USD/JPY reference rate used for 2026-12-24 JPY observations."
     }
   ],
   "methodology": [
