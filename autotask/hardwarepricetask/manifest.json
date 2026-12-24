@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "generated_at_utc": "2026-12-24T21:11:46.800625+00:00",
+  "generated_at_utc": "2026-12-24T21:14:41.650110+00:00",
   "input_file": "price_history.json",
   "input_sha256": "536e60986ba1aff21494ba4f7401d7ebe84bb6d04216dc92ec60ad3f2d697dbd",
   "builder_file": "hardware_report.py",
