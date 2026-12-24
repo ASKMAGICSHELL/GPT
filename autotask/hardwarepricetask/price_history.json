@@ -1157,7 +1157,14 @@
           "shipping_included": false,
           "shipping_status": "商品页显示送料無料；运费未计入商品售价",
           "tax_included": true,
-          "tax_status": "商品页标价含日本消费税"
+          "tax_status": "商品页标价含日本消费税",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -1473,7 +1480,14 @@
           "shipping_included": false,
           "shipping_status": "商品页显示送料無料；运费未计入商品售价",
           "tax_included": true,
-          "tax_status": "商品页标价含日本消费税"
+          "tax_status": "商品页标价含日本消费税",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -1789,7 +1803,14 @@
           "shipping_included": false,
           "shipping_status": "商品页显示送料無料；运费未计入商品售价",
           "tax_included": true,
-          "tax_status": "商品页标价含日本消费税"
+          "tax_status": "商品页标价含日本消费税",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -2296,7 +2317,14 @@
           "shipping_included": false,
           "shipping_status": "分类页未确认运费；未计入商品售价",
           "tax_included": true,
-          "tax_status": "页面明确 Incl. VAT，保留含税标价"
+          "tax_status": "页面明确 Incl. VAT，保留含税标价",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -2565,7 +2593,14 @@
           "shipping_included": false,
           "shipping_status": "分类页未确认运费；未计入商品售价",
           "tax_included": true,
-          "tax_status": "页面明确 Incl. VAT，保留含税标价"
+          "tax_status": "页面明确 Incl. VAT，保留含税标价",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -2839,7 +2874,14 @@
           "shipping_included": false,
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
-          "tax_status": "商品标价未含当地销售税，未计入价格"
+          "tax_status": "商品标价未含当地销售税，未计入价格",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -3146,7 +3188,14 @@
           "shipping_included": false,
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
-          "tax_status": "商品标价未含当地销售税，未计入价格"
+          "tax_status": "商品标价未含当地销售税，未计入价格",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示商品级库存或仅显示列表级库存筛选的候选，按库存证据强度分别标记或排除。",
+            "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          }
         }
       ]
     },
@@ -3937,7 +3986,8 @@
     "2026-12-23 refresh: US Newegg GPU listing searches showed an active In Stock filter and exact SKU/price listings for ASRock RX 9070 XT Steel Legend ($999.99) and GIGABYTE RTX 5070 Ti ($1,449.99). Product pages showed matching price and seller but did not expose item-specific explicit stock text, so both are labeled 有货｜未独立核实. Taiwan CoolPC and Japan Joshin/Ark results were reviewed; no lower qualifying offer with direct item-level stock evidence was established. Candidate counts are not consistently exposed and remain 未统计. Browser-side AppBlock execution is not verified.",
     "2026-12-25: Seven series have current qualifying offers: three Ark Japan CPUs, two Newegg US GPUs and two Overclockers UK GPUs. Newegg/Overclockers offers are labeled 有货｜未独立核实 because the listing page's In Stock filter/status is explicit but no separate SKU-level inventory confirmation was opened. Core Ultra 7 270K Plus is explicitly out of stock at Ark. Memory and SSD series remain null; no DDR5 desktop single-DIMM or qualifying M.2 NVMe offers with matching stock evidence were established. Candidate counts remain 未统计 where interfaces do not expose reproducible totals.",
     "2026-12-25 AppBlock runtime note: the standalone HTML embeds browser-side DecompressionStream, byte-length, SHA-256, SVG XML root and 14-chart checks. The local build verified the GZIP/Base64 round trip; the actual ChatGPT AppBlock DOM execution status was not independently observable by the automation client in this run.",
-    "2026-12-25 FX cross-rate arithmetic correction: GBP/TWD spot midpoint uses the Bank of Taiwan displayed bid/ask 41.975/42.605 (midpoint 42.290), not a rounded proxy; selected GBP observations were recalculated and the report rebuilt."
+    "2026-12-25 FX cross-rate arithmetic correction: GBP/TWD spot midpoint uses the Bank of Taiwan displayed bid/ask 41.975/42.605 (midpoint 42.290), not a rounded proxy; selected GBP observations were recalculated and the report rebuilt.",
+    "2026-12-25 valid offer observations include candidate_count='未统计' and explicit reason categories; search interfaces did not expose reproducible per-series candidate totals."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
