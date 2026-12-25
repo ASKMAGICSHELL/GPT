@@ -997,7 +997,8 @@
           "status": "not_confirmed_in_stock",
           "price_twd": null,
           "price_usd": null,
-          "listing_name": "AMD R7 9800X3D 代理盒裝",          "currency": "TWD",
+          "listing_name": "AMD R7 9800X3D 代理盒裝",
+          "currency": "TWD",
           "fx_usd_twd_close_used": 33.0366,
           "fx_rate_date": "2026-12-11",
           "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
@@ -1996,7 +1997,8 @@
           "tax_status": "页面标示 Incl. VAT；保留含税标价，未从数字中扣税。",
           "mpn": "100-100001978WOF",
           "fx_rate_direction": "USD_per_GBP",
-          "fx_conversion_formula": "GBP original_price × USD_per_GBP"        }
+          "fx_conversion_formula": "GBP original_price × USD_per_GBP"
+        }
       ]
     },
     {
@@ -2995,7 +2997,8 @@
           "price_twd": null,
           "price_usd": null,
           "listing_name": "ZOTAC RTX5070Ti 16GB 天啟 OC",
-          "currency": "TWD",          "fx_usd_twd_close_used": 33.0546,
+          "currency": "TWD",
+          "fx_usd_twd_close_used": 33.0546,
           "fx_rate_date": "2026-12-15",
           "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
           "stock_status": "not_verified",
@@ -3994,7 +3997,8 @@
           "tax_included": null,
           "tax_status": "仅商品标价；税费按结账地区另计，未计入数值价格。",
           "shipping_status": "店内取货；运费不适用/未计入。"
-        },        {
+        },
+        {
           "date": "2026-12-20",
           "scraped_at": "2026-12-20 06:24:57 +0900",
           "status": "verified_in_stock",
