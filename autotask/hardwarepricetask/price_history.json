@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-25",
-  "market": "United States, Japan, Taiwan, United Kingdom; current source coverage is non-exhaustive",
+  "generated_date": "2026-12-26",
+  "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
   "window": {
-    "start": "2026-12-18",
-    "end": "2026-12-24",
+    "start": "2026-12-20",
+    "end": "2026-12-26",
     "calendar_days": 7,
     "snapshot_count": 7,
     "series_count": 14,
@@ -436,6 +436,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 16GB、新品、价格及可接受库存证据的报价；不把旧价、套条或 Add to Cart 当作有效有货。"
         }
       ]
     },
@@ -652,6 +670,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 32GB、新品、价格及可接受库存证据的报价；套条不能替代单条主报价。"
         }
       ]
     },
@@ -868,6 +904,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 64GB、新品、价格及可接受库存证据的报价；套条不能替代单条主报价。"
         }
       ]
     },
@@ -943,8 +997,7 @@
           "date": "2026-12-15",
           "scraped_at": "2026-12-15 11:29:18",
           "status": "not_confirmed_in_stock",
-          "price_twd": null,
-          "price_usd": null,
+          "price_twd": null,          "price_usd": null,
           "listing_name": "AMD R7 9800X3D 代理盒裝",
           "currency": "TWD",
           "fx_usd_twd_close_used": 33.0444,
@@ -1165,6 +1218,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 462.3,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "condition": "全新 RetailBox",
+          "note": "Ark 商品详情页同页显示 RetailBox、含税价格与在庫あり；商品价格和库存状态对应同一卖家/商品。",
+          "listing_name": "AMD Ryzen 7 9800X3D BOX",
+          "sku": "100-100001084WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 7 9800X3D BOX; 74,800円(税込); 在庫あり; 15:00前下单当日出货; 商品页显示送料無料。",
+          "original_price": 74800,
+          "fx_usd_rate_used": 161.8,
+          "fx_rate_date": "2026-12-25",
+          "fx_source": "Yahoo Finance USD/JPY daily close (2026-12-25; weekend carry-forward)",
+          "fx_source_url": "https://finance.yahoo.com/quote/JPY%3DX/history/",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1488,6 +1578,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 629.17,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "condition": "全新 RetailBox",
+          "note": "Ark 商品详情页同页显示 RetailBox、含税价格与在庫あり；商品价格和库存状态对应同一卖家/商品。",
+          "listing_name": "AMD Ryzen 9 9950X BOX",
+          "sku": "100-100001277WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240255/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240255/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 9 9950X BOX; 101,800円(税込); 在庫あり; 15:00前下单当日出货; 商品页显示送料無料。",
+          "original_price": 101800,
+          "fx_usd_rate_used": 161.8,
+          "fx_rate_date": "2026-12-25",
+          "fx_source": "Yahoo Finance USD/JPY daily close (2026-12-25; weekend carry-forward)",
+          "fx_source_url": "https://finance.yahoo.com/quote/JPY%3DX/history/",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1811,6 +1938,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1074.17,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "condition": "全新 RetailBox",
+          "note": "Ark 商品详情页同页显示 RetailBox、含税价格与在庫あり；每人限购一件，仍为普通消费者零售。",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition BOX",
+          "sku": "100-100001978WOF",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "source_name": "Ark product detail page",
+          "evidence": "Ryzen 9 9950X3D2 Dual Edition BOX; 173,800円(税込); 在庫あり; 当日出荷対応; 一人様1個限り。",
+          "original_price": 173800,
+          "fx_usd_rate_used": 161.8,
+          "fx_rate_date": "2026-12-25",
+          "fx_source": "Yahoo Finance USD/JPY daily close (2026-12-25; weekend carry-forward)",
+          "fx_source_url": "https://finance.yahoo.com/quote/JPY%3DX/history/",
+          "shipping_included": false,
+          "shipping_status": "商品页显示送料無料；运费未计入商品售价",
+          "tax_included": true,
+          "tax_status": "商品页标价含日本消费税"
         }
       ]
     },
@@ -1832,8 +1996,7 @@
           "currency": "TWD",
           "fx_usd_twd_close_used": 32.999,
           "fx_rate_date": "2026-12-10",
-          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
-          "stock_status": "not_verified",
+          "fx_source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",          "stock_status": "not_verified",
           "source_snapshot_file": "coolpc_20261211_075914.csv",
           "source_url": "https://raw.githubusercontent.com/TroyWhiteTW/coolpc-crawler/main/output/coolpc_20261211_075914.csv"
         },
@@ -2101,6 +2264,36 @@
           "candidate_price_original": 53780,
           "candidate_currency": "JPY",
           "evidence": "53,780円(税込); 在庫なし; 次回入荷確認中; SOLD OUT。"
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "out_of_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "out_of_stock",
+          "stock_label": "缺货",
+          "condition": "全新 RetailBox（缺货）",
+          "note": "Ark 商品详情页明确显示在庫なし / SOLD OUT / 次回入荷確認中；价格仅作缺货候选信息，不进入最低有货报价。",
+          "listing_name": "Intel Core Ultra 7 270K Plus BOX",
+          "sku": "BX80768270K",
+          "seller": "パソコンショップアーク (Ark Online Store)",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "product_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "source_name": "Ark product detail page",
+          "candidate_price_original": 53780,
+          "candidate_currency": "JPY",
+          "evidence": "53,780円(税込); 在庫なし; 次回入荷確認中; SOLD OUT。"
         }
       ]
     },
@@ -2325,6 +2518,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified",
+          "price_usd": 6999.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "condition": "New",
+          "note": "Newegg 当前 New + In Stock 分类筛选列出该准确型号；商品页显示 $6,999.99、Sold by/Shipped by Newegg。商品页未提供独立 SKU 库存文字，故标为未独立核实。",
+          "listing_name": "GIGABYTE AORUS GeForce RTX 5090 MASTER ICE 32GB GDDR7 PCIe 5.0",
+          "sku": "GV-N5090AORUSM ICE-32GD",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/p/pl?N=100007709+601469153+4131+4814",
+          "product_url": "https://www.newegg.com/gigabyte-gv-n5090aorusm-ice-32gd-geforce-rtx-5090-32gb-graphics-card-triple-fans/p/N82E16814932765",
+          "source_name": "Newegg New/In Stock category + product page",
+          "evidence": "New + In Stock filtered listing; $6,999.99; Sold by Newegg; 32GB GDDR7; PCIe 5.0 x16; no motherboard bundle on this SKU.",
+          "original_price": 6999.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-26",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "shipping_included": false,
+          "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
+          "tax_included": false,
+          "tax_status": "商品标价未含当地销售税，未计入价格"
         }
       ]
     },
@@ -2601,6 +2831,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified",
+          "price_usd": 1999.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "condition": "New",
+          "note": "Newegg 当前 In Stock 分类筛选列出该准确型号；商品页显示 $1,999.99、Sold by/Shipped by Newegg。商品页未提供独立 SKU 库存文字，故标为未独立核实。",
+          "listing_name": "GIGABYTE Gaming GeForce RTX 5080 16GB GDDR7 PCIe 5.0",
+          "sku": "GV-N5080GAMING OC-16GD",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/p/pl?N=100007709+4131+601469157+601469158+601469161",
+          "product_url": "https://www.newegg.com/gigabyte-gv-n5080gaming-oc-16gd-geforce-rtx-5080-16gb-graphics-card/p/N82E16814932753?Item=N82E16814932753",
+          "source_name": "Newegg In Stock category + product page",
+          "evidence": "$1,999.99; Sold by Newegg; Shipped by Newegg; 16GB GDDR7; PCIe 5.0 x16; current In Stock filtered result.",
+          "original_price": 1999.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-26",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "shipping_included": false,
+          "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
+          "tax_included": false,
+          "tax_status": "商品标价未含当地销售税，未计入价格"
         }
       ]
     },
@@ -2728,8 +2995,7 @@
           "stock_label": "有货｜已核实",
           "note": "新品盒装/独立零售商品；当前商品详情页/零售商库存页面同一 SKU 明确显示有货。",
           "listing_name": "PNY NVIDIA GeForce RTX 5070 Ti Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
-          "sku": "VCG5070T16TFXPB1-O / Micro Center 805200",
-          "source_url": "https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
+          "sku": "VCG5070T16TFXPB1-O / Micro Center 805200",          "source_url": "https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
           "product_url": "https://www.microcenter.com/product/690475/pny-nvidia-geforce-rtx-5070-ti-overclocked-triple-fan-16gb-gddr7-pcie-50-graphics-card",
           "source_name": "Micro Center product page, SKU 805200",
           "seller": "Micro Center",
@@ -2882,6 +3148,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified",
+          "price_usd": 1449.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "condition": "New",
+          "note": "Newegg 当前 In Stock 分类筛选列出该准确型号；商品页显示 $1,449.99、Sold by/Shipped by Newegg。商品页未提供独立 SKU 库存文字，故标为未独立核实。",
+          "listing_name": "GIGABYTE Gaming GeForce RTX 5070 Ti 16GB GDDR7 PCIe 5.0",
+          "sku": "GV-N507TGAMING OC-16GD",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/p/pl?N=100007709+4131+601469157+601469158+601469161",
+          "product_url": "https://www.newegg.com/gigabyte-gv-n507tgaming-oc-16gd-geforce-rtx-5070-ti-16gb-graphics-card-triple-fans/p/N82E16814932768?Item=N82E16814932768",
+          "source_name": "Newegg In Stock category + product page",
+          "evidence": "$1,449.99; Sold by Newegg; Shipped by Newegg; 16GB GDDR7; PCIe 5.0 x16; current In Stock filtered result.",
+          "original_price": 1449.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-26",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "shipping_included": false,
+          "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
+          "tax_included": false,
+          "tax_status": "商品标价未含当地销售税，未计入价格"
         }
       ]
     },
@@ -3196,6 +3499,43 @@
             "规格不符": "非目标型号、容量、接口或产品形态的候选排除。",
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "verified",
+          "price_usd": 1045.0,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜未独立核实",
+          "condition": "New",
+          "note": "Newegg 当前 In Stock 筛选结果列出该准确型号、价格及 Sold by Newegg；商品页列明 11 New offers from $1,045。商品页未提供独立 SKU 库存文字，故标为未独立核实。",
+          "listing_name": "ASUS PRIME Radeon RX 9070 XT OC Edition 16GB GDDR6",
+          "sku": "PRIME-RX9070XT-O16G",
+          "seller": "Newegg",
+          "region": "United States",
+          "country_code": "US",
+          "source_url": "https://www.newegg.com/p/pl?N=100007709+601469161+4131+50001315",
+          "product_url": "https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?Item=N82E16814126746",
+          "source_name": "Newegg In Stock category + product page",
+          "evidence": "New + In Stock filtered listing; $1,045.00; Sold by Newegg; 11 New offers from $1,045; 16GB GDDR6; PCIe 5.0 x16.",
+          "original_price": 1045.0,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-26",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "shipping_included": false,
+          "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
+          "tax_included": false,
+          "tax_status": "商品标价未含当地销售税，未计入价格"
         }
       ]
     },
@@ -3452,6 +3792,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前 1TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
         }
       ]
     },
@@ -3636,8 +3994,7 @@
         {
           "date": "2026-12-21",
           "scraped_at": "2026-12-21 06:20:53 +0900",
-          "status": "not_confirmed_in_stock",
-          "price_usd": null,
+          "status": "not_confirmed_in_stock",          "price_usd": null,
           "price_twd": null,
           "currency": null,
           "stock_status": "not_verified",
@@ -3703,6 +4060,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前 2TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
         }
       ]
     },
@@ -3959,6 +4334,24 @@
             "规格不符": "套装、SO-DIMM、服务器RDIMM、型号/容量不符或整机搭售；",
             "二手/翻新/配件": "Open Box、Used、Refurbished、配件或组合商品排除。"
           }
+        },
+        {
+          "date": "2026-12-26",
+          "scraped_at": "2026-12-26 06:46:06 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有 Add to Cart/价格但没有与同一卖家报价对应的明确库存证据者不纳入；",
+            "规格不符": "非目标型号、容量、接口或产品形态者排除；",
+            "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "未取得当前 4TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
         }
       ]
     }
@@ -4379,6 +4772,41 @@
         "rate_date": "2026-12-25",
         "source": "Bank of Taiwan spot midpoint cross-rate",
         "source_url": "https://rate.bot.com.tw/xrt?lang=en-US"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "scraped_at": "2026-12-26 06:46:06 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub repository plugin fetch_file and Git data API",
+        "Termux git fetch/status",
+        "Web search/open/find"
+      ],
+      "tools_failed": [],
+      "results_summary": "Seven qualifying series observations recorded: three Japan Ark CPUs and four US Newegg GPUs. Core Ultra 7 270K Plus explicitly out of stock; seven other series have no qualifying in-stock offer.",
+      "coverage_limitations": "US Newegg New/In Stock category results and product pages; Japan Ark product detail pages; Taiwan CoolPC/PChome searches did not establish current same-item stock evidence. Newegg GPU inventory is category-filter evidence rather than independent SKU-level stock verification. Coverage is not exhaustive.",
+      "verified_new_observation_count": 7,
+      "verified_series_count": 7,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb",
+        "cpu-core-ultra-7-270k-plus"
+      ],
+      "candidate_funnel_note": "Per-series candidate totals not consistently exposed by search interfaces; recorded as 未统计, not zero.",
+      "exchange_rates": {
+        "JPY_per_USD": 161.8,
+        "rate_date": "2026-12-25",
+        "source": "Yahoo Finance USD/JPY daily close; weekend carry-forward",
+        "source_url": "https://finance.yahoo.com/quote/JPY%3DX/history/"
       }
     }
   ]
