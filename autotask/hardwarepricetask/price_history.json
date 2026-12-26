@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-26",
+  "generated_date": "2026-12-27",
   "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
   "window": {
     "start": "2026-12-20",
@@ -153,6 +153,12 @@
     {
       "date": "2026-12-18",
       "scraped_at": "2026-12-18 12:58:00 +0900",
+      "file": null,
+      "url": null
+    },
+    {
+      "date": "2026-12-27",
+      "scraped_at": "2026-12-27 06:11:26 +0900",
       "file": null,
       "url": null
     }
@@ -467,6 +473,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 16GB、新品、价格及可接受库存证据的报价；不把旧价、套条或 Add to Cart 当作有效有货。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -701,6 +725,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 32GB、新品、价格及可接受库存证据的报价；套条不能替代单条主报价。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -935,6 +977,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前同一商品/卖家同时满足桌面 DDR5 单条 64GB、新品、价格及可接受库存证据的报价；套条不能替代单条主报价。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -1272,6 +1332,24 @@
           "mpn": "100-100001084WOF",
           "fx_rate_direction": "USD_per_GBP",
           "fx_conversion_formula": "GBP original_price × USD_per_GBP"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -1635,6 +1713,24 @@
           "mpn": "100-100001277WOF",
           "fx_rate_direction": "USD_per_GBP",
           "fx_conversion_formula": "GBP original_price × USD_per_GBP"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -1998,6 +2094,24 @@
           "mpn": "100-100001978WOF",
           "fx_rate_direction": "USD_per_GBP",
           "fx_conversion_formula": "GBP original_price × USD_per_GBP"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -2330,6 +2444,24 @@
           "shipping_status": "配送费用未计入商品售价；结账运费可能另计。",
           "tax_included": true,
           "tax_status": "页面标示 Incl. VAT；保留含税标价，未从数字中扣税。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -2591,6 +2723,24 @@
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
           "tax_status": "商品标价未含当地销售税，未计入价格"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -2904,6 +3054,24 @@
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
           "tax_status": "商品标价未含当地销售税，未计入价格"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -3222,6 +3390,24 @@
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
           "tax_status": "商品标价未含当地销售税，未计入价格"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -3573,6 +3759,24 @@
           "shipping_status": "页面显示 Free Shipping；运费未计入商品售价",
           "tax_included": false,
           "tax_status": "商品标价未含当地销售税，未计入价格"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -3847,6 +4051,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前 1TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -4116,6 +4338,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前 2TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     },
@@ -4390,6 +4630,24 @@
           "stock_status": "not_verified",
           "stock_label": "未发现合格有货报价",
           "note": "未取得当前 4TB PCIe NVMe M.2 独立零售商品的同页价格与可接受库存证据。"
+        },
+        {
+          "date": "2026-12-27",
+          "scraped_at": "2026-12-27 06:11:26 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮对美国、日本、台湾进行定向市场搜索，并使用 Shop 商品目录搜索作辅助线索；返回候选未能同时提供目标独立零售商品的完整规格、新品/卖家身份及明确商品级有货文字。仅有价格、购买入口或 API available 标记均未当作有货；系统整机/搭售、错误型号和无库存证据候选排除。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "Web 与 Shop 搜索未提供可复核的逐系列候选总数；搜索接口结果不等于完整候选集合，不能推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
+            "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
         }
       ]
     }
@@ -4418,7 +4676,11 @@
     "2026-12-25: Seven series have current qualifying offers: three Ark Japan CPUs, two Newegg US GPUs and two Overclockers UK GPUs. Newegg/Overclockers offers are labeled 有货｜未独立核实 because the listing page's In Stock filter/status is explicit but no separate SKU-level inventory confirmation was opened. Core Ultra 7 270K Plus is explicitly out of stock at Ark. Memory and SSD series remain null; no DDR5 desktop single-DIMM or qualifying M.2 NVMe offers with matching stock evidence were established. Candidate counts remain 未统计 where interfaces do not expose reproducible totals.",
     "2026-12-25 AppBlock runtime note: the standalone HTML embeds browser-side DecompressionStream, byte-length, SHA-256, SVG XML root and 14-chart checks. The local build verified the GZIP/Base64 round trip; the actual ChatGPT AppBlock DOM execution status was not independently observable by the automation client in this run.",
     "2026-12-25 FX cross-rate arithmetic correction: GBP/TWD spot midpoint uses the Bank of Taiwan displayed bid/ask 41.975/42.605 (midpoint 42.290), not a rounded proxy; selected GBP observations were recalculated and the report rebuilt.",
-    "2026-12-25 valid offer observations include candidate_count='未统计' and explicit reason categories; search interfaces did not expose reproducible per-series candidate totals."
+    "2026-12-25 valid offer observations include candidate_count='未统计' and explicit reason categories; search interfaces did not expose reproducible per-series candidate totals.",
+    {
+      "date": "2026-12-27",
+      "note": "当日 14 项均为 null：没有可同时核实规格、新品身份、商品价格与明确商品级有货状态的候选；候选数未统计。"
+    }
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -4854,6 +5116,50 @@
         "GBP_source_url": "https://finance.yahoo.com/quote/GBPUSD%3DX/history/"
       },
       "collection_window": "2026-12-26 06:46:06–06:58:53 +0900"
+    },
+    {
+      "date": "2026-12-27",
+      "scraped_at": "2026-12-27 06:11:26 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub plugin fetch_file (规范/历史读取)",
+        "Termux git fetch (master 同步确认)",
+        "Web search (美国/日本/台湾定向检索)",
+        "Shop search_catalog (US/JP/TW context, new + available filter)"
+      ],
+      "tools_failed": [],
+      "results_summary": "本轮未建立任何一项同时满足准确独立商品规格、新品、同一卖家商品价和明确商品级有货证据的报价；14 个系列均记录当日 null，不复制 2026-12-26 历史价格。",
+      "coverage_limitations": "美国 Newegg 搜索返回大量整机/搭售和非目标配置；日本搜索命中 Dospara BTO 系统配置而非独立零售组件；台湾 CoolPC 精确查询未建立商品页级当前库存证据。Shop catalog 的 available=true 不等于页面明确库存文字，且返回了整机/跨区目录项，故只作线索、不作为有效报价。市场搜索非穷尽。",
+      "verified_new_observation_count": 0,
+      "verified_series_count": 0,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "cpu-ryzen-7-9800x3d",
+        "cpu-ryzen-9-9950x",
+        "cpu-ryzen-9-9950x3d2",
+        "cpu-core-ultra-7-270k-plus",
+        "gpu-rtx-5090",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti",
+        "gpu-rx-9070-xt",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "各系列候选数量未统计；搜索结果接口未提供可靠逐系列候选总数，不把未计数解释为 0。",
+      "exchange_rates": {
+        "USD_per_USD": 1,
+        "rate_date": "2026-12-27",
+        "source": "All 14 observations are null; no non-USD offer selected, so FX conversion not applied.",
+        "source_url": null
+      },
+      "collection_window": "2026-12-27 06:11:26 +0900–06:11:26 +0900"
     }
   ]
 }
