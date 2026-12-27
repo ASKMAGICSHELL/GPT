@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "generated_at_utc": "2026-12-27T21:48:44.718837+00:00",
+  "generated_at_utc": "2026-12-27T21:56:35.464824+00:00",
   "input_file": "price_history.json",
-  "input_sha256": "ca975e4a0e03d1fffa56b6eb924157ad0fd7ac903a55bd223e1f7bffe6d190b6",
+  "input_sha256": "776eccf3345eaf064c667ac443df4024b73a6a681994507d37cc331189e9a52f",
   "builder_file": "hardware_report.py",
   "builder_sha256": "45adae53b2af8a93a9c1e337132c5ea4a9a09093483d21bd0e68657098673c68",
   "date_window": {
@@ -11,10 +11,10 @@
     "count": 7
   },
   "chart_count": 14,
-  "svg_bytes": 38774,
-  "svg_sha256": "09841ff0f80186b156e682511b3b976c2fb377e998f2e96f3ae1f11580ab1daa",
-  "gzip_bytes": 2734,
-  "base64_characters": 3648,
+  "svg_bytes": 38776,
+  "svg_sha256": "9afab7a4314ba560853b2f4b3088241f535f6f28ca8a9f242a8bd845324dcd17",
+  "gzip_bytes": 2731,
+  "base64_characters": 3644,
   "rendering": "native-inline-svg",
   "compression": "gzip"
 }
