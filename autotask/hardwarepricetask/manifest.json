@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "generated_at_utc": "2026-12-27T21:56:35.464824+00:00",
+  "generated_at_utc": "2026-12-27T21:59:22.318667+00:00",
   "input_file": "price_history.json",
-  "input_sha256": "776eccf3345eaf064c667ac443df4024b73a6a681994507d37cc331189e9a52f",
+  "input_sha256": "d68a6d10a7c5ef91ebfe907eeb9147768c3f72451fbf8a43b096fefe33ddfcf9",
   "builder_file": "hardware_report.py",
   "builder_sha256": "45adae53b2af8a93a9c1e337132c5ea4a9a09093483d21bd0e68657098673c68",
   "date_window": {

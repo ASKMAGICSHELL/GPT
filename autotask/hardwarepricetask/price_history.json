@@ -30,7 +30,7 @@
     "JPY_per_USD": {
       "rate": 161.9,
       "rate_date": "2026-12-28",
-      "source": "Foreign Exchange Resource USD/JPY daily reference rate (updated 2026-12-28 08:23 AEDT)",
+      "source": "Foreign Exchange Resource USD/JPY daily reference rate",
       "source_url": "https://www.foreignexchangeresource.com/archive.php"
     },
     "FX_timestamp": "2026-12-28 06:43:25 +0900"
@@ -165,7 +165,7 @@
     {
       "name": "Foreign Exchange Resource USD/JPY daily rates",
       "url": "https://www.foreignexchangeresource.com/archive.php",
-      "description": "2026-12-28 USD/JPY spot reference used for current Japanese-market quotes."
+      "description": "2026-12-28 daily USD/JPY reference rate: 161.90 JPY per USD."
     }
   ],
   "methodology": [
