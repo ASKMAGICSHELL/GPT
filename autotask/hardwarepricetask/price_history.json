@@ -1,118 +1,39 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-27",
-  "market": "United States, Japan, Taiwan; current source coverage is non-exhaustive",
+  "generated_date": "2026-12-28",
+  "market": "United States, Japan, Taiwan, United Kingdom; current source coverage is non-exhaustive",
   "window": {
-    "start": "2026-12-20",
-    "end": "2026-12-26",
+    "start": "2026-12-22",
+    "end": "2026-12-28",
     "calendar_days": 7,
-    "snapshot_count": 7,
+    "snapshot_count": 2,
     "series_count": 14,
-    "observation_count": 98
+    "observation_count": 88
   },
   "base_currency": "USD",
   "source_currency": "Multiple",
-  "price_semantics": "Lowest verified in-stock new retail item price found across sources and markets checked for each series; item price excludes shipping and tax, with seller, region, and tax/shipping tags retained. This is an observed search minimum, not proof of exhaustive worldwide coverage.",
+  "price_semantics": "Lowest observed qualifying new in-stock retail item price across markets checked; shipping excluded, displayed tax-inclusive prices retained and labeled. Not proof of exhaustive worldwide coverage.",
   "fx_method": "Convert each qualifying local-market price to USD using a documented FX rate available at or before the quote collection time; retain original currency, rate, rate date, and FX source per observation.",
   "fx_source": {
     "name": "Yahoo Finance USD/TWD historical prices",
     "url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/",
     "quote": "TWD per USD"
   },
-  "fx_rates_used": [
-    {
-      "snapshot_date": "2026-12-11",
-      "rate_date": "2026-12-10",
-      "usd_twd_close": 32.999,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
+  "fx_rates_used": {
+    "USD_per_GBP": {
+      "rate": 1.274,
+      "rate_date": "2026-12-28",
+      "source": "Foreign Exchange Resource GBP/USD daily reference rate",
+      "source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP"
     },
-    {
-      "snapshot_date": "2026-12-12",
-      "rate_date": "2026-12-11",
-      "usd_twd_close": 33.0366,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-13",
-      "rate_date": "2026-12-11",
-      "usd_twd_close": 33.0366,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-14",
-      "rate_date": "2026-12-11",
-      "usd_twd_close": 33.0366,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-15",
-      "rate_date": "2026-12-14",
-      "usd_twd_close": 33.0444,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-16",
-      "rate_date": "2026-12-15",
-      "usd_twd_close": 33.0546,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-17",
-      "rate_date": "2026-12-16",
-      "usd_twd_close": 33.1039,
-      "source_url": "https://finance.yahoo.com/quote/USDTWD%3DX/history/"
-    },
-    {
-      "snapshot_date": "2026-12-17",
-      "currency": "JPY",
-      "usd_jpy_close": 162.13,
-      "rate_date": "2026-12-17",
-      "source_url": "https://www.investing.com/currencies/usd-jpy-historical-data"
-    },
-    {
-      "snapshot_date": "2026-12-20",
-      "rate_date": "2026-12-20",
-      "usd_jpy_close_used": 161.66,
-      "source_url": "https://api.exchangerate.guru/usd/jpy/",
-      "source_name": "ExchangeRate.guru USD/JPY reference rate"
-    },
-    {
-      "currency": "JPY",
-      "usd_jpy": 161.8429,
-      "rate_date": "2026-12-24",
-      "source": "Twelve Data",
+    "JPY_per_USD": {
+      "rate": 161.86768,
+      "rate_date": "2026-12-28",
+      "source": "Twelve Data USD/JPY spot rate",
       "source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data"
-    },
-    {
-      "snapshot_date": "2026-12-25",
-      "currency": "JPY",
-      "usd_jpy_mid_cross": 161.802155,
-      "usd_twd_spot_mid": 33.040000000000006,
-      "jpy_twd_spot_mid": 0.2042,
-      "rate_date": "2026-12-25",
-      "source_name": "Bank of Taiwan spot midpoint cross-rate",
-      "source_url": "https://rate.bot.com.tw/xrt?lang=en-US"
-    },
-    {
-      "snapshot_date": "2026-12-25",
-      "currency": "GBP",
-      "usd_gbp_mid_cross": 1.279964,
-      "gbp_twd_spot_mid": 42.29,
-      "usd_twd_spot_mid": 33.04,
-      "rate_date": "2026-12-25",
-      "source_name": "Bank of Taiwan spot midpoint cross-rate",
-      "source_url": "https://rate.bot.com.tw/xrt?lang=en-US"
-    },
-    {
-      "snapshot_date": "2026-12-26",
-      "currency": "GBP",
-      "usd_per_gbp": 1.2792,
-      "rate_date": "2026-12-25",
-      "source_name": "Yahoo Finance GBP/USD historical close",
-      "source_url": "https://finance.yahoo.com/quote/GBPUSD%3DX/history/"
     }
-  ],
+  },
   "snapshots": [
     {
       "date": "2026-12-12",
@@ -159,6 +80,12 @@
     {
       "date": "2026-12-27",
       "scraped_at": "2026-12-27 06:11:26 +0900",
+      "file": null,
+      "url": null
+    },
+    {
+      "date": "2026-12-28",
+      "scraped_at": "2026-12-28 06:15:27 +0900",
       "file": null,
       "url": null
     }
@@ -223,6 +150,16 @@
       "name": "Yahoo Finance GBP/USD historical prices",
       "url": "https://finance.yahoo.com/quote/GBPUSD%3DX/history/",
       "description": "Daily GBP/USD close used to convert Overclockers UK item prices into USD."
+    },
+    {
+      "name": "Sofmap",
+      "url": "https://www.sofmap.com/",
+      "description": "Japan retail product detail and new-item catalog pages; exact SKU, tax-inclusive item price and ???? shipping evidence."
+    },
+    {
+      "name": "Foreign Exchange Resource GBP/USD",
+      "url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP",
+      "description": "GBP/USD daily reference rate used to convert UK pound item prices into USD."
     }
   ],
   "methodology": [
@@ -491,6 +428,24 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          }
         }
       ]
     },
@@ -743,6 +698,24 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          }
         }
       ]
     },
@@ -994,6 +967,24 @@
             "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
           }
         }
       ]
@@ -1350,6 +1341,46 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 431.87326,
+          "price_twd": null,
+          "currency": "GBP",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "本轮最低有效报价；同一商品页同时核对型号、价格及有货状态。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "候选集合跨市场不完整，搜索界面未提供完整计数；未统计，不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          },
+          "original_price": 338.99,
+          "fx_usd_rate_used": 1.274,
+          "fx_rate_date": "2026-12-28",
+          "fx_source": "Foreign Exchange Resource GBP/USD daily reference rate",
+          "fx_source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP",
+          "fx_rate_direction": "USD_per_GBP",
+          "fx_conversion_formula": "GBP original_price × USD_per_GBP",
+          "listing_name": "AMD Ryzen 7 9800X3D Eight Core 5.20GHz (Socket AM5) Processor - Retail",
+          "sku": "PRO-AMD-03517",
+          "mpn": "100-100001084WOF",
+          "seller": "Overclockers UK",
+          "region": "United Kingdom",
+          "country_code": "GB",
+          "source_name": "Overclockers UK product detail page",
+          "source_url": "https://www.overclockers.co.uk/amd-ryzen-7-9800x3d-eight-core-5.20ghz-socket-am5-processor-retail/PRO-AMD-03517.html",
+          "product_url": "https://www.overclockers.co.uk/amd-ryzen-7-9800x3d-eight-core-5.20ghz-socket-am5-processor-retail/PRO-AMD-03517.html",
+          "condition": "New Retail",
+          "evidence": "商品详情页标示 £338.99、In Stock、Retail；SKU PRO-AMD-03517；8 Core/16 Threads，最高 5.20GHz，96MB L3；含 VAT。",
+          "tax_included": true,
+          "tax_status": "Incl. VAT；保留含税标价。",
+          "shipping_included": false,
+          "shipping_status": "未计运费；结账运费可能另计。"
         }
       ]
     },
@@ -1730,6 +1761,24 @@
             "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
           }
         }
       ]
@@ -2112,6 +2161,24 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          }
         }
       ]
     },
@@ -2462,6 +2529,24 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          }
         }
       ]
     },
@@ -2740,6 +2825,24 @@
             "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
           }
         }
       ]
@@ -3072,6 +3175,46 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 2293.18726,
+          "price_twd": null,
+          "currency": "GBP",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "本轮最低有效报价；同一商品页同时核对型号、价格及有货状态。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "候选集合跨市场不完整，搜索界面未提供完整计数；未统计，不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          },
+          "original_price": 1799.99,
+          "fx_usd_rate_used": 1.274,
+          "fx_rate_date": "2026-12-28",
+          "fx_source": "Foreign Exchange Resource GBP/USD daily reference rate",
+          "fx_source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP",
+          "fx_rate_direction": "USD_per_GBP",
+          "fx_conversion_formula": "GBP original_price × USD_per_GBP",
+          "listing_name": "MSI GeForce RTX 5080 Ventus 3X OC 16GB GDDR7 PCI-Express Graphics Card",
+          "sku": "GRA-MSI-04826",
+          "mpn": "GeForce RTX 5080 16G VENTUS 3X OC",
+          "seller": "Overclockers UK",
+          "region": "United Kingdom",
+          "country_code": "GB",
+          "source_name": "Overclockers UK product detail listing",
+          "source_url": "https://www.overclockers.co.uk/msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-pci-express-graphics-card/GRA-MSI-04826.html",
+          "product_url": "https://www.overclockers.co.uk/msi-geforce-rtx-5080-ventus-3x-oc-16gb-gddr7-pci-express-graphics-card/GRA-MSI-04826.html",
+          "condition": "New",
+          "evidence": "当前商品结果列示 £1,799.99、In Stock、Incl. VAT；MSI RTX 5080 Ventus 3X OC、16GB GDDR7、SKU GRA-MSI-04826。",
+          "tax_included": true,
+          "tax_status": "Incl. VAT；保留含税标价。",
+          "shipping_included": false,
+          "shipping_status": "未计运费；结账运费可能另计。"
         }
       ]
     },
@@ -3338,7 +3481,7 @@
           "source_name": "Newegg product detail + In Stock filtered category",
           "evidence": "GIGABYTE GV-N507TGAMING OC-16GD; $1,449.99; Sold by Newegg; shipped by Newegg; 16GB GDDR7; PCIe 5.0。",
           "original_price": 1449.99,
-          "fx_usd_rate_used": 1.0,
+          "fx_usd_rate_used": 1,
           "fx_rate_date": "2026-12-25",
           "fx_source": "USD base currency; no conversion required",
           "fx_source_url": null,
@@ -3408,6 +3551,46 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 1603.7173078652884,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "本轮最低有效报价；同一商品页同时核对型号、价格及有货状态。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "候选集合跨市场不完整，搜索界面未提供完整计数；未统计，不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          },
+          "original_price": 259590,
+          "fx_usd_rate_used": 161.86768,
+          "fx_rate_date": "2026-12-28",
+          "fx_source": "Twelve Data USD/JPY spot rate",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "JPY_per_USD",
+          "fx_conversion_formula": "JPY original_price ÷ JPY_per_USD",
+          "listing_name": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7",
+          "sku": "101475937",
+          "mpn": "PRIMERTX5070TIO16G",
+          "seller": "Sofmap",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Sofmap product detail page",
+          "source_url": "https://www.sofmap.com/product_detail.aspx?sku=101475937",
+          "product_url": "https://www.sofmap.com/product_detail.aspx?sku=101475937",
+          "condition": "全新（Sofmap 新品目录来源）",
+          "evidence": "商品详情页显示 ¥259,590（税込）、在庫限り、通常24時間以内に出荷；16GB GDDR7、PCIe 5.0；新品目录候选。",
+          "tax_included": true,
+          "tax_status": "税込；保留含税标价。",
+          "shipping_included": false,
+          "shipping_status": "页面显示通常商品免运费活动（地区限制）；比较价不含运费。"
         }
       ]
     },
@@ -3707,7 +3890,7 @@
           "source_name": "Newegg product detail + In Stock filtered category",
           "evidence": "ASRock Steel Legend RX9070XT SL 16G; $999.99; Sold by Newegg; shipped by Newegg; 16GB GDDR6; PCIe 5.0 x16。",
           "original_price": 999.99,
-          "fx_usd_rate_used": 1.0,
+          "fx_usd_rate_used": 1,
           "fx_rate_date": "2026-12-25",
           "fx_source": "USD base currency; no conversion required",
           "fx_source_url": null,
@@ -3734,7 +3917,7 @@
             "二手/翻新/配件/搭售": "Open Box、Used、Refurbished、配件、整机/搭售及会员限定候选排除。"
           },
           "status": "verified",
-          "price_usd": 1045.0,
+          "price_usd": 1045,
           "price_twd": null,
           "currency": "USD",
           "stock_status": "in_stock",
@@ -3750,7 +3933,7 @@
           "product_url": "https://www.newegg.com/asus-prime-rx9070xt-o16g-radeon-rx-9070-xt-16gb-graphics-card-triple-fans/p/N82E16814126746?Item=N82E16814126746",
           "source_name": "Newegg In Stock category + product page",
           "evidence": "New + In Stock filtered listing; $1,045.00; Sold by Newegg; 11 New offers from $1,045; 16GB GDDR6; PCIe 5.0 x16.",
-          "original_price": 1045.0,
+          "original_price": 1045,
           "fx_usd_rate_used": 1,
           "fx_rate_date": "2026-12-26",
           "fx_source": "USD base currency; no conversion required",
@@ -3777,6 +3960,46 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 1184.80726,
+          "price_twd": null,
+          "currency": "GBP",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "note": "本轮最低有效报价；同一商品页同时核对型号、价格及有货状态。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "候选集合跨市场不完整，搜索界面未提供完整计数；未统计，不推断为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          },
+          "original_price": 929.99,
+          "fx_usd_rate_used": 1.274,
+          "fx_rate_date": "2026-12-28",
+          "fx_source": "Foreign Exchange Resource GBP/USD daily reference rate",
+          "fx_source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP",
+          "fx_rate_direction": "USD_per_GBP",
+          "fx_conversion_formula": "GBP original_price × USD_per_GBP",
+          "listing_name": "XFX Swift Radeon RX 9070 XT Triple Fan Gaming Edition 16GB GDDR6",
+          "sku": "GRA-XFX-05454",
+          "mpn": "RX-97TSWF3B9",
+          "seller": "Overclockers UK",
+          "region": "United Kingdom",
+          "country_code": "GB",
+          "source_name": "Overclockers UK product detail listing",
+          "source_url": "https://www.overclockers.co.uk/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16gb-gddr6-pci-express-graphics-card/GRA-XFX-05454.html",
+          "product_url": "https://www.overclockers.co.uk/xfx-swift-radeon-rx-9070-xt-triple-fan-gaming-edition-16gb-gddr6-pci-express-graphics-card/GRA-XFX-05454.html",
+          "condition": "New",
+          "evidence": "商品页显示 £929.99、In Stock、Incl. VAT；XFX Swift RX 9070 XT 16GB GDDR6；SKU GRA-XFX-05454。",
+          "tax_included": true,
+          "tax_status": "Incl. VAT；保留含税标价。",
+          "shipping_included": false,
+          "shipping_status": "未计运费；结账运费可能另计。"
         }
       ]
     },
@@ -4069,6 +4292,24 @@
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
+          }
         }
       ]
     },
@@ -4355,6 +4596,24 @@
             "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
           }
         }
       ]
@@ -4647,6 +4906,24 @@
             "库存未确认": "仅有价格、购买入口或 Shop available=true 而没有明确商品级库存文字；不纳入有货最低价。",
             "规格不符": "整机/搭售、错误型号、容量/接口/产品形态不符或配件候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件候选排除；本轮未对所有候选逐一统计。"
+          }
+        },
+        {
+          "date": "2026-12-28",
+          "scraped_at": "2026-12-28 06:15:27 +0900",
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "note": "本轮检索未能建立该系列准确规格、全新状态、同一卖家商品售价及明确可接受库存状态同时成立的候选；缺失报价保持 null，不沿用历史价格。",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供可复核的逐系列候选总数；不将未计数解释为零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格、Add to Cart 或无法绑定当前商品报价的库存筛选结果，不作为有货报价。",
+            "规格不符": "容量/型号/接口/产品形态不符、整机或搭售候选排除。",
+            "二手/翻新/配件": "二手、翻新、拆机、配件及会员/企业限定候选排除。"
           }
         }
       ]
@@ -5160,6 +5437,59 @@
         "source_url": null
       },
       "collection_window": "2026-12-27 06:11:26 +0900–06:11:26 +0900"
+    },
+    {
+      "date": "2026-12-28",
+      "scraped_at": "2026-12-28 06:15:27 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan",
+        "United Kingdom"
+      ],
+      "tools_used": [
+        "GitHub repository plugin fetch_file",
+        "web search/open",
+        "Sofmap product/category pages",
+        "Overclockers UK product pages",
+        "Twelve Data FX",
+        "Foreign Exchange Resource FX"
+      ],
+      "tools_failed": [
+        "本轮未取得台湾商品页级同一商品价格与明确库存证据；Newegg 搜索结果部分仅显示筛选/购买入口，无法同时确认新品状态，未计入有效报价。"
+      ],
+      "results_summary": "4 个系列获得符合规格、新品和明确库存证据的有效报价：Ryzen 7 9800X3D、RTX 5070 Ti、RTX 5080、RX 9070 XT；其余 10 个系列当日记为 null。",
+      "coverage_limitations": "美国 Newegg 的 GPU/CPU 搜索返回商品和价格，但部分结果缺少与商品对应的新品/商品级库存明文，故未纳入；日本 Sofmap 可核验 RTX 5070 Ti，部分 SSD/内存页面缺货或规格/库存条件不符；英国 Overclockers UK 核验 9800X3D、RTX 5080、RX 9070 XT；台湾以定向搜索及台湾银行汇率页为主，未建立商品级有效报价。非穷尽搜索。",
+      "verified_new_observation_count": 4,
+      "verified_series_count": 4,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "cpu-ryzen-9-9950x",
+        "cpu-ryzen-9-9950x3d2",
+        "cpu-core-ultra-7-270k-plus",
+        "gpu-rtx-5090",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "逐系列候选数量未统计：搜索/零售商接口未提供完整可复核候选总数；不填 0。",
+      "exchange_rates": {
+        "JPY_per_USD": 161.86768,
+        "JPY_rate_date": "2026-12-28",
+        "JPY_source": "Twelve Data",
+        "JPY_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+        "USD_per_GBP": 1.274,
+        "GBP_rate_date": "2026-12-28",
+        "GBP_source": "Foreign Exchange Resource",
+        "GBP_source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP",
+        "USD_per_USD": 1,
+        "USD_rate_date": "2026-12-28",
+        "USD_source": "Base currency; no conversion required",
+        "USD_source_url": null
+      },
+      "collection_window": "2026-12-28 06:15:27 +0900–2026-12-28 06:15:27 +0900"
     }
   ]
 }
