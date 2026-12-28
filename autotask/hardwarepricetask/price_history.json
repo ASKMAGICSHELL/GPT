@@ -6677,13 +6677,16 @@
       "markets_attempted": [
         "United States",
         "Japan",
-        "Taiwan"
+        "Taiwan",
+        "United Kingdom"
       ],
       "tools_used": [
         "GitHub plugin get_repo/fetch_file/fetch branch HEAD",
         "Web search/open/find",
         "Micro Center retailer search listings",
-        "Termux git fetch/pull and Python build"
+        "Termux git fetch/pull and Python build",
+        "Overclockers UK product-detail/category search",
+        "GBP/USD daily reference-rate lookup"
       ],
       "tools_failed": [
         "Japan Ark results were crawled days to weeks earlier and could not be revalidated as current 2026-12-29 product offers; excluded from today’s prices.",
@@ -6691,7 +6694,7 @@
         "Micro Center listing evidence is store-specific; RTX 5070 Ti result was last crawled two days earlier and is labeled 有货｜未独立核实."
       ],
       "results_summary": "记录7/14个系列的当日最低有货报价：4个CPU、3个GPU；3个内存、3个SSD和RTX 5090保持null，不沿用旧价格。",
-      "coverage_limitations": "实际检索美国Micro Center、日本Ark/Sofmap、台湾PChome/CoolPC。美国结果以零售商SKU列表页为主，非所有SKU均打开独立商品详情页；日本结果缺少当日可复核的价格/库存组合；台湾结果以整机/搭售为主。非穷尽搜索。",
+      "coverage_limitations": "实际检索美国Micro Center、日本Ark/Sofmap、台湾PChome/CoolPC。美国结果以零售商SKU列表页为主，非所有SKU均打开独立商品详情页；日本结果缺少当日可复核的价格/库存组合；台湾结果以整机/搭售为主。非穷尽搜索。 英国Overclockers UK也已检索：当前可打开的9800X3D详情页显示£349.99/In Stock，按2026-12-28 ECB GBP/USD 1.27810约为$447.32，高于美国$379.99；英国部分GPU/CPU目录结果抓取日期较旧，不作为当日有效报价。",
       "verified_new_observation_count": 7,
       "verified_series_count": 7,
       "independently_verified_in_stock_count": 6,
@@ -6705,12 +6708,16 @@
         "ssd-nvme-m2-4tb",
         "gpu-rtx-5090"
       ],
-      "candidate_funnel_note": "逐系列候选数量未统计；搜索接口未提供完整且可复核的候选集合，未计数不等于0。",
+      "candidate_funnel_note": "逐系列候选数量未统计；搜索接口未提供完整且可复核的候选集合，未计数不等于0。 英国候选的汇率比较仅作排除参考；未将旧抓取目录价格写入当日观测。",
       "exchange_rates": {
         "USD_per_USD": 1,
         "USD_rate_date": "2026-12-29",
         "USD_source": "USD base currency; no conversion required",
-        "USD_source_url": null
+        "USD_source_url": null,
+        "USD_per_GBP": 1.2781,
+        "GBP_rate_date": "2026-12-28",
+        "GBP_source": "European Central Bank reference rate (via Rateway)",
+        "GBP_source_url": "https://rateway.dev/rates/gbp-usd"
       },
       "collection_window": "2026-12-29 06:20–06:42 +0900"
     }
