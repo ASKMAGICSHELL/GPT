@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-29",
-  "market": "United States, Japan, Taiwan, United Kingdom; current source coverage is non-exhaustive",
+  "generated_date": "2026-12-31",
+  "market": "United States (Micro Center current SKU-specific listings); Japan and Taiwan searched but no lower eligible same-item offer with current stock evidence established; non-exhaustive",
   "window": {
-    "start": "2026-12-22",
-    "end": "2026-12-28",
+    "start": "2026-12-25",
+    "end": "2026-12-31",
     "calendar_days": 7,
-    "snapshot_count": 2,
+    "snapshot_count": 10,
     "series_count": 14,
-    "observation_count": 88
+    "observation_count": 270
   },
   "base_currency": "USD",
   "source_currency": "Multiple",
@@ -33,7 +33,13 @@
       "source": "Foreign Exchange Resource USD/JPY daily reference rate",
       "source_url": "https://www.foreignexchangeresource.com/archive.php"
     },
-    "FX_timestamp": "2026-12-28 06:43:25 +0900"
+    "FX_timestamp": "2026-12-28 06:43:25 +0900",
+    "USD_per_USD": {
+      "rate": 1,
+      "rate_date": "2026-12-31",
+      "source": "USD base currency; no conversion required",
+      "source_url": null
+    }
   },
   "snapshots": [
     {
@@ -172,6 +178,11 @@
       "name": "Foreign Exchange Resource USD/JPY daily rates",
       "url": "https://www.foreignexchangeresource.com/archive.php",
       "description": "2026-12-28 daily USD/JPY reference rate: 161.90 JPY per USD."
+    },
+    {
+      "name": "Micro Center current SKU-specific retailer listings (2026-12-31)",
+      "url": "https://www.microcenter.com/",
+      "description": "US standalone product listings with exact SKU, current item price and same-listing stock or pickup availability text."
     }
   ],
   "methodology": [
@@ -539,6 +550,25 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立当前 16GB 单条桌面 DDR5 DIMM 的同一商品价格与明确库存证据；套条不替代独立单条主报价。"
         }
       ]
     },
@@ -890,6 +920,25 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立当前 32GB 单条桌面 DDR5 DIMM 的同一商品价格与明确库存证据；套条不替代独立单条主报价。"
         }
       ]
     },
@@ -1219,6 +1268,25 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未找到 64GB 单模块桌面 DDR5 DIMM 的合格报价；2×32GB 套条不符合单模块 64GB 定义。"
         }
       ]
     },
@@ -1698,6 +1766,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 399.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 399.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "AMD Ryzen 7 9800X3D Granite Ridge AM5 4.70GHz 8-Core Boxed Processor - Heatsink Not Included",
+          "sku": "774919",
+          "mpn": "774919",
+          "seller": "Micro Center",
+          "region": "Yonkers, New York, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+MSI+OR+Acer+OR+Roku+OR+Microsoft&storeid=105",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+MSI+OR+Acer+OR+Roku+OR+Microsoft&storeid=105",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 774919 的零售商列表显示 25+ IN STOCK at Yonkers Store，Our price $399.99；盒装独立 CPU。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -2203,6 +2313,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 469.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 469.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "AMD Ryzen 9 9950X Granite Ridge AM5 4.30GHz 16-Core Boxed Processor - Heatsink Not Included",
+          "sku": "721191",
+          "mpn": "721191",
+          "seller": "Micro Center",
+          "region": "Santa Clara, California, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+TRYX+OR+MSI+OR+HyperX&storeid=195",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+TRYX+OR+MSI+OR+HyperX&storeid=195",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 721191 的零售商列表显示 1 IN STOCK at Santa Clara Store，Our price $469.99；盒装独立 CPU。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -2708,6 +2860,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 849.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 849.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition Granite Ridge AM5 4.30GHz 16-Core Boxed Processor - Heatsink Not Included",
+          "sku": "017368",
+          "mpn": "017368",
+          "seller": "Micro Center",
+          "region": "Santa Clara, California, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+ASRock+OR+IOCrest+OR+Ubiquiti&storeid=195",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+ASRock+OR+IOCrest+OR+Ubiquiti&storeid=195",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 017368 的零售商列表显示 15 IN STOCK at Santa Clara Store，Our price $849.99；盒装独立 CPU。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -3182,6 +3376,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 269.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "available",
+          "stock_label": "有货｜未独立核实",
+          "stock_verification_status": "listing_level_unverified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 269.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Intel Core Ultra 7 270K Plus Arrow Lake 3.7GHz 24-Core LGA 1851 Boxed Processor - Heatsink Not Included",
+          "sku": "994327",
+          "mpn": "994327",
+          "seller": "Micro Center",
+          "region": "United States; pickup store not resolved",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+Micro+Center+OR+Intel+OR+Aluratek&myStore=false&sortby=match",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+Micro+Center+OR+Intel+OR+Aluratek&myStore=false&sortby=match",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 994327 的列表显示 $269.99 和 “Available for In-Store Pickup Only”；未显示具体门店库存数量，故标记未独立核实。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "页面显示可供店内取货，但未独立核实具体门店库存；不标记为已核实。"
         }
       ]
     },
@@ -3538,6 +3774,48 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 6899.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 6899.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Gigabyte NVIDIA GeForce RTX 5090 Gaming OC Triple Fan 32GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "805390",
+          "mpn": "805390",
+          "seller": "Micro Center",
+          "region": "Rockville, Maryland, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518&rpp=96&st-page=1&storeID=085",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518&rpp=96&st-page=1&storeID=085",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 805390 的零售商列表显示 1 IN STOCK at Rockville Store，Our price $6,899.99；32GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -3990,6 +4268,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1879.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 1879.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Gigabyte NVIDIA GeForce RTX 5080 WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "805440",
+          "mpn": "805440",
+          "seller": "Micro Center",
+          "region": "North Jersey, New Jersey, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 805440 的零售商列表显示 20 IN STOCK at North Jersey Store，Our price $1,879.99；16GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -4447,6 +4767,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1429.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 1429.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "ASUS NVIDIA GeForce RTX 5070 Ti PRIME Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "800102",
+          "mpn": "800102",
+          "seller": "Micro Center",
+          "region": "North Jersey, New Jersey, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 800102 的零售商列表显示 25+ IN STOCK at North Jersey Store，Our price $1,429.99；16GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -4937,6 +5299,48 @@
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "页面标注In Store Only；未计运费，按店内购买/自取。"
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 969.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 969.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Gigabyte AMD Radeon RX 9070 XT Gaming Overclocked Triple Fan 16GB GDDR6 PCIe 5.0 Graphics Card",
+          "sku": "799841",
+          "mpn": "799841",
+          "seller": "Micro Center",
+          "region": "North Jersey, New Jersey, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 799841 的零售商列表显示 25+ IN STOCK at North Jersey Store，Our price $969.99；16GB GDDR6 独立显卡。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -5328,6 +5732,25 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "本轮出现的 1TB SSD 候选包含 SATA 2.5-inch 产品，接口不符；未建立 1TB PCIe NVMe M.2 同一商品的明确库存证据。"
         }
       ]
     },
@@ -5714,6 +6137,48 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 409.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 409.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2026-12-31",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Samsung 990 PRO 2TB V NAND PCIe Gen 4 x4 NVMe M.2 Internal SSD",
+          "sku": "516120",
+          "mpn": "516120",
+          "seller": "Micro Center",
+          "region": "Santa Clara, California, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=Micro+Center+Deals%3ATop+Deals%2Ccategory%3AComputer+Parts%7C94%2CSubcategory%3AInternal&storeid=195",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=Micro+Center+Deals%3ATop+Deals%2Ccategory%3AComputer+Parts%7C94%2CSubcategory%3AInternal&storeid=195",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 516120 的零售商列表显示 25+ IN STOCK at Santa Clara Store，Our price $409.99；独立 PCIe Gen4 NVMe M.2 SSD。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -6105,6 +6570,25 @@
             "规格不符": "容量、接口、产品形态、型号不符，或整机/搭售候选排除。",
             "二手/翻新/配件": "二手、翻新、拆机、配件及企业/会员限定候选排除；未对所有候选逐一统计。"
           }
+        },
+        {
+          "date": "2026-12-31",
+          "scraped_at": "2026-12-31 06:11:24 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅有价格或购买入口、没有同一卖家同一商品明确库存文字的候选不纳入。",
+            "规格不符": "容量、型号、接口、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立当前 4TB PCIe NVMe M.2 独立商品的同一卖家价格与明确库存证据。"
         }
       ]
     }
@@ -6138,7 +6622,8 @@
       "date": "2026-12-27",
       "note": "当日 14 项均为 null：没有可同时核实规格、新品身份、商品价格与明确商品级有货状态的候选；候选数未统计。"
     },
-    "历史观测中缺少当前库存核实标签的记录已添加 legacy_unverified 标记；保留原始价格、币种、库存状态和历史日期，不将旧记录升级为已核实。"
+    "历史观测中缺少当前库存核实标签的记录已添加 legacy_unverified 标记；保留原始价格、币种、库存状态和历史日期，不将旧记录升级为已核实。",
+    "2026-12-31 refresh: current US Micro Center listings yielded nine qualifying in-stock/available offers: one 2TB NVMe SSD, four CPUs, and four GPUs. Core Ultra 7 270K Plus is labeled 有货｜未独立核实 because the listing says Available for In-Store Pickup Only but does not expose a specific store stock count. No qualifying DDR5 single-DIMM, 1TB SSD, or 4TB SSD offer was established. Japan and Taiwan were searched; current exact standalone same-item stock evidence was not established there. Candidate totals are 未统计, not zero."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -6720,6 +7205,46 @@
         "GBP_source_url": "https://rateway.dev/rates/gbp-usd"
       },
       "collection_window": "2026-12-29 06:20–06:42 +0900"
+    },
+    {
+      "date": "2026-12-31",
+      "scraped_at": "2026-12-31 06:11:24 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub plugin get_repo/fetch_file (master)",
+        "Termux git fetch (remote master verification)",
+        "Web search/open/find",
+        "Micro Center current SKU-specific retailer listings"
+      ],
+      "tools_failed": [
+        "Japan results surfaced PC bundles rather than eligible standalone exact-SKU offers; Taiwan search did not establish current same-item price and stock evidence.",
+        "Memory and SSD 1TB/4TB candidate totals were not reliably exposed; no qualifying offers were recorded for those series."
+      ],
+      "results_summary": "Nine of fourteen series have a qualifying current US offer: SSD 2TB, all four CPUs, and all four GPUs. Three DDR5 single-DIMM capacities plus SSD 1TB and 4TB remain null. No prior price was copied into today's observation.",
+      "coverage_limitations": "US Micro Center current SKU-specific retailer listings; Japan PC-seven results were system bundles and excluded; Taiwan search did not establish eligible current standalone offers. Search is not exhaustive. Prices are item-only; local tax and shipping excluded.",
+      "verified_new_observation_count": 9,
+      "verified_series_count": 9,
+      "independently_verified_in_stock_count": 8,
+      "listing_level_or_stock_limited_in_stock_count": 1,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "Per-series candidate totals were not consistently exposed; recorded as 未统计, not zero.",
+      "exchange_rates": {
+        "USD_per_USD": 1,
+        "rate_date": "2026-12-31",
+        "source": "All selected offers are USD; no FX conversion required.",
+        "source_url": null
+      },
+      "collection_window": "2026-12-31 06:11:24 +0900"
     }
   ]
 }
