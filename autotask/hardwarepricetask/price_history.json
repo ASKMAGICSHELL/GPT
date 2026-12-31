@@ -2,7 +2,7 @@
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
   "generated_date": "2027-01-01",
-  "market": "United States (Micro Center Tustin current SKU-specific listings for two confirmed offers); Japan and Taiwan searched without qualifying same-item current-stock evidence; non-exhaustive.",
+  "market": "United States (Micro Center Tustin) and United Kingdom (Overclockers UK current CPU listings); Japan and Taiwan searched but no lower qualifying same-item offer with explicit current stock established; non-exhaustive.",
   "window": {
     "start": "2026-12-26",
     "end": "2027-01-01",
@@ -22,10 +22,10 @@
   },
   "fx_rates_used": {
     "USD_per_GBP": {
-      "rate": 1.274,
-      "rate_date": "2026-12-28",
-      "source": "Foreign Exchange Resource GBP/USD daily reference rate",
-      "source_url": "https://www.foreignexchangeresource.com/forex_rates.php?c=GBP"
+      "rate": 1.2701,
+      "rate_date": "2027-01-01",
+      "source": "Wise GBP/USD historical mid-market rate",
+      "source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027"
     },
     "JPY_per_USD": {
       "rate": 161.9,
@@ -33,7 +33,7 @@
       "source": "Foreign Exchange Resource USD/JPY daily reference rate",
       "source_url": "https://www.foreignexchangeresource.com/archive.php"
     },
-    "FX_timestamp": "2026-12-28 06:43:25 +0900",
+    "FX_timestamp": "2027-01-01 06:53:10 +0900",
     "USD_per_USD": {
       "rate": 1,
       "rate_date": "2026-12-31",
@@ -189,6 +189,11 @@
       "name": "Micro Center current SKU-specific retailer listings (2026-12-31)",
       "url": "https://www.microcenter.com/",
       "description": "US standalone product listings with exact SKU, current item price and same-listing stock or pickup availability text."
+    },
+    {
+      "name": "Wise GBP/USD 2027-01-01",
+      "url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027",
+      "description": "2027-01-01 GBP/USD mid-market reference used for current Overclockers UK CPU listing prices."
     }
   ],
   "methodology": [
@@ -1912,7 +1917,26 @@
           "tax_status": "页面未标明含税；当地销售税以结账为准。",
           "shipping_included": false,
           "shipping_status": "In Store Only / Pickup；未计运费。",
-          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与明确 IN STOCK 数量/状态。"
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与明确 IN STOCK 数量/状态。",
+          "unqualified_candidates": [
+            {
+              "listing_name": "AMD Ryzen 7 9800X3D Eight Core 5.20GHz (Socket AM5) Processor - Retail",
+              "sku": "PRO-AMD-03517",
+              "seller": "Overclockers UK",
+              "region": "United Kingdom",
+              "original_price": 359.99,
+              "currency": "GBP",
+              "fx_usd_rate_used": 1.2701,
+              "fx_rate_date": "2027-01-01",
+              "fx_source": "Wise GBP/USD historical mid-market rate for 2027-01-01",
+              "fx_source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027",
+              "price_usd_equivalent": 457.22,
+              "product_url": "https://www.overclockers.co.uk/pc-components/processors/amd-processors",
+              "stock_text": "In Stock",
+              "stock_label": "有货｜已核实",
+              "exclusion_reason": "换算后约 USD 457.22，高于本轮美国 Micro Center 同规格 SKU 774919 的 USD 399.99；保留为未入选候选。"
+            }
+          ]
         }
       ]
     },
@@ -2462,23 +2486,46 @@
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         },
         {
-          "date": "2027-01-01",
-          "scraped_at": "2027-01-01 06:53:10 +0900",
           "candidate_count": "未统计",
-          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "candidate_count_reason": "本轮零售商/搜索接口未提供完整可复核的逐系列候选总数；未计数不等于零。",
           "excluded_candidate_reasons": {
-            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "库存未确认": "仅有价格/购买入口而无明确库存文字的候选不纳入。",
             "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
             "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
           },
-          "status": "not_confirmed_in_stock",
-          "price_usd": null,
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 571.53,
           "price_twd": null,
-          "currency": null,
-          "stock_status": "not_verified",
-          "stock_label": "未发现合格有货报价",
-          "stock_verification_status": "not_verified",
-          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+          "currency": "GBP",
+          "original_price": 449.99,
+          "fx_usd_rate_used": 1.2701,
+          "fx_rate_date": "2027-01-01",
+          "fx_source": "Wise GBP/USD historical mid-market rate for 2027-01-01",
+          "fx_source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027",
+          "fx_rate_direction": "USD_per_GBP",
+          "fx_conversion_formula": "GBP 449.99 × 1.2701 = USD 571.53",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；GBP 原价含英国 VAT，USD 按当日 GBP/USD 中间价换算。",
+          "listing_name": "AMD Ryzen 9 9950X Sixteen Core 5.70GHz (Socket AM5) Processor - Retail",
+          "sku": "PRO-AMD-02674",
+          "mpn": "100-100001277WOF",
+          "seller": "Overclockers UK",
+          "region": "United Kingdom",
+          "country_code": "GB",
+          "source_name": "Overclockers UK current CPU listing",
+          "source_url": "https://www.overclockers.co.uk/pc-components/processors/amd-processors",
+          "product_url": "https://www.overclockers.co.uk/pc-components/processors/amd-processors",
+          "condition": "New retail product; Retail packaging; no used/refurbished label",
+          "evidence": "Overclockers UK 当前 CPU 列表显示 SKU PRO-AMD-02674、£449.99、Incl. VAT、In Stock；16 核 32 线程 Retail CPU。",
+          "tax_included": true,
+          "tax_status": "Incl. VAT（页面标价含 VAT）",
+          "shipping_included": false,
+          "shipping_status": "运费未计入；页面未在当前列表摘录中明确显示运费金额。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格及 In Stock。"
         }
       ]
     },
@@ -3028,23 +3075,46 @@
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
         },
         {
-          "date": "2027-01-01",
-          "scraped_at": "2027-01-01 06:53:10 +0900",
           "candidate_count": "未统计",
-          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "candidate_count_reason": "本轮零售商/搜索接口未提供完整可复核的逐系列候选总数；未计数不等于零。",
           "excluded_candidate_reasons": {
-            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "库存未确认": "仅有价格/购买入口而无明确库存文字的候选不纳入。",
             "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
             "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
           },
-          "status": "not_confirmed_in_stock",
-          "price_usd": null,
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "status": "verified_in_stock",
+          "price_usd": 887.79,
           "price_twd": null,
-          "currency": null,
-          "stock_status": "not_verified",
-          "stock_label": "未发现合格有货报价",
-          "stock_verification_status": "not_verified",
-          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+          "currency": "GBP",
+          "original_price": 698.99,
+          "fx_usd_rate_used": 1.2701,
+          "fx_rate_date": "2027-01-01",
+          "fx_source": "Wise GBP/USD historical mid-market rate for 2027-01-01",
+          "fx_source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027",
+          "fx_rate_direction": "USD_per_GBP",
+          "fx_conversion_formula": "GBP 698.99 × 1.2701 = USD 887.79",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；GBP 原价含英国 VAT，USD 按当日 GBP/USD 中间价换算。",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition Sixteen Core 5.60GHz (Socket AM5) Processor - Retail",
+          "sku": "PRO-AMD-07793",
+          "mpn": "100-100001978WOF",
+          "seller": "Overclockers UK",
+          "region": "United Kingdom",
+          "country_code": "GB",
+          "source_name": "Overclockers UK current CPU listing",
+          "source_url": "https://www.overclockers.co.uk/pc-components/processors/amd-processors",
+          "product_url": "https://www.overclockers.co.uk/pc-components/processors/amd-processors",
+          "condition": "New retail product; Retail packaging; no used/refurbished label",
+          "evidence": "Overclockers UK 当前 CPU 列表显示 SKU PRO-AMD-07793、£698.99、Incl. VAT、In Stock；16 核 32 线程、192MB L3、Retail CPU。",
+          "tax_included": true,
+          "tax_status": "Incl. VAT（页面标价含 VAT）",
+          "shipping_included": false,
+          "shipping_status": "运费未计入；页面未在当前列表摘录中明确显示运费金额。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格及 In Stock。"
         }
       ]
     },
@@ -6956,7 +7026,7 @@
     },
     "历史观测中缺少当前库存核实标签的记录已添加 legacy_unverified 标记；保留原始价格、币种、库存状态和历史日期，不将旧记录升级为已核实。",
     "2026-12-31 refresh: current US Micro Center listings yielded nine qualifying in-stock/available offers: one 2TB NVMe SSD, four CPUs, and four GPUs. Core Ultra 7 270K Plus is labeled 有货｜未独立核实 because the listing says Available for In-Store Pickup Only but does not expose a specific store stock count. No qualifying DDR5 single-DIMM, 1TB SSD, or 4TB SSD offer was established. Japan and Taiwan were searched; current exact standalone same-item stock evidence was not established there. Candidate totals are 未统计, not zero.",
-    "2027-01-01: two current same-SKU Micro Center Tustin listings explicitly showed IN STOCK and price (Ryzen 7 9800X3D $399.99; RTX 5090 $6,899.99). RTX 5080 listing showed only Available for In-Store Pickup Only and remains null. Other series remain null because no same-item explicit in-stock evidence was established. Candidate counts not statistically exposed."
+    "2027-01-01: four qualifying current in-stock quotes: US Micro Center Ryzen 7 9800X3D and RTX 5090; UK Overclockers Ryzen 9 9950X and 9950X3D2. UK 9800X3D is retained as a higher-price candidate and excluded after USD conversion. RTX 5080 remains null because only Available for In-Store Pickup Only was shown."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -7584,31 +7654,32 @@
       "scraped_at": "2027-01-01 06:53:10 +0900",
       "markets_attempted": [
         "United States",
+        "United Kingdom",
         "Japan",
         "Taiwan"
       ],
       "tools_used": [
-        "GitHub plugin fetch_file/get_repo",
+        "GitHub plugin get_repo/fetch_file",
         "Web search/open/find",
         "Micro Center current SKU-specific retailer listings",
-        "Termux git fetch/ff-only sync and local Python build"
+        "Overclockers UK current CPU listing",
+        "Wise GBP/USD historical rate",
+        "Termux local Python build and git sync"
       ],
       "tools_failed": [
-        "Japan and Taiwan search results did not establish exact standalone offers with same-item explicit current-stock evidence.",
-        "AppBlock browser runtime was not available for executing the embedded HTML; only builder round-trip validation can be confirmed."
+        "Japan and Taiwan searches did not establish exact standalone current-stock offers with same-item price and explicit inventory evidence.",
+        "AppBlock browser runtime was not available for direct execution/observation; builder round-trip validation is available."
       ],
-      "results_summary": "Two of fourteen series have qualifying current in-stock offers: Ryzen 7 9800X3D and RTX 5090. Remaining twelve have null price_usd; RTX 5080 candidate is explicitly tagged 可购买｜库存未确认 and excluded.",
-      "coverage_limitations": "US Micro Center Tustin current listing; Japan and Taiwan targeted web/product searches; other retailer/market coverage incomplete. Search is non-exhaustive. No non-USD selected offer.",
-      "verified_new_observation_count": 2,
-      "verified_series_count": 2,
-      "independently_verified_in_stock_count": 2,
+      "results_summary": "Four of fourteen series have qualifying current in-stock offers: Ryzen 7 9800X3D, Ryzen 9 9950X, Ryzen 9 9950X3D2 Dual Edition, and RTX 5090. RTX 5080 candidate remains excluded because stock was not confirmed.",
+      "coverage_limitations": "US Micro Center Tustin and UK Overclockers UK; Japan and Taiwan targeted search/product listings; other market coverage incomplete. Non-exhaustive. UK CPU prices include VAT; shipping excluded.",
+      "verified_new_observation_count": 4,
+      "verified_series_count": 4,
+      "independently_verified_in_stock_count": 4,
       "listing_level_or_stock_limited_in_stock_count": 0,
       "missing_series_ids": [
         "memory-ddr5-16gb-single",
         "memory-ddr5-32gb-single",
         "memory-ddr5-64gb-single",
-        "cpu-ryzen-9-9950x",
-        "cpu-ryzen-9-9950x3d2",
         "cpu-core-ultra-7-270k-plus",
         "gpu-rtx-5080",
         "gpu-rtx-5070-ti",
@@ -7620,9 +7691,10 @@
       "candidate_funnel_note": "Per-series candidate totals not reliably exposed; recorded as 未统计, not zero.",
       "exchange_rates": {
         "USD_per_USD": 1,
-        "rate_date": "2027-01-01",
-        "source": "USD base currency; no conversion required for selected offers.",
-        "source_url": null
+        "USD_per_GBP": 1.2701,
+        "GBP_rate_date": "2027-01-01",
+        "GBP_source": "Wise GBP/USD historical mid-market rate",
+        "GBP_source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027"
       },
       "collection_window": "2027-01-01 06:53:10 +0900"
     }
