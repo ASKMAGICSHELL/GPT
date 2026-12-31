@@ -997,7 +997,8 @@
       "chart_color": "#E69F00",
       "price_basis": "lowest verifiably purchasable in-stock new single-module price in local market",
       "observations": [
-        {          "date": "2026-12-11",
+        {
+          "date": "2026-12-11",
           "scraped_at": "2026-12-11 07:59:14",
           "status": "not_confirmed_in_stock",
           "price_twd": null,
@@ -1996,7 +1997,8 @@
           "stock_verification_note": "???????????????????????????????????"
         },
         {
-          "date": "2026-12-15",          "scraped_at": "2026-12-15 11:29:18",
+          "date": "2026-12-15",
+          "scraped_at": "2026-12-15 11:29:18",
           "status": "not_confirmed_in_stock",
           "price_twd": null,
           "price_usd": null,
@@ -2995,7 +2997,8 @@
           },
           "status": "verified_in_stock",
           "price_usd": 849.99,
-          "price_twd": null,          "currency": "USD",
+          "price_twd": null,
+          "currency": "USD",
           "stock_status": "in_stock",
           "stock_label": "有货｜已核实",
           "stock_verification_status": "retailer_listing_verified",
@@ -3994,7 +3997,8 @@
           "stock_label": "有货｜已核实",
           "stock_verification_status": "retailer_listing_verified",
           "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
-          "original_price": 6899.99,          "fx_usd_rate_used": 1,
+          "original_price": 6899.99,
+          "fx_usd_rate_used": 1,
           "fx_rate_date": "2027-01-01",
           "fx_source": "USD base currency; no conversion required",
           "fx_source_url": null,
@@ -4993,7 +4997,8 @@
           "country_code": "US",
           "source_name": "Micro Center current retailer search listing (SKU-specific result)",
           "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",
-          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",          "condition": "New retail (retailer listing; no used/open-box condition)",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",
+          "condition": "New retail (retailer listing; no used/open-box condition)",
           "evidence": "同一SKU 844035 的零售商搜索列表显示4 IN STOCK at Duluth Store，Our price $1,549.99；16GB GDDR7、独立显卡；搜索结果最近抓取为2日前，未在本轮打开商品详情页。",
           "tax_included": false,
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
@@ -5992,7 +5997,8 @@
           "price_twd": null,
           "currency": null,
           "stock_status": "not_verified",
-          "stock_label": "未发现合格有货报价",          "stock_verification_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
           "note": "本轮日本Ark SSD列表结果非当日可复核报价；美国/台湾结果未建立同一SKU的当日商品价与明确库存证据。",
           "candidate_count": "未统计",
           "candidate_count_reason": "Web搜索与零售商搜索接口未提供可复核的逐系列完整候选总数；不推断为零。",
@@ -6991,7 +6997,8 @@
       }
     },
     {
-      "date": "2026-12-17",      "scraped_at": "2026-12-17 11:16:58",
+      "date": "2026-12-17",
+      "scraped_at": "2026-12-17 11:16:58",
       "markets_attempted": [
         "United States",
         "Japan",
