@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2026-12-31",
-  "market": "United States (Micro Center current SKU-specific listings); Japan and Taiwan searched but no lower eligible same-item offer with current stock evidence established; non-exhaustive",
+  "generated_date": "2027-01-01",
+  "market": "United States (Micro Center Tustin current SKU-specific listings for two confirmed offers); Japan and Taiwan searched without qualifying same-item current-stock evidence; non-exhaustive.",
   "window": {
-    "start": "2026-12-25",
-    "end": "2026-12-31",
+    "start": "2026-12-26",
+    "end": "2027-01-01",
     "calendar_days": 7,
-    "snapshot_count": 10,
+    "snapshot_count": 11,
     "series_count": 14,
-    "observation_count": 270
+    "observation_count": 284
   },
   "base_currency": "USD",
   "source_currency": "Multiple",
@@ -99,6 +99,12 @@
     {
       "date": "2026-12-29",
       "scraped_at": "2026-12-29 06:42:25 +0900",
+      "file": null,
+      "url": null
+    },
+    {
+      "date": "2027-01-01",
+      "scraped_at": "2027-01-01 06:53:10 +0900",
       "file": null,
       "url": null
     }
@@ -569,6 +575,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立当前 16GB 单条桌面 DDR5 DIMM 的同一商品价格与明确库存证据；套条不替代独立单条主报价。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -939,6 +964,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立当前 32GB 单条桌面 DDR5 DIMM 的同一商品价格与明确库存证据；套条不替代独立单条主报价。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -953,8 +997,7 @@
       "chart_color": "#E69F00",
       "price_basis": "lowest verifiably purchasable in-stock new single-module price in local market",
       "observations": [
-        {
-          "date": "2026-12-11",
+        {          "date": "2026-12-11",
           "scraped_at": "2026-12-11 07:59:14",
           "status": "not_confirmed_in_stock",
           "price_twd": null,
@@ -1287,6 +1330,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未找到 64GB 单模块桌面 DDR5 DIMM 的合格报价；2×32GB 套条不符合单模块 64GB 定义。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -1808,6 +1870,48 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 399.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 399.99,
+          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2027-01-01",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "AMD Ryzen 7 9800X3D Granite Ridge AM5 4.70GHz 8-Core Boxed Processor - Heatsink Not Included",
+          "sku": "774919",
+          "mpn": "774919",
+          "seller": "Micro Center",
+          "region": "Tustin, California, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=Category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+Quest+Technology+OR+Gigabyte+OR+Zotac+OR+NVIDIA&storeid=101",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=Category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+Quest+Technology+OR+Gigabyte+OR+Zotac+OR+NVIDIA&storeid=101",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 774919 的 Micro Center Tustin 零售商列表显示 “25+ IN STOCK at Tustin Store” 及 “Our price $399.99”；盒装独立 CPU。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "In Store Only / Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与明确 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -1892,8 +1996,7 @@
           "stock_verification_note": "???????????????????????????????????"
         },
         {
-          "date": "2026-12-15",
-          "scraped_at": "2026-12-15 11:29:18",
+          "date": "2026-12-15",          "scraped_at": "2026-12-15 11:29:18",
           "status": "not_confirmed_in_stock",
           "price_twd": null,
           "price_usd": null,
@@ -2355,6 +2458,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -2873,8 +2995,7 @@
           },
           "status": "verified_in_stock",
           "price_usd": 849.99,
-          "price_twd": null,
-          "currency": "USD",
+          "price_twd": null,          "currency": "USD",
           "stock_status": "in_stock",
           "stock_label": "有货｜已核实",
           "stock_verification_status": "retailer_listing_verified",
@@ -2902,6 +3023,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -3418,6 +3558,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "页面显示可供店内取货，但未独立核实具体门店库存；不标记为已核实。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -3816,6 +3975,47 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 6899.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价，不含运费或税费。",
+          "original_price": 6899.99,          "fx_usd_rate_used": 1,
+          "fx_rate_date": "2027-01-01",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD original_price × 1",
+          "listing_name": "Gigabyte NVIDIA GeForce RTX 5090 Gaming OC Triple Fan 32GB GDDR7 PCIe 5.0 Graphics Card",
+          "sku": "805390",
+          "mpn": "805390",
+          "seller": "Micro Center",
+          "region": "Tustin, California, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current SKU-specific retailer listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=Category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+Quest+Technology+OR+Gigabyte+OR+Zotac+OR+NVIDIA&storeid=101",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=Category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+Quest+Technology+OR+Gigabyte+OR+Zotac+OR+NVIDIA&storeid=101",
+          "condition": "New retail listing; no open-box/used condition shown",
+          "evidence": "同一 SKU 805390 的 Micro Center Tustin 零售商列表显示 “1 IN STOCK at Tustin Store” 及 “Our price $6,899.99”；32GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "页面未标明含税；当地销售税以结账为准。",
+          "shipping_included": false,
+          "shipping_status": "In Store Only / Pickup；未计运费。",
+          "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与明确 IN STOCK 数量/状态。"
         }
       ]
     },
@@ -4310,6 +4510,39 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "候选商品 SKU 805440 标价 $1,879.99，但页面仅显示 “Available for In-Store Pickup Only”，未显示明确有货状态；按规则 price_usd 保持 null，不纳入最低有货报价。",
+          "unqualified_candidates": [
+            {
+              "listing_name": "Gigabyte NVIDIA GeForce RTX 5080 WINDFORCE SFF Overclocked Triple Fan 16GB GDDR7 PCIe 5.0 Graphics Card",
+              "sku": "805440",
+              "seller": "Micro Center",
+              "region": "United States; pickup store not resolved",
+              "original_price": 1879.99,
+              "currency": "USD",
+              "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=Category%3AComputer+Parts%7C94%2Cbrand%3AAMD+OR+ASUS+OR+Apple+OR+Quest+Technology+OR+Sony+OR+WD+OR+Gigabyte&myStore=false&sortby=match",
+              "stock_text": "Available for In-Store Pickup Only",
+              "stock_label": "可购买｜库存未确认",
+              "exclusion_reason": "未明确显示有货，不能作为最低有货报价。"
+            }
+          ]
         }
       ]
     },
@@ -4760,8 +4993,7 @@
           "country_code": "US",
           "source_name": "Micro Center current retailer search listing (SKU-specific result)",
           "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",
-          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",
-          "condition": "New retail (retailer listing; no used/open-box condition)",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AComputer+Parts%7C94%2Cbrand%3ARazer+OR+Zotac+OR+PNY+OR+Raspberry+Pi+OR+Alienware&storeID=065",          "condition": "New retail (retailer listing; no used/open-box condition)",
           "evidence": "同一SKU 844035 的零售商搜索列表显示4 IN STOCK at Duluth Store，Our price $1,549.99；16GB GDDR7、独立显卡；搜索结果最近抓取为2日前，未在本轮打开商品详情页。",
           "tax_included": false,
           "tax_status": "页面标价未标明含税；当地销售税以结账为准。",
@@ -4809,6 +5041,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -5341,6 +5592,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -5722,8 +5992,7 @@
           "price_twd": null,
           "currency": null,
           "stock_status": "not_verified",
-          "stock_label": "未发现合格有货报价",
-          "stock_verification_status": "not_verified",
+          "stock_label": "未发现合格有货报价",          "stock_verification_status": "not_verified",
           "note": "本轮日本Ark SSD列表结果非当日可复核报价；美国/台湾结果未建立同一SKU的当日商品价与明确库存证据。",
           "candidate_count": "未统计",
           "candidate_count_reason": "Web搜索与零售商搜索接口未提供可复核的逐系列完整候选总数；不推断为零。",
@@ -5751,6 +6020,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "本轮出现的 1TB SSD 候选包含 SATA 2.5-inch 产品，接口不符；未建立 1TB PCIe NVMe M.2 同一商品的明确库存证据。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -6179,6 +6467,25 @@
           "shipping_included": false,
           "shipping_status": "页面标示 In Store Only 或 Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     },
@@ -6589,6 +6896,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立当前 4TB PCIe NVMe M.2 独立商品的同一卖家价格与明确库存证据。"
+        },
+        {
+          "date": "2027-01-01",
+          "scraped_at": "2027-01-01 06:53:10 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "本轮各搜索/零售商接口未提供可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "只显示价格、购买入口或 Available for In-Store Pickup Only，未明确显示当前有货；不进入最低有货报价。",
+            "规格不符": "容量、型号、接口或产品形态不符，或整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定及需购买其他商品的候选排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
         }
       ]
     }
@@ -6623,7 +6949,8 @@
       "note": "当日 14 项均为 null：没有可同时核实规格、新品身份、商品价格与明确商品级有货状态的候选；候选数未统计。"
     },
     "历史观测中缺少当前库存核实标签的记录已添加 legacy_unverified 标记；保留原始价格、币种、库存状态和历史日期，不将旧记录升级为已核实。",
-    "2026-12-31 refresh: current US Micro Center listings yielded nine qualifying in-stock/available offers: one 2TB NVMe SSD, four CPUs, and four GPUs. Core Ultra 7 270K Plus is labeled 有货｜未独立核实 because the listing says Available for In-Store Pickup Only but does not expose a specific store stock count. No qualifying DDR5 single-DIMM, 1TB SSD, or 4TB SSD offer was established. Japan and Taiwan were searched; current exact standalone same-item stock evidence was not established there. Candidate totals are 未统计, not zero."
+    "2026-12-31 refresh: current US Micro Center listings yielded nine qualifying in-stock/available offers: one 2TB NVMe SSD, four CPUs, and four GPUs. Core Ultra 7 270K Plus is labeled 有货｜未独立核实 because the listing says Available for In-Store Pickup Only but does not expose a specific store stock count. No qualifying DDR5 single-DIMM, 1TB SSD, or 4TB SSD offer was established. Japan and Taiwan were searched; current exact standalone same-item stock evidence was not established there. Candidate totals are 未统计, not zero.",
+    "2027-01-01: two current same-SKU Micro Center Tustin listings explicitly showed IN STOCK and price (Ryzen 7 9800X3D $399.99; RTX 5090 $6,899.99). RTX 5080 listing showed only Available for In-Store Pickup Only and remains null. Other series remain null because no same-item explicit in-stock evidence was established. Candidate counts not statistically exposed."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -6664,8 +6991,7 @@
       }
     },
     {
-      "date": "2026-12-17",
-      "scraped_at": "2026-12-17 11:16:58",
+      "date": "2026-12-17",      "scraped_at": "2026-12-17 11:16:58",
       "markets_attempted": [
         "United States",
         "Japan",
@@ -7245,6 +7571,53 @@
         "source_url": null
       },
       "collection_window": "2026-12-31 06:11:24 +0900"
+    },
+    {
+      "date": "2027-01-01",
+      "scraped_at": "2027-01-01 06:53:10 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub plugin fetch_file/get_repo",
+        "Web search/open/find",
+        "Micro Center current SKU-specific retailer listings",
+        "Termux git fetch/ff-only sync and local Python build"
+      ],
+      "tools_failed": [
+        "Japan and Taiwan search results did not establish exact standalone offers with same-item explicit current-stock evidence.",
+        "AppBlock browser runtime was not available for executing the embedded HTML; only builder round-trip validation can be confirmed."
+      ],
+      "results_summary": "Two of fourteen series have qualifying current in-stock offers: Ryzen 7 9800X3D and RTX 5090. Remaining twelve have null price_usd; RTX 5080 candidate is explicitly tagged 可购买｜库存未确认 and excluded.",
+      "coverage_limitations": "US Micro Center Tustin current listing; Japan and Taiwan targeted web/product searches; other retailer/market coverage incomplete. Search is non-exhaustive. No non-USD selected offer.",
+      "verified_new_observation_count": 2,
+      "verified_series_count": 2,
+      "independently_verified_in_stock_count": 2,
+      "listing_level_or_stock_limited_in_stock_count": 0,
+      "missing_series_ids": [
+        "memory-ddr5-16gb-single",
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "cpu-ryzen-9-9950x",
+        "cpu-ryzen-9-9950x3d2",
+        "cpu-core-ultra-7-270k-plus",
+        "gpu-rtx-5080",
+        "gpu-rtx-5070-ti",
+        "gpu-rx-9070-xt",
+        "ssd-nvme-m2-1tb",
+        "ssd-nvme-m2-2tb",
+        "ssd-nvme-m2-4tb"
+      ],
+      "candidate_funnel_note": "Per-series candidate totals not reliably exposed; recorded as 未统计, not zero.",
+      "exchange_rates": {
+        "USD_per_USD": 1,
+        "rate_date": "2027-01-01",
+        "source": "USD base currency; no conversion required for selected offers.",
+        "source_url": null
+      },
+      "collection_window": "2027-01-01 06:53:10 +0900"
     }
   ]
 }
