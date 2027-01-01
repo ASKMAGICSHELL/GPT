@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1.0",
   "dataset_name": "PC hardware seven-day price history",
-  "generated_date": "2027-01-01",
-  "market": "United States (Micro Center Tustin) and United Kingdom (Overclockers UK current CPU listings); Japan and Taiwan searched but no lower qualifying same-item offer with explicit current stock established; non-exhaustive.",
+  "generated_date": "2027-01-02",
+  "market": "United States (Micro Center) and Japan (Ark Online Store); Taiwan retailers searched (Yahoo Shopping, Sinya, Supersell); no qualifying Taiwan stock offer. Non-exhaustive.",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-01",
+    "start": "2026-12-27",
+    "end": "2027-01-02",
     "calendar_days": 7,
-    "snapshot_count": 11,
+    "snapshot_count": 12,
     "series_count": 14,
-    "observation_count": 284
+    "observation_count": 298
   },
   "base_currency": "USD",
   "source_currency": "Multiple",
@@ -28,15 +28,15 @@
       "source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027"
     },
     "JPY_per_USD": {
-      "rate": 161.9,
-      "rate_date": "2026-12-28",
-      "source": "Foreign Exchange Resource USD/JPY daily reference rate",
-      "source_url": "https://www.foreignexchangeresource.com/archive.php"
+      "rate": 162.9997,
+      "rate_date": "2027-01-02",
+      "source": "Twelve Data USD/JPY daily reference rate",
+      "source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data"
     },
-    "FX_timestamp": "2027-01-01 06:53:10 +0900",
+    "FX_timestamp": "2027-01-02 06:49:56 +0900",
     "USD_per_USD": {
       "rate": 1,
-      "rate_date": "2026-12-31",
+      "rate_date": "2027-01-02",
       "source": "USD base currency; no conversion required",
       "source_url": null
     }
@@ -105,6 +105,12 @@
     {
       "date": "2027-01-01",
       "scraped_at": "2027-01-01 06:53:10 +0900",
+      "file": null,
+      "url": null
+    },
+    {
+      "date": "2027-01-02",
+      "scraped_at": "2027-01-02 06:49:56 +0900",
       "file": null,
       "url": null
     }
@@ -194,6 +200,36 @@
       "name": "Wise GBP/USD 2027-01-01",
       "url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027",
       "description": "2027-01-01 GBP/USD mid-market reference used for current Overclockers UK CPU listing prices."
+    },
+    {
+      "name": "Ark Online Store",
+      "url": "https://www.ark-pc.co.jp/",
+      "description": "2027-01-02 Japan current product listings/detail pages for DDR5 DIMM, PCIe NVMe SSDs and CPUs; prices include Japanese consumption tax and explicit 在庫あり status."
+    },
+    {
+      "name": "Micro Center",
+      "url": "https://www.microcenter.com/",
+      "description": "2027-01-02 US SKU-specific retailer listings for RX 9070 XT, RTX 5070 Ti and RTX 5080 with explicit store IN STOCK text and matching item prices."
+    },
+    {
+      "name": "Twelve Data USD/JPY",
+      "url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+      "description": "2027-01-02 USD/JPY reference 162.9997 JPY per USD."
+    },
+    {
+      "name": "Yahoo Shopping Taiwan",
+      "url": "https://tw.buy.yahoo.com/category/39920090?minGlobalRating=4&refine=ship_fast%2Cship_711&sort=-price",
+      "description": "2027-01-02 Taiwan GPU listings reviewed; RTX 5090 displayed 補貨中/貨到通知我 and was excluded."
+    },
+    {
+      "name": "Sinya Digital Taiwan",
+      "url": "https://www.sinya.com.tw/search/1_5?page=12&spec=5",
+      "description": "2027-01-02 Taiwan GPU search results reviewed; some offers were marked 組裝價/bundle-only or lacked item-level stock."
+    },
+    {
+      "name": "Supersell Taiwan",
+      "url": "https://supersell.com.tw/product/8",
+      "description": "2027-01-02 Taiwan GPU listing results reviewed; most target SKUs marked 補貨中 or 限整機."
     }
   ],
   "methodology": [
@@ -599,6 +635,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 268.59,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 43780,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 43,780.00 × 0.0061350 = USD 268.59",
+          "listing_name": "Lexar LD5U16G56C46ST-BGS DDR5-5600 CL46 16GB single desktop DIMM",
+          "sku": "LD5U16G56C46ST-BGS",
+          "mpn": "LD5U16G56C46ST-BGS",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/11650136/",
+          "product_url": "https://www.ark-pc.co.jp/i/11650136/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页：税込43,780円；在庫あり；288pin DDR5-5600 CL46-45-45-90；16GB×1单条。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "运费另计；不计入比较价。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -988,6 +1066,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅显示价格、加入购物车或配送/取货入口但无明确有货文字，不进入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "本轮日本 ARK/美国零售商结果中的32GB条目主要为2×16GB套条；README规定只比较单模块，套条不纳入。未建立合格32GB单条现货报价。"
         }
       ]
     },
@@ -1355,6 +1452,25 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅显示价格、加入购物车或配送/取货入口但无明确有货文字，不进入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "本轮未找到64GB单模块桌面DDR5 DIMM的同一商品价格与明确有货证据；2×32GB套条不符合单模块64GB定义。"
         }
       ]
     },
@@ -1937,6 +2053,48 @@
               "exclusion_reason": "换算后约 USD 457.22，高于本轮美国 Micro Center 同规格 SKU 774919 的 USD 399.99；保留为未入选候选。"
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 458.9,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 74800,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 74,800.00 × 0.0061350 = USD 458.90",
+          "listing_name": "AMD Ryzen 7 9800X3D BOX AM5 8-core retail processor",
+          "sku": "100-100001084WOF",
+          "mpn": "100-100001084WOF",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240267/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页：税込74,800円；在庫あり；Ryzen 7 9800X3D BOX，AM5，8核16线程。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "页面显示送料無料；不计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -2526,6 +2684,48 @@
           "shipping_included": false,
           "shipping_status": "运费未计入；页面未在当前列表摘录中明确显示运费金额。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格及 In Stock。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 624.54,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 101800,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 101,800.00 × 0.0061350 = USD 624.54",
+          "listing_name": "AMD Ryzen 9 9950X BOX AM5 16-core retail processor",
+          "sku": "100-100001277WOF",
+          "mpn": "100-100001277WOF",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/search/?series=AMD+Ryzen+9000%3AOmni+6%3APRIME+TX",
+          "product_url": "https://www.ark-pc.co.jp/search/?series=AMD+Ryzen+9000%3AOmni+6%3APRIME+TX",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "当前 ARK Ryzen 9000 商品列表：税込101,800円；即纳/在庫あり；Ryzen 9 9950X BOX，AM5，16核32线程。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "列表显示送料無料；不计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -3115,6 +3315,48 @@
           "shipping_included": false,
           "shipping_status": "运费未计入；页面未在当前列表摘录中明确显示运费金额。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格及 In Stock。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1066.26,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 173800,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 173,800.00 × 0.0061350 = USD 1,066.26",
+          "listing_name": "AMD Ryzen 9 9950X3D2 Dual Edition BOX AM5 16-core retail processor",
+          "sku": "100-100001978WOF",
+          "mpn": "100-100001978WOF",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "product_url": "https://www.ark-pc.co.jp/i/10240294/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页：税込173,800円；在庫あり；Ryzen 9 9950X3D2 Dual Edition BOX，AM5，16核32线程。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "页面显示送料無料；不计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -3650,6 +3892,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 329.94,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 53780,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 53,780.00 × 0.0061350 = USD 329.94",
+          "listing_name": "Intel Core Ultra 7 270K Plus BOX LGA1851 24-core processor",
+          "sku": "BX80768270K",
+          "mpn": "BX80768270K",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "product_url": "https://www.ark-pc.co.jp/i/10150697/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页：税込53,780円；在庫あり；Core Ultra 7 270K Plus BOX，LGA1851，24核24线程。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "页面显示送料無料；不计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -4090,6 +4374,37 @@
           "shipping_included": false,
           "shipping_status": "In Store Only / Pickup；未计运费。",
           "stock_verification_note": "同一 SKU 的当前零售商列表同时显示价格与明确 IN STOCK 数量/状态。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "仅显示价格、加入购物车或配送/取货入口但无明确有货文字，不进入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "not_confirmed_in_stock",
+          "price_usd": null,
+          "price_twd": null,
+          "currency": null,
+          "stock_status": "not_verified",
+          "stock_label": "未发现合格有货报价",
+          "stock_verification_status": "not_verified",
+          "note": "美国、日本、台湾检索未建立同一独立新RTX 5090商品同时具备当前商品价与明确有货文字的证据。台湾候选多为补货中/货到通知或仅加入购物车。",
+          "unqualified_candidates": [
+            {
+              "seller": "Yahoo購物中心 Taiwan",
+              "listing_name": "MSI RTX 5090 32G SUPRIM SOC",
+              "original_price": 239990,
+              "currency": "TWD",
+              "stock_text": "補貨中 / 貨到通知我",
+              "stock_label": "预售/等待补货",
+              "product_url": "https://tw.buy.yahoo.com/category/39920090?minGlobalRating=4&refine=ship_fast%2Cship_711&sort=-price",
+              "exclusion_reason": "明确补货中，不纳入最低有货报价。"
+            }
+          ]
         }
       ]
     },
@@ -4617,6 +4932,48 @@
               "exclusion_reason": "未明确显示有货，不能作为最低有货报价。"
             }
           ]
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1879.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 1879.99,
+          "fx_usd_rate_used": 1.0,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD 1,879.99 × 1 = USD 1,879.99",
+          "listing_name": "Gigabyte GeForce RTX 5080 WINDFORCE SFF 16GB GDDR7 PCIe 5.0 graphics card",
+          "sku": "805440",
+          "mpn": "805440",
+          "seller": "Micro Center",
+          "region": "Flushing, New York, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current product listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards+%26+Accessories%7C137&osfs=true&rd=1&showfullsite=false&storeid=145",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards+%26+Accessories%7C137&osfs=true&rd=1&showfullsite=false&storeid=145",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "同一 SKU 805440：25+ IN STOCK at Flushing Store；Our price $1,879.99；16GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "未含当地销售税；结账另计",
+          "shipping_included": false,
+          "shipping_status": "门店库存/取货；未计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -5135,6 +5492,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1429.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 1429.99,
+          "fx_usd_rate_used": 1.0,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD 1,429.99 × 1 = USD 1,429.99",
+          "listing_name": "ASUS GeForce RTX 5070 Ti PRIME OC 16GB GDDR7 PCIe 5.0 graphics card",
+          "sku": "800102",
+          "mpn": "800102",
+          "seller": "Micro Center",
+          "region": "North Jersey, New Jersey, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current product listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3Agraphics+cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3Agraphics+cards%7C518%2Cbrand%3ANVIDIA+OR+ASUS+OR+Gigabyte&storeID=075",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "同一 SKU 800102：25+ IN STOCK at North Jersey Store；Our price $1,429.99；16GB GDDR7 独立显卡。",
+          "tax_included": false,
+          "tax_status": "未含当地销售税；结账另计",
+          "shipping_included": false,
+          "shipping_status": "门店库存/取货；未计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -5686,6 +6085,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 969.99,
+          "price_twd": null,
+          "currency": "USD",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "retailer_listing_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 969.99,
+          "fx_usd_rate_used": 1.0,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "USD base currency; no conversion required",
+          "fx_source_url": null,
+          "fx_rate_direction": "USD_per_USD",
+          "fx_conversion_formula": "USD 969.99 × 1 = USD 969.99",
+          "listing_name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB GDDR6 PCIe 5.0 graphics card",
+          "sku": "799841",
+          "mpn": "799841",
+          "seller": "Micro Center",
+          "region": "Flushing, New York, USA",
+          "country_code": "US",
+          "source_name": "Micro Center current product listing",
+          "source_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards+%26+Accessories%7C137&osfs=false&osfs=true&rd=1&showfullsite=false&storeid=145",
+          "product_url": "https://www.microcenter.com/search/search_results.aspx?fq=category%3AGraphics+Cards+%26+Accessories%7C137&osfs=false&osfs=true&rd=1&showfullsite=false&storeid=145",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "同一 SKU 799841：8 IN STOCK at Flushing Store；Our price $969.99；16GB GDDR6 独立显卡。",
+          "tax_included": false,
+          "tax_status": "未含当地销售税；结账另计",
+          "shipping_included": false,
+          "shipping_status": "门店库存/取货；未计运费。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -6115,6 +6556,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 174.72,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 28480,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 28,480.00 × 0.0061350 = USD 174.72",
+          "listing_name": "Kingston NV3 SNV3S/1000G 1TB M.2 2280 PCIe 4.0 x4 NVMe SSD",
+          "sku": "SNV3S/1000G",
+          "mpn": "SNV3S/1000G",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/13512783/",
+          "product_url": "https://www.ark-pc.co.jp/i/13512783/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页/当前分类页：税込28,480円；在庫あり；M.2 2280 PCIe Gen4 x4 NVMe，1TB。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "运费未计入比较价。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -6562,6 +7045,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 314.6,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 51280,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 51,280.00 × 0.0061350 = USD 314.60",
+          "listing_name": "Kingston NV3 SNV3S/2000G 2TB M.2 2280 PCIe 4.0 x4 NVMe SSD",
+          "sku": "SNV3S/2000G",
+          "mpn": "SNV3S/2000G",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/13512784/",
+          "product_url": "https://www.ark-pc.co.jp/i/13512784/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "商品详情页：税込51,280円；在庫あり；M.2 2280 PCIe Gen4 x4 NVMe，2TB。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "运费未计入比较价。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     },
@@ -6991,6 +7516,48 @@
           "stock_label": "未发现合格有货报价",
           "stock_verification_status": "not_verified",
           "note": "未建立本轮可纳入最低有货报价；本轮已尝试美国、日本、台湾市场，但没有同一商品同时具备准确规格、全新状态、商品价格及明确库存文字的可复核证据。"
+        },
+        {
+          "date": "2027-01-02",
+          "scraped_at": "2027-01-02 06:49:56 +0900",
+          "candidate_count": "未统计",
+          "candidate_count_reason": "搜索和零售商页面未提供完整且可复核的逐系列候选总数；未计数不等于零。",
+          "excluded_candidate_reasons": {
+            "库存未确认": "未显示同一商品当前明确库存文字的候选不纳入最低有货报价。",
+            "规格不符": "容量、接口、型号、产品形态不符，以及整机/搭售候选排除。",
+            "二手/翻新/配件/限定条件": "二手、翻新、拆机、配件、企业/会员限定、以旧换新和返现价排除。"
+          },
+          "status": "verified_in_stock",
+          "price_usd": 1269.82,
+          "price_twd": null,
+          "currency": "JPY",
+          "stock_status": "in_stock",
+          "stock_label": "有货｜已核实",
+          "stock_verification_status": "product_page_verified",
+          "note": "本轮检索市场中的最低有货报价；仅比较商品本身售价。",
+          "original_price": 206980,
+          "fx_usd_rate_used": 0.006134980616528742,
+          "fx_rate_date": "2027-01-02",
+          "fx_source": "Twelve Data USD/JPY daily reference",
+          "fx_source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+          "fx_rate_direction": "USD_per_JPY",
+          "fx_conversion_formula": "JPY 206,980.00 × 0.0061350 = USD 1,269.82",
+          "listing_name": "Samsung 9100 PRO MZ-VAP4T0B-IT 4TB M.2 PCIe 5.0 NVMe SSD",
+          "sku": "MZ-VAP4T0B-IT",
+          "mpn": "MZ-VAP4T0B-IT",
+          "seller": "Ark Online Store",
+          "region": "Japan",
+          "country_code": "JP",
+          "source_name": "Ark Online Store current product listing",
+          "source_url": "https://www.ark-pc.co.jp/i/13512838/",
+          "product_url": "https://www.ark-pc.co.jp/i/13512838/",
+          "condition": "New retail product; no used/refurbished/open-box condition shown",
+          "evidence": "ARK 当前即纳商品列表显示税込206,980円、在庫あり；Samsung 9100 PRO 4TB M.2 PCIe NVMe。",
+          "tax_included": true,
+          "tax_status": "税込价格，含日本消费税",
+          "shipping_included": false,
+          "shipping_status": "运费未计入比较价。",
+          "stock_verification_note": "同一商品页面/零售商列表同时显示价格及明确库存状态。"
         }
       ]
     }
@@ -7026,7 +7593,8 @@
     },
     "历史观测中缺少当前库存核实标签的记录已添加 legacy_unverified 标记；保留原始价格、币种、库存状态和历史日期，不将旧记录升级为已核实。",
     "2026-12-31 refresh: current US Micro Center listings yielded nine qualifying in-stock/available offers: one 2TB NVMe SSD, four CPUs, and four GPUs. Core Ultra 7 270K Plus is labeled 有货｜未独立核实 because the listing says Available for In-Store Pickup Only but does not expose a specific store stock count. No qualifying DDR5 single-DIMM, 1TB SSD, or 4TB SSD offer was established. Japan and Taiwan were searched; current exact standalone same-item stock evidence was not established there. Candidate totals are 未统计, not zero.",
-    "2027-01-01: four qualifying current in-stock quotes: US Micro Center Ryzen 7 9800X3D and RTX 5090; UK Overclockers Ryzen 9 9950X and 9950X3D2. UK 9800X3D is retained as a higher-price candidate and excluded after USD conversion. RTX 5080 remains null because only Available for In-Store Pickup Only was shown."
+    "2027-01-01: four qualifying current in-stock quotes: US Micro Center Ryzen 7 9800X3D and RTX 5090; UK Overclockers Ryzen 9 9950X and 9950X3D2. UK 9800X3D is retained as a higher-price candidate and excluded after USD conversion. RTX 5080 remains null because only Available for In-Store Pickup Only was shown.",
+    "2027-01-02 refresh: 11 current new/in-stock offers recorded from Japan Ark and US Micro Center. Taiwan listings were checked; replenishment/bundle restrictions excluded. DDR5 32GB/64GB single-module quotes and RTX 5090 remain null. Per-series candidate totals unavailable and explicitly marked 未统计. JPY quotes converted using 162.9997 JPY/USD from Twelve Data dated 2027-01-02; Japan prices are tax-inclusive. No chart carry-forward values were written to observations."
   ],
   "local_purchase_requirement": "The item must be directly purchasable by an ordinary consumer in the seller's own market. No delivery to Taiwan or another cross-border destination is required or checked.",
   "memory_monitoring_scope": "Desktop DDR5 DIMM only; one physical module per observation; 16GB, 32GB, and 64GB capacities; all frequencies eligible; compare single-module item prices only, never kits.",
@@ -7697,6 +8265,45 @@
         "GBP_source_url": "https://wise.com/gb/currency-converter/gbp-to-usd-rate/history/01-01-2027"
       },
       "collection_window": "2027-01-01 06:53:10 +0900"
+    },
+    {
+      "date": "2027-01-02",
+      "scraped_at": "2027-01-02 06:49:56 +0900",
+      "markets_attempted": [
+        "United States",
+        "Japan",
+        "Taiwan"
+      ],
+      "tools_used": [
+        "GitHub plugin fetch_file (master)",
+        "Termux git fetch and local Python build",
+        "Web search/open/find",
+        "Micro Center retailer search listings",
+        "Ark Online Store product detail and current listings",
+        "Twelve Data USD/JPY"
+      ],
+      "tools_failed": [
+        "No complete per-series candidate counts were exposed; recorded as 未统计. Taiwan results mostly showed replenishment, bundles or add-to-cart without explicit stock."
+      ],
+      "results_summary": "11/14 series have qualifying current new in-stock offers: DDR5 16GB single DIMM; NVMe M.2 SSD 1TB/2TB/4TB; all four CPU series; RX 9070 XT, RTX 5070 Ti and RTX 5080. DDR5 32GB/64GB single modules and RTX 5090 remain null.",
+      "coverage_limitations": "US Micro Center and Japan Ark were searched with current product/listing stock evidence. Taiwan Yahoo Shopping, Sinya and Supersell were searched; candidates were replenishment notices, build-only bundles, or lacked explicit stock. Search is non-exhaustive. Japan prices include consumption tax; US prices exclude local sales tax; shipping excluded.",
+      "verified_new_observation_count": 11,
+      "verified_series_count": 11,
+      "independently_verified_in_stock_count": 11,
+      "listing_level_or_stock_limited_in_stock_count": 0,
+      "missing_series_ids": [
+        "memory-ddr5-32gb-single",
+        "memory-ddr5-64gb-single",
+        "gpu-rtx-5090"
+      ],
+      "candidate_funnel_note": "Per-series candidate counts unavailable from search interfaces; recorded as 未统计, not zero.",
+      "exchange_rates": {
+        "JPY_per_USD": 162.9997,
+        "rate_date": "2027-01-02",
+        "source": "Twelve Data USD/JPY daily reference rate",
+        "source_url": "https://twelvedata.com/markets/100641/forex/usd-jpy/historical-data",
+        "USD_per_USD": 1
+      }
     }
   ]
 }
